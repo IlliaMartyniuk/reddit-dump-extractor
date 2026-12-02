@@ -1,0 +1,22 @@
+subset,dimension,n,human_pos,precision,recall,f1,f1_ci_low,f1_ci_high,kappa,tp,fp,fn,tn
+independent_human V001-V030+V201-V270,ai_related,99,87,0.906,1.0,0.951,0.916,0.979,0.369,87,9,0,3
+independent_human V001-V030+V201-V270,fear,99,32,0.727,0.75,0.738,0.6,0.845,0.611,24,9,8,58
+independent_human V001-V030+V201-V270,economic,99,17,0.706,0.706,0.706,0.5,0.857,0.645,12,5,5,77
+independent_human V001-V030+V201-V270,social,99,10,0.455,0.5,0.476,0.154,0.714,0.414,5,6,5,83
+independent_human V001-V030+V201-V270,everyday,99,9,0.667,0.444,0.533,0.167,0.8,0.497,4,2,5,88
+independent_human V001-V030+V201-V270,existential,99,4,0.5,0.5,0.5,0.0,0.857,0.479,2,2,2,93
+independent_human V001-V030+V201-V270,locus_personal,99,20,0.727,0.8,0.762,0.579,0.894,0.698,16,6,4,73
+V201-V270 only (not seen during development),ai_related,69,62,0.925,1.0,0.961,0.922,0.992,0.418,62,5,0,2
+V201-V270 only (not seen during development),fear,69,22,0.762,0.727,0.744,0.578,0.88,0.628,16,5,6,42
+V201-V270 only (not seen during development),economic,69,10,0.778,0.7,0.737,0.444,0.923,0.695,7,2,3,57
+V201-V270 only (not seen during development),social,69,8,0.714,0.625,0.667,0.308,0.909,0.626,5,2,3,59
+V201-V270 only (not seen during development),everyday,69,6,0.8,0.667,0.727,0.286,1.0,0.704,4,1,2,62
+V201-V270 only (not seen during development),existential,69,2,0.5,1.0,0.667,0.0,1.0,0.653,2,2,0,65
+V201-V270 only (not seen during development),locus_personal,69,12,0.714,0.833,0.769,0.545,0.929,0.716,10,4,2,53
+all matched V001-V270,ai_related,256,216,0.888,0.995,0.939,0.916,0.96,0.436,215,27,1,13
+all matched V001-V270,fear,256,65,0.711,0.831,0.766,0.681,0.837,0.678,54,22,11,169
+all matched V001-V270,economic,256,40,0.761,0.875,0.814,0.712,0.893,0.777,35,11,5,205
+all matched V001-V270,social,256,16,0.5,0.625,0.556,0.324,0.727,0.522,10,10,6,230
+all matched V001-V270,everyday,256,10,0.385,0.5,0.435,0.125,0.667,0.409,5,8,5,238
+all matched V001-V270,existential,256,8,0.5,0.625,0.556,0.2,0.8,0.54,5,5,3,243
+all matched V001-V270,locus_personal,256,37,0.647,0.892,0.75,0.635,0.842,0.7,33,18,4,201

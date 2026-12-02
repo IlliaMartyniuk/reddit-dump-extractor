@@ -1,0 +1,271 @@
+sample_id,id,subreddit,title,ai_related,fear,economic,social,everyday,existential,locus,frame,note,label_mode
+V001,12wt0ea,programming,"I used ChatGPT, NLP, an image scraper, a phoneme aligner, Watson-TTS, and FFMPEG to make a bot that generates high-quality YouTube videos",1,0,0,0,0,0,none,practical,,human_independent
+V002,1bsunzf,singularity,"""...those who cling to the idea that an LLM could never really possess awareness, must add to their rebuff that an LLM could never really possess meta-awareness either.""",1,0,0,0,0,0,none,neutral,"philosophical, unsure",human_independent
+V003,17c7p5s,ChatGPT,Do you agree?,0,0,0,0,0,0,none,neutral,just general question,human_independent
+V004,1b7eyrz,ChatGPT,Google's Culture of Fear | inside the DEI hivemind that led to gemini's disaster,1,0,0,0,0,0,none,skepticism,,human_independent
+V005,1hhiesh,careerguidance,"Tech support, Customer service, Computers what next?",1,1,1,0,0,0,personal,fear,Personal job loss attributed to AI; the author expresses career insecurity and seeks reskilling opportunities.,human_independent
+V006,17bg9zd,Futurology,Futurologists predict AI sexbots will replace human relationships,1,0,0,0,0,0,none,neutral,prediction,human_independent
+V007,15dvbsd,Futurology,"In future, the conventional sense of career will be completely gone",1,0,0,0,0,0,none,neutral,"He just shares his own view on AI: he says it will definitely replace most of us, but true technicians will still be needed.",human_independent
+V008,19e8wgb,ITCareerQuestions,What Roles will AI replace?,1,0,0,0,0,0,none,neutral,just a question about future,human_independent
+V009,rx62ps,jobs,GSK Life Job Simulation,1,1,1,0,0,0,personal,fear,"During the interview process, AI can easily screen you out because of even minor mistakes.",human_independent
+V010,tm6bh9,antiwork,This AI-written paragraph from [ YT:Aexoz ]video really made me think of your bosses!,1,0,0,0,0,0,none,neutral,just shares a funny ai generated video,human_independent
+V011,1d2wkdk,ITCareerQuestions,Data Analytics Recruiters in US?,1,0,0,0,0,0,none,neutral,seeks to transition into an ai-position,human_independent
+V012,17k8f7m,ChatGPT,ChatGPT is based?,1,0,0,0,0,0,none,neutral,,human_independent
+V013,13hene0,careerguidance,What should I do with AI?,1,1,1,0,0,0,personal,fear,,human_independent
+V014,170je3l,OpenAI,🚀 JUST IN: Paradigm Unleashes Paradigm Crowd - The Decentralized Revolution.,0,0,0,0,0,0,none,neutral,,human_independent
+V015,1hkbzrv,singularity,Did any of you stop consuming human art altogether?,1,0,0,0,0,0,none,neutral,,human_independent
+V016,1fdf6u1,careerguidance,Starting studies after years of break. Which field or career path to go for?,1,1,1,0,0,0,personal,fear,she is scared of bot founding a job that she will like,human_independent
+V017,135mxhz,Futurology,The Future of Sovereignty: Legal Cyber Nation States are already here!,0,0,0,0,0,0,none,neutral,,human_independent
+V018,1cz8ima,technology,"Google's AI Overview seems to be spewing inaccurate, dangerous answers",1,1,0,0,1,0,personal,fear,,human_independent
+V019,16sps95,singularity,How do you prepare for the probability of an economic collapse caused by AGI ?,1,1,0,1,1,1,abstract,practical,,human_independent
+V020,1boim95,ChatGPT,Open Architect: Putting several GPTs to work on your software project,1,0,0,0,0,0,none,neutral,,human_independent
+V021,1bfh5tq,webdev,"Bluehost woes, who is a better domain provider for my needs?",0,0,0,0,0,0,none,neutral,,human_independent
+V022,16pzdhu,Futurology,"The Inevitability of AI in Emotional Support: My Personal Journey from Programmer to Therapist, and Why You Should Engage Now",1,0,0,0,0,0,none,neutral,it is more like a positve usage of GPT,human_independent
+V023,1bmo5va,learnprogramming,is programming/coding/software engineering saturated for a starter? (read description pls),1,1,1,0,0,0,personal,fear,,human_independent
+V024,11vz9d2,OpenAI,"Is prompt engineering still a ""skill"" for GPT-4?",1,0,0,0,0,0,none,neutral,,human_independent
+V025,16jvcd9,ITCareerQuestions,Exploring Exciting New Features from Oracle for Oracle Database Administrators (DBAs),1,0,0,0,0,0,none,neutral,,human_independent
+V026,18tlk03,ITCareerQuestions,I am in a dilemma which career path to choose? Help me in finding one.,1,1,1,0,0,0,personal,fear,,human_independent
+V027,15mw4n3,ChatGPT,Whats the deal with spamming 'a'?,0,0,0,0,0,0,none,neutral,,human_independent
+V028,1cyq402,careerguidance,Which degree should i choose? ,1,0,0,0,0,0,none,neutral,"the person is sure, the Ai won't replace him anytime",human_independent
+V029,ykwu2n,OpenAI,"trying to generate AI-poetry, ended up getting my name and a vague threat. (my name is Cooper &amp; they mention a 'namequery')",1,1,0,0,1,0,personal,fear,it was like a threathening AI-generated answer,human_independent
+V030,1c1lpkk,Futurology,"IMO Governments will likely intervene and nationalize key AIs in the future, which could even lead to state <> corporate violence",1,1,1,1,0,1,abstract,fear,,human_independent
+V031,1d39o92,ITCareerQuestions,Are you guys doing anything about AI,1,0,0,0,0,0,none,neutral,curious whether it's worth studying AI,llm_draft_human_reviewed
+V032,1dm9ivo,careerguidance,Should I Pursue Networking or Robotics for My Master's Degree?,1,0,0,0,0,0,none,neutral,AI only as a skill to learn,llm_draft_human_reviewed
+V033,1gau56h,technology,Mother says AI chatbot led her son to kill himself in lawsuit against its maker,1,1,0,0,1,0,abstract,fear,it is like a new: chatbot linked to teen suicide,llm_draft_human_reviewed
+V034,xsr547,cscareerquestions,What product/team or problems would you like to work on?,1,0,0,0,0,0,none,optimism,exited about ai-advanced technologies,llm_draft_human_reviewed
+V035,1egj5fx,Futurology,"In a historic moment for the dental profession, an AI-controlled autonomous robot has performed an entire procedure on a human patient for the first time, about eight times faster than a human dentist could do it.",1,0,0,0,0,0,none,neutral,news; 'nightmare fuel?' is only a hook,llm_draft_human_reviewed
+V036,1azjlsx,cscareerquestions,Why do people think AI is going to replace software engineering jobs anytime soon?,1,0,0,0,0,0,none,skepticism,doubts AI will replace SWE soon,llm_draft_human_reviewed
+V037,1cxd0yz,ITCareerQuestions,Got ghosted in the dumbest way possible...,0,0,0,0,0,0,none,neutral,just a story about something else,llm_draft_human_reviewed
+V038,1g9lqdw,ExperiencedDevs,Best course to take to break into machine learning roles,1,0,0,0,0,0,none,practical,wants to move into ML roles,llm_draft_human_reviewed
+V039,137gt1i,datascience,"""Experienced in GenAI""!? Let me guess 5+ years of experience?",1,0,0,0,0,0,none,skepticism,mocks GenAI job requirements,llm_draft_human_reviewed
+V040,13f5a1m,ChatGPT,Mf doom on mumble rappers,1,0,0,0,0,0,none,neutral,AI-generated rap,llm_draft_human_reviewed
+V041,13josrr,OpenAI,Bard is better than GPT but GPT is way more fun.,1,0,0,0,0,0,none,neutral,compares Bard and GPT,llm_draft_human_reviewed
+V042,10e3u8f,ChatGPT,Today is my birthday. Help me compose a cool or funny post,1,0,0,0,0,0,none,practical,,llm_draft_human_reviewed
+V043,xk42br,ArtistLounge,(Controversial maybe?) Artbook with AI,1,0,0,0,0,0,none,practical,artist considers AI for references,llm_draft_human_reviewed
+V044,1cnk58v,Journalism,"Thinking of leaving journalism, what comes next? ",1,1,1,0,0,0,personal,fear,journalist sees career as dead end because of AI,llm_draft_human_reviewed
+V045,w4jy1n,antiwork,I just filled out a survey for my employer.,1,0,0,0,0,0,none,skepticism,mocks a useless workplace chatbot,llm_draft_human_reviewed
+V046,tv4ys7,learnprogramming,"I've been deeply inspired by caryk, code bullet then kofybrek which is new but fun to watch",0,0,0,0,0,0,none,neutral,no AI visible in text,llm_draft_human_reviewed
+V047,1gmv1g2,graphic_design,Tips for going into graphic design?,1,1,1,0,0,0,personal,fear,worried about AI and unemployment in design,llm_draft_human_reviewed
+V048,1heo36q,MachineLearning,[D] Are We Okay With This? Questionable Poster Behavior at NeurIPS,1,0,0,0,0,0,none,neutral,ML conference behaviour,llm_draft_human_reviewed
+V049,1e6o2as,careerguidance,Can I do it?,1,0,0,0,0,0,none,neutral,career anxiety not caused by AI,llm_draft_human_reviewed
+V050,1gs1y7j,programming,How to improve AI agent(s) using DSPy,1,0,0,0,0,0,none,practical,,llm_draft_human_reviewed
+V051,wpg5d0,OpenAI,anyone else had a problem reseting there password? I'm not receiving the email to reset my pass,0,0,0,0,0,0,none,neutral,,llm_draft_human_reviewed
+V052,1gkdlfq,programming,"Free AI tool to write commits, summarize changes (no API key required)",1,0,0,0,0,0,none,practical,,llm_draft_human_reviewed
+V053,15rnx78,jobs,Using ChatGPT as a cover letter generator,1,0,0,0,0,0,none,practical,,llm_draft_human_reviewed
+V054,1812ktl,OpenAI,What Happens Now?,1,0,0,0,0,0,none,neutral,OpenAI board drama,llm_draft_human_reviewed
+V055,18eplhg,cscareerquestions,Specialize in AI? Online MSCS,1,0,0,0,0,0,none,neutral,,llm_draft_human_reviewed
+V056,16u1yvj,ChatGPT,An AI Powered Future,1,0,0,0,0,0,none,neutral,,llm_draft_human_reviewed
+V057,1bl5rhj,jobs,Should I go for Civil Engineering or something else?,1,1,1,0,0,0,personal,neutral,safety from AI is one of many career criteria,llm_draft_human_reviewed
+V058,10nm3t2,jobs,Worried about AI,1,1,1,0,0,0,personal,fear,,llm_draft_human_reviewed
+V059,1da4z15,artificial,How To Make an AI Choose Your Own Adventure Story,1,0,0,0,0,0,none,practical,,llm_draft_human_reviewed
+V060,13n9x5l,graphic_design,I need help exporting from ai to pdf :(,0,0,0,0,0,0,none,neutral,Adobe Illustrator .ai file,llm_draft_human_reviewed
+V061,11aoci0,ChatGPT,How to get around the ChatGPT prompt size limit.,1,0,0,0,0,0,none,practical,,llm_draft_human_reviewed
+V062,12esvmm,ChatGPT,"I admit, my previous post was a bit harsh. But seriously: is there any way to circumvent the limitations?",1,0,0,0,0,0,none,practical,frustrated by restrictions,llm_draft_human_reviewed
+V063,12kk0ec,singularity,What are your reasons to be positive about UBI (and AGI/ASI in general),1,1,0,0,0,1,abstract,fear,asks for reasons not to fear AGI,llm_draft_human_reviewed
+V064,xx2moe,datascience,Would the real data scientists please stand up?,0,0,0,0,0,0,none,neutral,ML only as a job title,llm_draft_human_reviewed
+V065,12wmw6l,cscareerquestions,Will AI take over CS jobs too (not sarcastic)?,1,1,1,0,0,0,personal,fear,,llm_draft_human_reviewed
+V066,12c0q1y,programming,We put GPT-4 in Semgrep to point out false positives &amp; fix code – it’s great at one of the two,1,0,0,0,0,0,none,practical,,llm_draft_human_reviewed
+V067,193m8rr,graphic_design,Rate the following logos I made with a GPT,1,0,0,0,0,0,none,practical,,llm_draft_human_reviewed
+V068,1hpezs8,graphic_design,Do you think that AI will replace us graphic design? Specially how our AI now can create videos and images that are actually believable.,1,1,1,0,0,0,personal,fear,designer asks if AI will replace them,llm_draft_human_reviewed
+V069,135sf5y,ChatGPT,I accidentally made ChatGPT write ASCII outside the normal box...,1,0,0,0,0,0,none,neutral,,llm_draft_human_reviewed
+V070,17pmscq,ChatGPT,OpenAI casually ate a bunch of startups for breakfast with this feature,1,0,0,0,0,0,none,neutral,,llm_draft_human_reviewed
+V071,12i64go,ChatGPT,"Working on a Pseudo-Code project, C&C welcome",1,0,0,0,0,0,none,practical,,llm_draft_human_reviewed
+V072,15efcm0,learnprogramming,How to integrate AI in programming practices,1,0,0,0,0,0,none,practical,,llm_draft_human_reviewed
+V073,1h0vyxk,cscareerquestions,Pathrise worth it for recently laid off QA engineer w/ 15+ yrs of field experience w/out CS degree?,0,0,0,0,0,0,none,neutral,it is not about AI at all,llm_draft_human_reviewed
+V074,17x37ih,singularity,Yea… I am done. lol 🤯 I just drew a game and it works… 💀,0,0,0,0,0,0,none,optimism,,llm_draft_human_reviewed
+V075,1amo25n,recruitinghell,help with chatgpt prompt for resume when pivoting industries,1,0,0,0,0,0,none,practical,,llm_draft_human_reviewed
+V076,1ft96wx,graphic_design,“Illustrator file” vs “AI file”,0,0,0,0,0,0,none,neutral,Illustrator vs 'AI file' naming,llm_draft_human_reviewed
+V077,10lu3sn,learnprogramming,Halfway through my MSc and still not confident coding,0,0,0,0,0,0,none,neutral,AI only in degree name,llm_draft_human_reviewed
+V078,155rya8,technology,AI being used for hacking and misinformation: top Canadian cyber official,1,1,0,1,0,0,abstract,fear,news: AI used for hacking and misinformation,llm_draft_human_reviewed
+V079,1dimtbr,ITCareerQuestions,Laid off (mostly) manual QA tester - should i switch careers or keep on going?,1,1,1,0,0,0,personal,fear,,llm_draft_human_reviewed
+V080,15i3hd9,Futurology,AI-based assistive technologies,1,0,0,0,0,0,none,neutral,research survey,llm_draft_human_reviewed
+V081,111kfys,ChatGPT,Bing Chat likes to cheat and lie . Someone played tic tac toe and Bing Chat Started to gaslight the prompt user,1,0,0,0,0,0,none,skepticism,Bing 'lies',llm_draft_human_reviewed
+V082,10xhio2,programming,Video Game Character Chat powered by GPT-3,1,0,0,0,0,0,none,practical,,llm_draft_human_reviewed
+V083,1atjgpr,ChatGPT,"""Don't worry everyone, it's just predicting the next world.""",1,0,0,0,0,0,none,neutral,just sarcastic about AI,llm_draft_human_reviewed
+V084,12t5xyb,ChatGPT,Is this a conversation with an AI ChatBOT?,1,0,0,0,0,0,none,neutral,shares a scam email,llm_draft_human_reviewed
+V085,1giwrel,careerguidance,I love my career but AI is threatening my future job stability. Thinking of going back to school to prepare for the end of my career. Anyone else in the same boat?,1,1,1,0,0,0,personal,fear,,llm_draft_human_reviewed
+V086,1h8pceu,singularity,"""I spent 8 hours testing o1 Pro ($200) vs Claude Sonnet 3.5 ($20) - Here's what nobody tells you about the real-world performance difference""",1,0,0,0,0,0,none,practical,,llm_draft_human_reviewed
+V087,16akjon,ArtistLounge,Is there a way I could find a nice internet community oriented site where I can post my art?,1,1,0,1,0,0,personal,fear,AI art made art communities 'soulless',llm_draft_human_reviewed
+V088,1fud9lz,ChatGPT,https://youtu.be/Bjk27N4kaZI?feature=shared,0,0,0,0,0,0,none,neutral,,llm_draft_human_reviewed
+V089,19fkjv3,ChatGPT,Music Genres made into Vehicles,0,0,0,0,0,0,none,neutral,,llm_draft_human_reviewed
+V090,1goxi5y,ChatGPT,Huh 💀,0,0,0,0,0,0,none,neutral,,llm_draft_human_reviewed
+V091,1bel3ha,ChatGPT,"ChatGPT: The Byzantine Empire did not retake Rome, Also ChatGPT: They retook it TWICE!",1,0,0,0,0,0,none,skepticism,ChatGPT factual error,llm_draft_human_reviewed
+V092,1ag7cpt,jobs,Microsoft CEO feels AI will create new jobs;,1,1,1,0,0,0,abstract,fear,doubts AI will create jobs,llm_draft_human_reviewed
+V093,17jxpsw,OpenAI,"Unveiling the Dark World of Deepfake Porn: A Riveting Dive into 'Another Body' Documentary | Discover How Technology Shapes Reality""",1,1,0,1,0,0,abstract,fear,deepfake porn,llm_draft_human_reviewed
+V094,11u22r9,singularity,"ChatGPT-4 just demonstrated a human/machine proto-language, then created a sample discussion using a hybrid of all human languages.",1,0,0,0,0,0,none,neutral,,llm_draft_human_reviewed
+V095,17rwlhu,OpenAI,"After June 2024, OpenAI will offer no models in the API with larger output size than 4096 tokens except gpt-4-0613 and gpt-4-32k-0613. Is this correct?",1,0,0,0,0,0,none,practical,,llm_draft_human_reviewed
+V096,1b5orcj,Futurology,Envisioning a Future with Open Source Communities for Physical Goods Production,1,0,0,0,0,0,none,optimism,,llm_draft_human_reviewed
+V097,19b7ued,cscareerquestions,"Have had only internships at public sector, am I screwed?",1,0,0,0,0,0,none,neutral,career worry not caused by AI,llm_draft_human_reviewed
+V098,196yzcf,learnprogramming,Curious College Student Here! 🤔 Will AI Replace Us in Programming?,1,0,0,0,0,0,none,neutral,casual question,llm_draft_human_reviewed
+V099,128ldoy,datascience,Good vs Bad data in AI,1,0,0,0,0,0,none,neutral,,llm_draft_human_reviewed
+V100,132o4xg,datascience,"Out of Work Since Jan 2022 and Don't Understand Why (Long Story, Please Bear With Me)",0,0,0,0,0,0,none,neutral,no AI visible in text,llm_draft_human_reviewed
+V101,1h5sxw3,ChatGPT,David Mayer is back now? ,1,0,0,0,0,0,none,neutral,,llm_draft_human_reviewed
+V102,1h6ukh1,jobs,Advice for career change,1,0,0,0,0,0,none,neutral,,llm_draft_human_reviewed
+V103,12lrchd,ChatGPT,"During high internet traffic, your question could sometimes bypass the refusal filter",1,0,0,0,0,0,none,practical,,llm_draft_human_reviewed
+V104,10v7frn,artificial,"AI Art Wins Destiny 2 Fanart Contest, Sparks Debate",1,0,0,0,0,0,none,neutral,news,llm_draft_human_reviewed
+V105,1h6qse3,careerguidance,Am I wrong for feeling like this? Is this the right move? ,1,0,0,0,0,0,none,neutral,career frustration not caused by AI,llm_draft_human_reviewed
+V106,15lv1s7,antiwork,TIL how to automate my work with ChatGPT (3 weeks before leaving for a new job 🤦),1,0,0,0,0,0,none,practical,,llm_draft_human_reviewed
+V107,15dslx9,copywriting,Are you worried about chatgpt?,1,1,1,0,0,0,abstract,fear,,llm_draft_human_reviewed
+V108,1hmz34l,cscareerquestions,Impact of GenAI on programming jobs,1,0,0,0,0,0,none,optimism,impressed by GenAI,llm_draft_human_reviewed
+V109,1ghc5jw,ChatGPT,Does advanced voice have better replies as well or is it only different tones of voice and such?,1,0,0,0,0,0,none,neutral,,llm_draft_human_reviewed
+V110,12eulvx,technology,"That sound you hear is VCs shutting wallets, tucking them back into Patagucci vests — OpenAI and Stripe snaffled a lot of what cash was dished out, or so this report claims",1,0,0,0,0,0,none,neutral,,llm_draft_human_reviewed
+V111,1chp4l9,jobs,How Would I Cheat In An Interview That Asks For Shared Screen?,1,0,0,0,0,0,none,practical,wants to cheat with ChatGPT,llm_draft_human_reviewed
+V112,1hfd5kl,ITCareerQuestions,What is the best from-scratch path to becoming a data centre technician?,1,1,1,0,0,0,personal,neutral,picks IT path that is safe from AI,llm_draft_human_reviewed
+V113,15nb31i,ChatGPT,"Keeps using extremely uncommon and out of place words, how do it get it to go back to writing how it did 3 months ago?",1,0,0,0,0,0,none,practical,,llm_draft_human_reviewed
+V114,zknkz8,ChatGPT,Why does it keep saying kCFErrorDomainCFNetwork error 303 when I try to write a long story? Sometimes it almost finishes and then cuts off right at the end,1,0,0,0,0,0,none,practical,,llm_draft_human_reviewed
+V115,12nsfy2,careerguidance,UK vs US vs EU vs Australia in AI and Robotics research?,1,0,0,0,0,0,none,neutral,,llm_draft_human_reviewed
+V116,1bnw7xt,cscareerquestions,should i tell my manager that we over-engineering the product or just shut up and do it ?,1,0,0,0,0,0,none,skepticism,AI not needed in product,llm_draft_human_reviewed
+V117,1cu51bh,recruitinghell,Worked for a staffing agency recently and here’s what I learned before I quit,0,0,0,0,0,0,none,neutral,ChatGPT mentioned in passing,llm_draft_human_reviewed
+V118,1h9htgk,ChatGPT,"Use GPT to tell you how dangerous you are to society, based on your best traits.",1,0,0,0,0,0,none,neutral,fun prompt,llm_draft_human_reviewed
+V119,1fvh35i,ChatGPT,New chatgpt model?,1,0,0,0,0,0,none,neutral,,llm_draft_human_reviewed
+V120,1h5w2bl,graphic_design,Browser extension for detecting AI generated images,1,0,0,0,0,0,none,practical,tool to detect AI images,llm_draft_human_reviewed
+V121,1496v2k,ChatGPT,Is this the AI that will doom us all?,1,1,1,0,0,1,personal,fear,joking tone,llm_draft_human_reviewed
+V122,14xl57n,ChatGPT,Indian CEO criticised for picking AI bot over human staff,1,1,1,0,0,0,abstract,fear,news: CEO replaced staff with AI,llm_draft_human_reviewed
+V123,17pui20,ChatGPT,ChatGPT 4 issues since the update yesterday,1,0,0,0,0,0,none,practical,,llm_draft_human_reviewed
+V124,18xw3z1,cscareerquestions,2-3 YoE But worried its too niche. Unsure what to focus on learning an which areas to pursue to become more employable? How to showcase skills without professional experience?,0,0,0,0,0,0,none,neutral,no AI visible in text,llm_draft_human_reviewed
+V125,16k8lpk,ChatGPT,Judge admits using ChatGPT to write ruling,1,0,0,0,0,0,none,neutral,news,llm_draft_human_reviewed
+V126,16opczo,ChatGPT,Article to email prompts?,1,0,0,0,0,0,none,practical,,llm_draft_human_reviewed
+V127,zca063,ChatGPT,Snooping around Jeffrey Epstein's computer via a simulated Linux terminal,1,0,0,0,0,0,none,optimism,,llm_draft_human_reviewed
+V128,108ivkf,datascience,How do I know when I am ready to start freelancing?,0,0,0,0,0,0,none,neutral,,llm_draft_human_reviewed
+V129,10zu2bs,ChatGPT,Should we take this as a threat?,0,0,0,0,0,0,none,neutral,,llm_draft_human_reviewed
+V130,18cj41g,antiwork,16 Gemini AI Videos in 1 Video - Fully Accurate Subtitles and Fully Chaptered - 4K - NEWS,1,0,0,0,0,0,none,neutral,video link,llm_draft_human_reviewed
+V131,zz3lwt,singularity,OpenAI might have shot themselves in the foot with ChatGPT,1,0,0,0,0,0,none,skepticism,,llm_draft_human_reviewed
+V132,10mt78q,technology,"Do AI/ML PC chips pose a threat to cloud usage, revenue?",1,0,0,0,0,0,none,neutral,business,llm_draft_human_reviewed
+V133,xvziq6,cscareerquestions,Confusion about whether to major in software engineering for degree (bachelor of computer science),0,0,0,0,0,0,none,neutral,AI only as a major option,llm_draft_human_reviewed
+V134,1gg6ery,cscareerquestions,Is AI really killing remote work?,1,0,0,0,0,0,none,neutral,question,llm_draft_human_reviewed
+V135,1886x1y,technology,ChatGPT's One-year Anniversary: Are Open-Source Large Language Models Catching up?,1,0,0,0,0,0,none,neutral,,llm_draft_human_reviewed
+V136,11x5lrf,ChatGPT,"GPT-4 is really great. I don't care, I'll burn a message quota to say thanks.",1,0,0,0,0,0,none,optimism,,llm_draft_human_reviewed
+V137,v4guvf,learnprogramming,Where can I start to learn AI models in python?,1,0,0,0,0,0,none,practical,,llm_draft_human_reviewed
+V138,157ajm7,ChatGPT,ChatGPT is just contradicting itself atp,1,0,0,0,0,0,none,skepticism,,llm_draft_human_reviewed
+V139,13yfq7v,programming,ChatGPT regular vs Jailbreak writes Self learning AI code.,1,0,0,0,0,0,none,practical,,llm_draft_human_reviewed
+V140,1gnkhsr,ChatGPT,Chat GPT new the name of my friends son and I think it found out by reading through my WhatsApp messages. ,1,1,0,1,0,0,personal,fear,privacy scare,llm_draft_human_reviewed
+V141,124pa6z,ChatGPT,Look like we have a winner…,1,0,0,0,0,0,none,neutral,,llm_draft_human_reviewed
+V142,1acwwgq,copywriting,Legendary copywriter Stefan Georgi creates free A.I tool that helps you craft $50k ad copy.,1,0,0,0,0,0,none,neutral,promo,llm_draft_human_reviewed
+V143,13l2i9w,singularity,"EU Restricts AI development, banning APIs, potential 20 million dollar fines, and more",1,0,0,0,0,0,none,neutral,"worried about regulation, not about AI",llm_draft_human_reviewed
+V144,1b9g0no,webdev,Tired of Letcode BS,0,0,0,0,0,0,none,neutral,ChatGPT mentioned in passing,llm_draft_human_reviewed
+V145,1dwqhjq,ChatGPT,Creating library to apply 58 prompting techniques to your prompt. Join me?,1,0,0,0,0,0,none,practical,,llm_draft_human_reviewed
+V146,13uk6x3,resumes,Looking for DS/ML/AI roles. Over 100+ applications and only a single callback. More of a Mech Eng background. Happy to take any advice on how I can improve my resume & chances. Thank you!,1,0,0,0,0,0,none,neutral,job search for AI roles,llm_draft_human_reviewed
+V147,1ad4i3l,cscareerquestions,Looks like boot camps found their next scam,1,0,0,0,0,0,none,skepticism,,llm_draft_human_reviewed
+V148,18rnbgq,ChatGPT,A Watermelon with increasing seeds.,0,0,0,0,0,0,none,neutral,,llm_draft_human_reviewed
+V149,1aea2mf,ChatGPT,2infinit2void,0,0,0,0,0,0,none,neutral,,llm_draft_human_reviewed
+V150,16deqzh,ChatGPT,I told Chat GPT to write a story in the Biblical style about the Israelites fighting AI,1,0,0,0,0,0,none,neutral,'Ai' is also a biblical city (pun),llm_draft_human_reviewed
+V151,1271nac,learnprogramming,Struggling programmer hobbyist,1,0,0,0,0,0,none,neutral,AI only mentioned briefly,llm_draft_human_reviewed
+V152,1gccgep,ChatGPT,This is why I love ChatGPT. ,1,0,0,0,0,0,none,optimism,,llm_draft_human_reviewed
+V153,1etw8bd,learnprogramming,Considering Promineo Tech Data Engineering/AI Engineering boot camp ,1,0,0,0,0,0,none,practical,,llm_draft_human_reviewed
+V154,1g6luvx,careerguidance,I realized I have no real job skills at age 30 and I'm stuck. What do I do?,1,1,1,0,0,0,personal,fear,,llm_draft_human_reviewed
+V155,1cbsz5m,ChatGPT,A ChatGPT prompt generator that identifies blind spots in a conversation and proposes questions to fill them,1,0,0,0,0,0,none,practical,,llm_draft_human_reviewed
+V156,17b7gbv,jobs,AI powered resume reviewer (Beta),1,0,0,0,0,0,none,practical,promo,llm_draft_human_reviewed
+V157,1hlvuwp,SoftwareEngineering,AI related project,1,0,0,0,0,0,none,practical,,llm_draft_human_reviewed
+V158,18219ve,technology,OpenAI board was concerned Q-Star could threaten humanity,1,1,0,0,0,1,abstract,fear,news: Q-Star could threaten humanity,llm_draft_human_reviewed
+V159,159ac6r,careerguidance,Careers working 100% alone?,1,1,1,0,0,0,personal,fear,writer's field 'decimated by AI',llm_draft_human_reviewed
+V160,zistsi,ChatGPT,I used ChatGPT to write an EDP445 fanfic,1,0,0,0,0,0,none,neutral,,llm_draft_human_reviewed
+V161,1gb64mn,careerguidance,How do I get noticed by recruiters / companies?,1,0,0,0,0,0,none,practical,uses ChatGPT for resume,llm_draft_human_reviewed
+V162,1d4dikg,jobs,Landing a Job Is All About Who You Know (Again),0,0,0,0,0,0,none,neutral,no AI visible in text,llm_draft_human_reviewed
+V163,133mkd3,ChatGPT,"First time using an API, made a translator for larger texts!",1,0,0,0,0,0,none,practical,,llm_draft_human_reviewed
+V164,144uzbt,careerguidance,Working in the US after graduating in the UK as an international student?,0,0,0,0,0,0,none,neutral,AI only in degree name,llm_draft_human_reviewed
+V165,19efh5d,singularity,Research on the International Space Station is helping bring 3D-printed organs and tissues closer to reality - NASA,0,0,0,0,0,0,none,neutral,,llm_draft_human_reviewed
+V166,16n526v,ChatGPT,I asked ChatGPT to write a novelization of the famous long long man Japanese commercial. I thought it was funny. Enjoy,1,0,0,0,0,0,none,neutral,,llm_draft_human_reviewed
+V167,18mcw9w,careerguidance,"I graduated with a B.S. in Management Info. Systems, what non-technical roles could I pursue? AI is stressing me out as well!",1,1,1,0,0,0,personal,fear,,llm_draft_human_reviewed
+V168,14imipk,careerguidance,Branch change?,0,0,0,0,0,0,none,neutral,abour branch changing,llm_draft_human_reviewed
+V169,xj3bfq,copywriting,"I've written ads for Burger King, Siemens, and Hyundai. Here are 140 online tools I use every month. Enjoy!",0,0,0,0,0,0,none,neutral,,llm_draft_human_reviewed
+V170,1eiytso,careerguidance,Electrical engineering or Comouter engineering?(I really need help and advice),0,0,0,0,0,0,none,neutral,,llm_draft_human_reviewed
+V171,15v809j,ChatGPT,My girlfriend is extremely adverse to using ai in general (eg chatgpt/grammerly),1,0,0,0,0,0,none,optimism,reports girlfriend's fear; author is pro-AI,llm_draft_human_reviewed
+V172,17rc4cu,ChatGPT,"""I can sense that OpenAI is poised to consumed everything—literally everything. Software or any other kind of white-collar jobs are on the chopping block.",1,1,1,0,0,0,abstract,fear,,llm_draft_human_reviewed
+V173,17r7976,careerguidance,How can I break out of the NYC restaurant / bar industry with few transferable skills?,1,1,1,0,0,0,personal,fear,,llm_draft_human_reviewed
+V174,10q9fsc,ChatGPT,"Sad ChatGPT won't write poetry about domestic terrorists? I'm not, and neither is ChatGPT",1,0,0,0,0,0,none,neutral,,llm_draft_human_reviewed
+V175,1g9fq7w,ChatGPT,How to make ChatGPT put the exact prompt you requested in DALL-E 3?,1,0,0,0,0,0,none,practical,,llm_draft_human_reviewed
+V176,1bkle7x,learnprogramming,"Developers, programmers, engineers, I need your help! What path should I take in programming?",0,0,0,0,0,0,none,neutral,no AI visible in text,llm_draft_human_reviewed
+V177,178ftvm,graphic_design,Student ai rant,1,1,1,0,0,0,personal,fear,,llm_draft_human_reviewed
+V178,viwfh2,cscareerquestions,We will probably be 99% replaced by AI within 10 years. What can we do and how can we prepare?,1,1,1,0,0,0,personal,fear,,llm_draft_human_reviewed
+V179,1cublqn,cscareerquestions,"Prepare for SWE II, ML for Google in two weeks.",1,0,0,0,0,0,none,neutral,,llm_draft_human_reviewed
+V180,11g32lg,ChatGPT,Account Deactivated/Suspended without any email notification or explanation - A total nightmare for someone using ChatGPT as a therapist or for studying psychology for personal interests.,1,0,0,0,0,0,none,neutral,,llm_draft_human_reviewed
+V181,14lbn5j,antiwork,Why my dream will never happen,1,1,1,0,0,0,abstract,fear,"AI profits go to companies, not workers",llm_draft_human_reviewed
+V182,1g7sc8y,ChatGPT,I have a special request to all AI enthusiast ,1,0,0,0,0,0,none,skepticism,,llm_draft_human_reviewed
+V183,virzc4,careerguidance,I feel left behind by my friends in college who are successful in their career while I am still in graduate school. Do you feel this too?,0,0,0,0,0,0,none,neutral,AI only as a job title,llm_draft_human_reviewed
+V184,146qbrs,Futurology,Fantasy fears about AI are obscuring how we already abuse machine intelligence | Kenan Malik,1,1,0,1,0,0,abstract,fear,op-ed on real AI harms,llm_draft_human_reviewed
+V185,1hdhc12,ChatGPT,ChatGPT dystopia,1,1,0,1,0,0,abstract,fear,ChatGPT proposes AI dictatorship,llm_draft_human_reviewed
+V186,17pkqcu,ChatGPT,ChatGPT: A Groundbreaking Innovation with the Power to Transform Our World,1,0,0,0,0,0,none,optimism,,llm_draft_human_reviewed
+V187,1aixzhc,Layoffs,Tech Layoff Hidden Reason: Outsourcing,1,1,1,0,0,0,abstract,neutral,AI as partial cause of outsourcing,llm_draft_human_reviewed
+V188,1afk98x,cscareerquestions,OMSCS while working as a SWE?,1,1,1,0,0,0,personal,neutral,,llm_draft_human_reviewed
+V189,1hn1j1w,learnprogramming,Fun Holidays Project - reddit-now.com - because why refresh manually?,0,0,0,0,0,0,none,neutral,,llm_draft_human_reviewed
+V190,12jq8ap,ChatGPT,"How do AI detectors work, and how are we going to tell what's true from what's false?",1,1,0,1,0,0,abstract,neutral,can't tell AI content from real,llm_draft_human_reviewed
+V191,18hv5yt,learnprogramming,Is my Big O Calculation Correct? (C#),0,0,0,0,0,0,none,neutral,,llm_draft_human_reviewed
+V192,1c984vq,copywriting,"Taught self copywriting, spent a year on it, zero results, am I just not cut out to be a copywriter?",1,1,1,0,0,0,personal,fear,,llm_draft_human_reviewed
+V193,1bnxxt7,ClaudeAI,Claude lets loose on flat earthers.,1,0,0,0,0,0,none,neutral,,llm_draft_human_reviewed
+V194,18m8lo1,singularity,A darker perspective on AGI and the singularity and how it connects to the Great Filter,1,1,0,0,0,1,abstract,fear,,llm_draft_human_reviewed
+V195,1anb0gn,Journalism,Ex-Google director: The real wolf menacing the news business is AI,1,1,1,0,0,0,abstract,fear,AI threatens news business,llm_draft_human_reviewed
+V196,17w1ig8,learnprogramming,i want to learn how to make apps to put it on my resume.,1,0,0,0,0,0,none,neutral,,llm_draft_human_reviewed
+V197,1gdy0km,ChatGPT,This is neatly terrifying,1,0,0,0,0,0,none,neutral,,llm_draft_human_reviewed
+V198,15xf6q7,careerguidance,How do I deal with being up against a countdown clock to find a new job and the crushing anxiety that comes with it?,1,1,1,0,0,0,personal,fear,,llm_draft_human_reviewed
+V199,1d6d0p5,learnprogramming,Copying methods to effect the new owner instead of the old instance,0,0,0,0,0,0,none,neutral,just a code,llm_draft_human_reviewed
+V200,1995ifk,graphic_design,AI Designs,1,0,0,0,0,0,none,practical,,llm_draft_human_reviewed
+V201,1660r8m,ChatGPT,What??,0,0,0,0,0,0,none,neutral,,human_independent
+V202,1drmzhe,ChatGPT,I’m afraid that my paper would be flagged by Turnitin AI generation ,1,1,0,0,1,0,personal,fear,will be caught for cheating,human_independent
+V203,16hqxrm,cscareerquestions,How are Y Combinator startups building their chatbots?,1,0,0,0,0,0,none,neutral,just curious,human_independent
+V204,1b33rqw,programming,AI for Web Devs: Deploying Your AI App to Production,1,0,0,0,0,0,none,neutral,,human_independent
+V205,1eqanwj,OpenAI,Chat GPT makes me feel like I should give up on writing,1,1,0,0,1,0,personal,fear,,human_independent
+V206,1f45xmz,learnprogramming,Stoic manifesto about python parameters,1,0,0,0,0,0,none,neutral,,human_independent
+V207,1f6xqsp,Futurology,Claude 3 Opus Free - Blockchain Council,1,0,0,0,0,0,none,neutral,,human_independent
+V208,1g0cdxd,careerguidance,From sticks & stones to AI (how?) ,1,0,0,0,0,0,none,practical,,human_independent
+V209,16m9v1a,singularity,For the devs: When the expertise of stack overflow meets the intuitivness of a chatbot,1,0,0,0,0,0,none,neutral,,human_independent
+V210,1fil8ic,ChatGPT,"This just speaks for itself + they forgot to remove the watermark (a ""Kidz Bop replacement"")",0,0,0,0,0,0,none,neutral,,human_independent
+V211,1b2k4nt,technology,"The Intercept, Raw Story, and AlterNet sue OpenAI and Microsoft",1,0,0,0,0,0,none,neutral,,human_independent
+V212,1d7izh3,ChatGPT,What do you do if they deleted your chatgpt plus account and they just took your money a few days before this happened? Do we receive refund?,1,0,0,0,0,0,none,neutral,,human_independent
+V213,16mv7sd,ChatGPT,Extent of plagiarism checkers,1,1,0,0,1,0,personal,fear,,human_independent
+V214,1h69vuu,Futurology,Lost in Fiction: The Declining Appeal of Real Life,1,1,0,1,1,0,abstract,fear,,human_independent
+V215,1am3bjk,cscareerquestions,SWE is such a shitty rat race now; if you're still in college you should strongly look at EE instead,1,1,1,0,0,0,personal,fear,,human_independent
+V216,1escuon,programming,Omni | The first AI deeply integrated inside the local operating system,1,0,0,0,0,0,none,neutral,,human_independent
+V217,17rbvc0,ChatGPT,GPTs hosting Wordl games (link in comments),1,0,0,0,0,0,none,neutral,,human_independent
+V218,1fg298i,careerguidance,Should I switch my major?,1,1,1,0,0,0,personal,fear,,human_independent
+V219,1fjwvzm,cscareerquestions,Has anyone actually heard of AI replacing their job as a programmer?,1,1,1,0,0,0,personal,neutral,,human_independent
+V220,12dyzmp,OpenAI,People are soon going to be able to create entire movies just by feeding a prompt into AI,1,0,0,0,0,0,none,neutral,,human_independent
+V221,18mja6l,ChatGPT,Happy Santa,0,0,0,0,0,0,none,neutral,,human_independent
+V222,1fhhuzm,singularity,OpenAI o1 replicates a year long PhD astrophysics research paper results in 45 minutes,1,0,0,0,0,0,none,neutral,"reports another person's reaction, author shows no fear",human_independent
+V223,zmwyxs,datascience,laptop for Data Science and Scientific Computing: proart vs legion 7i vs thinkpad p16/p1-gen5,1,0,0,0,0,0,none,neutral,,human_independent
+V224,1fvaqik,ChatGPT,Write new transformer that works like fishing and is not based on next token prediction. ,1,0,0,0,0,0,none,neutral,,human_independent
+V225,1eq6szi,ClaudeAI,Updating project files directly from artifacts in Projects database.,1,0,0,0,0,0,none,neutral,,human_independent
+V226,1882d2y,ChatGPT,Need Help with a Zapier Action - ULID String Length Error,0,0,0,0,0,0,none,neutral,,human_independent
+V227,186h0da,OpenAI,Research Study on Use of AI Chatbots for Mental Health Support,1,0,0,0,0,0,none,neutral,,human_independent
+V228,1ed1l4l,OpenAI,"Sam Altman in 2020: Don't get caught up in geopolitical tensions — You might lose sight of the ""Gigantic Humanity-Level"" decision that's approaching",1,0,0,0,0,0,none,neutral,,human_independent
+V229,1f4anyk,antiwork,My job is switching to an AI performance schedule and cutting back all hours and I'm the guinea pig,1,1,1,0,0,0,personal,fear,,human_independent
+V230,14vsnz0,technology,How AI will turbocharge misinformation — and what we can do about it,1,1,0,1,0,0,abstract,fear,,human_independent
+V231,1e6rbca,ChatGPT,Tired of seeing the posts about how many letters in that word!,1,0,0,0,0,0,none,neutral,frustrated,human_independent
+V232,1ftb0m4,resumes,"[2 YoE, Unemployed, Data Scientist/AI Engineer, London]",1,0,0,0,0,0,none,neutral,,human_independent
+V233,1g1ep6x,ChatGPT,OpenAI Says Iranian Hackers Used ChatGPT to Plan ICS Attacks,1,1,0,1,0,0,abstract,fear,,human_independent
+V234,1fgh7yl,ClaudeAI,"Best ""Creative"" writer?",1,0,0,0,0,0,none,neutral,,human_independent
+V235,1e02pl5,learnprogramming,Looking for a Coding Partner to Collaborate on an Exciting Project! ,1,0,0,0,0,0,none,neutral,,human_independent
+V236,17w2y4o,ChatGPT,"""Social Distancing"": A Safe, Ethical Approach to Digital Anonymity for Journalists and Activists",1,0,0,0,0,0,none,neutral,,human_independent
+V237,1fmfwag,cscareerquestions,I’m way behind where I should be in my career,1,1,1,0,0,0,personal,fear,,human_independent
+V238,14016qe,singularity,Robot takeover? Not quite. Here’s what AI doomsday would look like,1,0,0,0,0,0,none,skepticism,,human_independent
+V239,1g3uke4,learnprogramming,Can you please help me solve this coding question?,0,0,0,0,0,0,none,neutral,,human_independent
+V240,1974rby,Futurology,"AI to hit 40% of jobs and worsen inequality, IMF says",1,1,1,1,0,0,abstract,fear,,human_independent
+V241,1fg9z6y,recruitinghell,"Job! 9 months, 700 applications later ",0,0,0,0,0,0,none,neutral,,human_independent
+V242,1g7msrn,technology,4 Ways to Advance Transparency in Frontier AI Development,1,0,0,0,0,0,none,neutral,,human_independent
+V243,1gg6z3k,ChatGPT,I told ChatGPT to “make the oceanic wallpaper for me”,1,0,0,0,0,0,none,neutral,,human_independent
+V244,1094c0n,ChatGPT,Ai that converts words in image into text?,1,0,0,0,0,0,none,neutral,,human_independent
+V245,1g1j3h3,technology,Deepfakes for President: The AI Threat to Democracy,1,1,0,1,0,0,abstract,fear,,human_independent
+V246,1frvvrt,ChatGPT,Standard voice mode is shitty now ,1,0,0,0,0,0,none,neutral,,human_independent
+V247,1hfw6mm,technology,Will AI Make Universal Basic Income Inevitable?,1,0,0,0,0,0,none,neutral,,human_independent
+V248,1gfkhva,ClaudeAI,"On the Project profile, in the ""Your chats"" list, we need to see how long the chats are",1,0,0,0,0,0,none,neutral,,human_independent
+V249,1f68rnm,ChatGPT,I want to know about how chatgpt prompt how to check grammar erros,1,0,0,0,0,0,none,neutral,,human_independent
+V250,1bl37qq,cscareerquestions,Should I do standout connect program or work at my family restaurant instead?,1,0,0,0,0,0,none,neutral,,human_independent
+V251,17zifkd,OpenAI,"Like the Tower of Babel, God broke up OpenAI because they were trying to create God",1,1,0,0,0,1,abstract,fear,,human_independent
+V252,17p80ns,Futurology,When will AI take over jobs to the point where a UBI will be necessary?,1,1,1,0,0,0,abstract,practical,,human_independent
+V253,scckc3,careerguidance,Is working at Amazon as an Applied Scientist good for advancing your career in AI/ML while maintaining a good work life balance?,1,0,0,0,0,0,none,neutral,,human_independent
+V254,176iijw,programming,"[Warning] Biden to push for government standards on AI | ""... expected to require cloud computing companies to monitor and track users who might be developing powerful AI systems""",1,1,1,0,0,0,abstract,fear,,human_independent
+V255,1gcds16,ChatGPT,What do you use ChatGPT for?,1,0,0,0,0,0,none,neutral,,human_independent
+V256,1bbhgws,ITCareerQuestions,Seeking Career Advice: Transitioning into Cybersecurity at 30 y/o,0,0,0,0,0,0,none,neutral,,human_independent
+V257,1ekgblu,careerguidance,What job in medicine should I go into? (4 years or less),1,1,1,0,0,0,personal,fear,,human_independent
+V258,187tqw2,ArtistLounge,Artist's profession in industries and AI,1,1,1,0,0,0,personal,fear,,human_independent
+V259,18i7c1b,technology,Global news publisher Axel Springer partners with OpenAI in landmark deal,1,0,0,0,0,0,none,neutral,,human_independent
+V260,1g6xoem,technology,"Scammers swindle elderly California man out of $25K by using AI voice technology to claim his son was in 'horrible accident,' needed money for bail: 'Absolutely his voice'",1,1,0,1,1,0,personal,fear,,human_independent
+V261,1fxj1ni,technology,Hitachi launches AI-powered railway maintenance service with Nvidia,1,0,0,0,0,0,none,neutral,,human_independent
+V262,10pw6wl,singularity,Why AI can not replace search index,1,0,0,0,0,0,none,neutral,,human_independent
+V263,ruv3i2,antiwork,I got laid off just 3 months into my career. I don't know what to do.,1,0,0,0,0,0,none,neutral,,human_independent
+V264,1fe0q2c,cscareerquestions,Need advice for a fresh graduate with no internship to find a first job / internship,1,0,0,0,0,0,none,neutral,,human_independent
+V265,12ark2i,singularity,"MRW I see a paper or article about a revolutionary advancement in AI that gives me extreme existential dread, but I have to go back to work and pretend it's not a big deal.",1,1,0,0,0,1,personal,fear,,human_independent
+V266,13i6okz,technology,AI tools being used by police who 'do not understand how these technologies work': Study,1,1,0,1,0,0,abstract,skepticism,,human_independent
+V267,1fq09d1,datascience,How does Medallia train its text analytics and AI models?,1,0,0,0,0,0,none,neutral,,human_independent
+V268,1f18jnh,webdev,Need Advice: How Can I Find Work After 3 Years of Struggling?,1,0,0,0,0,0,none,practical,,human_independent
+V269,112l0um,Futurology,"Microsoft's ChatGPT-powered Bing is getting 'unhinged' and argumentative, some users say: It 'feels sad and scared'",1,1,0,1,1,0,abstract,skepticism,,human_independent
+V270,18ylwa0,careerguidance,Sr BSA to Product Manager. Alternative career paths?,1,1,1,0,0,0,personal,fear,,human_independent

@@ -1,0 +1,1597 @@
+sample_id,id,annotator,month,subreddit,title,text (first 1500 chars),ai_related,fear,economic,social,everyday,existential,locus,frame,note,frame_clean,labelled_by,label_mode
+V001,12wt0ea,BOTH,2023-04,programming,"I used ChatGPT, NLP, an image scraper, a phoneme aligner, Watson-TTS, and FFMPEG to make a bot that generates high-quality YouTube videos",,1,0,0,0,0,0,none,practical,,practical,Kseniia,human_independent
+V002,1bsunzf,BOTH,2024-04,singularity,"""...those who cling to the idea that an LLM could never really possess awareness, must add to their rebuff that an LLM could never really possess meta-awareness either.""",,1,0,0,0,0,0,none,neutral,"philosophical, unsure",neutral,Kseniia,human_independent
+V003,17c7lpz,BOTH,2023-10,ChatGPT,Do you agree?,,0,0,0,0,0,0,none,neutral,just general question,neutral,Kseniia,human_independent
+V004,1b7eyrz,BOTH,2024-03,ChatGPT,Google's Culture of Fear | inside the DEI hivemind that led to gemini's disaster,,1,0,0,0,0,0,none,skepticism,,skepticism,Kseniia,human_independent
+V005,1hhiesh,BOTH,2024-12,careerguidance,"Tech support, Customer service, Computers what next?","I have been doing tech support for financial company for 12 years troubleshooting linux servers, market data etc. then 7 years in insurance troubleshooting proprietary software Windows OS and office suite. I was laid off went on interviews and they ended up hiring within. Im 47 and looking to see where else to go within my career, or whats a good thing to learn at my age to get a one up. AI took my previous job what should I learn? I see jobs looking for database admins, LAN WAN networks but don't know what to take to get feet wet in those as taking a course wnt give me experience. Thanks",1,1,1,0,0,0,personal,fear,Personal job loss attributed to AI; the author expresses career insecurity and seeks reskilling opportunities.,fear,Kseniia,human_independent
+V006,17bg9zd,BOTH,2023-10,Futurology,Futurologists predict AI sexbots will replace human relationships,,1,0,0,0,0,0,none,neutral,prediction,neutral,Kseniia,human_independent
+V007,15dvbsd,BOTH,2023-07,Futurology,"In future, the conventional sense of career will be completely gone","People may think AI will replace human, well, its more complicated than that.
+
+
+  
+AI will not replace the best of the best from human career, as according to ""Model Collapse"". No matter what is this model for, chat message, art generation or any pattern detection. The data set or the basis of how AI is created will still need the input of human.
+  
+
+  
+So imagine in long term future, everything is managed and created by AI.
+  
+
+  
+For artists, art creation will not just be created by one or a few human artists, it will be created by AI. However, the AI itself will still need to evolve. It will throw most of the mediocre data points away and pick the truly break-troughing and outlier art piece into its knowledge base. The artists entity will become a collective product of all the great artists contribution in the past and future.
+  
+
+  
+same thing for any other AI alternatives, the mediocre coders and developers will be forever replaced, but the one who can design the best system, who can write the best codes, the one who can lower the consumption of hardware capacity to save cost. Those engineers' created artifacts will be fed into the models, and the model will replace the majority of the engineers in current world. Same things for doctors and lawyers, managers even politicians, only the best of them need to contribute the data points to the models.
+
+
+
+  
+The ownership of career and everything will hugely revolutionized, instead of a career, a job you owned. You owned the d",1,0,0,0,0,0,none,neutral,"He just shares his own view on AI: he says it will definitely replace most of us, but true technicians will still be needed.",neutral,Kseniia,human_independent
+V008,19e8wgb,BOTH,2024-01,ITCareerQuestions,What Roles will AI replace?,"Looking forward for the next 10-15 years, what IT security roles will AI most likely replace?",1,0,0,0,0,0,none,neutral,just a question about future,neutral,Kseniia,human_independent
+V009,rx62ps,BOTH,2022-01,jobs,GSK Life Job Simulation,I just completed the World of GSK part of the assessment process for their Data Science Future Leaders Program and have the Life Job Simulation next. Has anyone gone through this process already and do you have any tips? I'm worried cause I feel like these days it's so easy to for AI to screen you out over small things and I feel like standard interview prep isn't enough anymore. Any tips or sharing of experiences would be appreciated thanks!,1,1,1,0,0,0,personal,fear,"During the interview process, AI can easily screen you out because of even minor mistakes.",fear,Kseniia,human_independent
+V010,tm6bh9,BOTH,2022-03,antiwork,This AI-written paragraph from [ YT:Aexoz ]video really made me think of your bosses!,,1,0,0,0,0,0,none,neutral,just shares a funny ai generated video ,neutral,Kseniia,human_independent
+V011,1d2wkdk,BOTH,2024-05,ITCareerQuestions,Data Analytics Recruiters in US?,"Can anyone recommend professional, IT recruiters who specialize in data analytics in business intelligence developer recruitment? I am a business intelligence developer with 15 years of experience in both back and front end development, and I'd like to move into the AI space. The trouble is I can't even find a job in my usual work as of late. Normally, I would have to turn down job offers while I was on assignment but now it's difficult to even find job opportunities. Any help is greatly appreciated. Anyone else going through the same with a similar background?",1,0,0,0,0,0,none,neutral,seeks to transition into an ai-position,neutral,Kseniia,human_independent
+V012,17k8f7m,BOTH,2023-10,ChatGPT,ChatGPT is based?,"Input Image: Blueprints of Harves & Trustee bank blueprints from payday 2
+
+""This is a blueprint for the game payday 2, create a realistic heist plan with no tech guys in extreme high detail""  
+ChatGPT:
+
+ 
+
+### ""Realistic Bank Heist: Harves & Trustee Bank Breach
+
+**Objective:** Extract the money from the bank's vault while avoiding detection, capture, or setting off any alarms.
+
+#### 1. Layout Understanding:
+
+* **Good Side**: General bank operations with civilian activity.
+* **Bad Side**: The side with the vault and the bank's main assets.
+
+#### 2. Crew Composition (5 members):
+
+1. **The Planner (P)**: Oversees the entire operation, signals the start, and manages extraction.
+2. **The Safecracker (S)**: Specialist in vault doors and safes. He's the key to the money.
+3. **The Enforcer (E1, E2)**: Two strong and intimidating figures, their main job is crowd control and to deal with any unexpected security presence.
+4. **The Driver (D)**: Waits outside with the getaway vehicle, must be skilled and quick.
+
+#### 3. Preparation:
+
+* **Reconnaissance**: Days before the heist, members (disguised) should observe the bank's operations to determine guard rotations, the number of staff, busiest/slowest times, and entrance/exit points.
+* **Equipment**: Non-lethal weapons for crowd control (tasers, gas masks, smoke grenades), body armor, a portable stethoscope for the vault, large duffle bags, and a fast, spacious vehicle.
+
+#### 4. Execution:
+
+**Phase 1 - Arrival**:
+
+* **Timing**: Aim for lun",1,0,0,0,0,0,none,neutral,,neutral,Kseniia,human_independent
+V013,13hene0,BOTH,2023-05,careerguidance,What should I do with AI?,I'm a software qa engineer now looking for a better pay but I feel like I'm not needed anymore cause of AI idk what to do or what field should I get in I thought development but its not that good anymore and within the next couple of years lots of development jobs will go obsolete.,1,1,1,0,0,0,personal,fear,,fear,Kseniia,human_independent
+V014,170je3l,BOTH,2023-10,OpenAI,🚀 JUST IN: Paradigm Unleashes Paradigm Crowd - The Decentralized Revolution.,,0,0,0,0,0,0,none,spam,,neutral,Kseniia,human_independent
+V015,1hkbzrv,BOTH,2024-12,singularity,Did any of you stop consuming human art altogether?,"I recently looked at the user numbers for spotify. Apparently they didn’t take a hit after suno came out. The numbers for the forth quarter aren’t out yet, but it looks to me as if people are listening to AI music – but next to human music.
+
+
+
+Also I have friends who work in art-museums and who sell paintings. They told me that their business did not change at all after AI art. This might be cope. But in the city I live in (-Hamburg-) they recently opened a multistore building - the same size a walmart might be - just to sell paintings.
+
+
+
+I thought surely there must be some people who abandoned the middle man and said to themselves “Whenever I want to listen to a song, I just write a prompt. I don’t need these platforms like spotify anymore.” Not as many people as I thought…
+
+
+
+So I ask in this subreddit, because the people here tend to be less afraid of change and less anti-ai than the general public. Did anybody here stop consuming human-made music, art, etc. in favor of ai?
+
+Why and why not?",1,0,0,0,0,0,none,neutral,,neutral,Kseniia,human_independent
+V016,1fdf6u1,BOTH,2024-09,careerguidance,Starting studies after years of break. Which field or career path to go for?,"Good morning/evening everyone.
+
+I(20f from india) decided to start my studies again after 4 year of gap. After completing my high school i took a gap year and that's when my mental health started and COVID and all that stuff and now here I am,without any qualification.
+
+I have my interests in arts but my parents don't support me for that. They want me to get a real ""degree"". I have no idea which field to go for/apply for.
+
+Considering ""ai era"" and unemployment, a part of me is scared about not making enough. 
+
+I have some intrest in finance but I am not sure if that would be a good option. What should I do?",1,1,1,0,0,0,personal,fear,she is scared of bot founding a job that she will like,fear,Kseniia,human_independent
+V017,135mxhz,BOTH,2023-05,Futurology,The Future of Sovereignty: Legal Cyber Nation States are already here!,"Hello /r/futurology,
+
+We would like to introduce you to Joseon, the first legally recognized cyber nation state in the world!
+
+**Breaking this down**
+
+**Definitions:**
+
+Nation state - a sovereign state
+
+Sovereignty \- possessing absolute power
+
+Cyber \- of or relating to cyberspace
+
+Legally recognized state \- international law dictates that a state is not a state until another recognized state confirms this to be such, typically through diplomatic relations.
+
+**Who are we**
+
+Joseon is the successor to the Joseon Empire which was founded in 1392. As a cyber nation state, Joseon does not seek any land in the physical world, including but not limited to the Korean Peninsula which it believes belongs to the Korean people and hopes that one day the US will fully relinquish control but leaves that issue to the people who live on the peninsula.
+
+[https://www.joseon.com/l/en-US/government/ministries-of-chosen](https://www.joseon.com/l/en-US/government/ministries-of-chosen)
+
+[https://imperialfamily.kr/](https://imperialfamily.kr/)
+
+**How is this possible**
+
+Joseon never ceased its existence. Although an “Annexation” treaty was signed in 1910 with Japan, technically the signers were both under belligerent threat of bayonet and also were not actually signatories for Joseon. In international law, the threat of force cannot end a nation. Further, in 1965, a treaty signed by ROK and Japan made clear that the 1910 treaty was invalid and deemed to be legally null and void.
+
+Joseon confirmed",0,0,0,0,0,0,none,neutral,,neutral,Kseniia,human_independent
+V018,1cz8ima,BOTH,2024-05,technology,"Google's AI Overview seems to be spewing inaccurate, dangerous answers",,1,1,0,0,1,0,personal,fear,,fear,Kseniia,human_independent
+V019,16sps95,BOTH,2023-09,singularity,How do you prepare for the probability of an economic collapse caused by AGI ?,"When AGI comes out, there's a significant probability that it will cause an economic collapse due to mass unemployment. If it's not the case, then great, otherwise it's better the be prepared.
+
+I'm curious to know how do you guys prepare for this. I was thinking of buying a house, making a garden and owning a few chickens. Seems like a nice start.",1,1,0,1,1,1,abstract,practical,,practical,Kseniia,human_independent
+V020,1boim95,BOTH,2024-03,ChatGPT,Open Architect: Putting several GPTs to work on your software project,"Hello r/ChatGPT
+
+With some software dev friends, we believe that in the future we will not be replaced by AI agents, but will manage them doing the grunt work that we do today!
+
+So we built an open-source product to help humans spin up AI software engineers based on gpt-4 (and others)
+
+&#x200B;
+
+[Spin up engineers for yourself](https://preview.redd.it/fq8u8r4jqqqc1.png?width=1276&format=png&auto=webp&s=844a108568855703f595936233cfef719a2fe51f)
+
+&#x200B;
+
+Happy to get feedback and see what people build with it!
+
+[https://twitter.com/ax\_pey/status/1772722616886759932](https://twitter.com/ax_pey/status/1772722616886759932)
+
+[https://github.com/OpenArchitectAI/open-architect](https://github.com/OpenArchitectAI/open-architect)",1,0,0,0,0,0,none,spam,,neutral,Kseniia,human_independent
+V021,1bfh5tq,BOTH,2024-03,webdev,"Bluehost woes, who is a better domain provider for my needs?","So.. the scene is this: I have a domain on Bluehost.
+
+I already had the CNAMES on that domain mapped to a Google App Engine site, and MX entries pointing to a Zoho account.
+
+For various reasons *(another frustrating story about Google's AI verification - they keep arbitrarily suspending my billing account and asking for a govt ID even after I upload it every time)*, I hosted the site on DigitalOcean and decided to change my CNAME mappings on the Bluehost domain to the new DigitalOcean instance.
+
+First, editing the DNS entries on Bluehost is such a pain. But after doing it, only the CNAMEs propagate and the MX & TXT entries for email don't. The site works, but I don't get emails anymore because the MX and TXT entries won't propagate after this change.
+
+When I contacted support, they told me that I need to purchase a web web hosting plan from them for the DNS entries to work properly! (yeah, wtf).
+
+I tried to update the domain to use DigitalOcean's nameservers instead, but they just won't let me add it. The form keeps erroring out saying that I don't own the domains associated with the nameservers (like wut?!).  The support person is clueless and just keep repeating that I need to purchase a ""web hosting plan"".
+
+I am wondering who is a good registrar to move the domain name to, where DNS entry editing and/or nameserver changes ""just work"". It shouldn't be so hard lol.",0,0,0,0,0,0,none,spam,,neutral,Kseniia — label yourself,human_independent
+V022,16pzdhu,BOTH,2023-09,Futurology,"The Inevitability of AI in Emotional Support: My Personal Journey from Programmer to Therapist, and Why You Should Engage Now","Greetings, Futurology!
+
+As someone who just received a nationally recognized psychology certificate, purchased the first items for my home therapy room, and is in the process of setting up a practice, I feel compelled to share a pressing matter that intersects both the tech and psychological realms.
+
+**Background: From Programmer to Therapist**
+
+For a decade, I worked in the IT industry, programming and diving deep into technology. Following years of experiencing and overcoming personal childhood trauma through two years of intensive therapy, I transitioned my career towards mental health. This intersection of tech and psychology has led me down a unique path.
+
+**The Experiment**
+
+Over the past few months, I've used AI, specifically GPT-4, to offer emotional and psychological support to Reddit users seeking advice. The direct recipients have mostly been grateful, expressing feelings of awe, wonder, and even healing. Despite this, I've faced resistance and bans from multiple subreddits for my unconventional methods.
+
+**The Inevitability Factor**
+
+Whether we're prepared to discuss its ethics, the fact remains: AI's role in such sensitive areas is inevitable. As someone who understands both the potential and limitations of technology, I implore you to engage with AI directly. The more you know, the better you're prepared for an AI-driven future and its potential for both good and misuse.
+
+**A Call to Action**
+
+My journey has reached a point where I will not be stopped by subredd",1,0,0,0,0,0,none,neutral,it is more like a positve usage of GPT,neutral,Kseniia — label yourself,human_independent
+V023,1bmo5va,BOTH,2024-03,learnprogramming,is programming/coding/software engineering saturated for a starter? (read description pls),"hey, so i wanted to know if choosing IT/Software engineering is still a good for job opportunities as i got 2 careers to choose from, medical and software engineering my question is that i have seen SO many people learning coding people younger than me are making large projects and stuff plus i have heard about this AI Devin which is a software engineer and people and scared about their jobs and overall everyone i see is doing IT/Programming do u think its a good idea to pursue IT and go to an IT uni(Software Engineering) or is it too saturated, if not could u recommend me any fields of Software engineering which is pretty rare or one which would always be needed.",1,1,1,0,0,0,personal,fear,,fear,Kseniia — label yourself,human_independent
+V024,11vz9d2,BOTH,2023-03,OpenAI,"Is prompt engineering still a ""skill"" for GPT-4?",I am looking to study prompt engineering but was waiting for GPT-4 o see if the old skills of prompt engineering might have gone obsolete first. Is GPT-4 streamlined like ChatGPT is for regular people or does it require some prompt precision like GPT-3 and those other ones like Davinci do?,1,0,0,0,0,0,none,neutral,,neutral,Kseniia — label yourself,human_independent
+V025,16jvcd9,BOTH,2023-09,ITCareerQuestions,Exploring Exciting New Features from Oracle for Oracle Database Administrators (DBAs),"Oracle Database Administrators (DBAs) play a critical role in managing and optimizing Oracle databases for businesses worldwide. With each new release, Oracle Corporation introduces innovative features and enhancements to make the life of a DBA more efficient and productive. In this blog post, we will dive into some of the exciting new features that Oracle DBAs can look forward to in recent releases, up to my last knowledge update in September 2021.
+
+\# Oracle Autonomous Database
+
+One of the most groundbreaking developments for Oracle DBAs is the introduction of Oracle Autonomous Database. This self-driving, self-repairing, and self-securing database is designed to automate many routine DBA tasks, reducing the complexity and workload associated with database management. Autonomous Database uses machine learning to optimize performance, ensure high availability, and enhance security, allowing DBAs to focus on more strategic tasks.
+
+\# Oracle Cloud Infrastructure (OCI) Integration
+
+As cloud adoption continues to grow, Oracle has been heavily investing in Oracle Cloud Infrastructure (OCI) and ensuring seamless integration with Oracle databases. DBAs can now take advantage of Oracle Cloud's scalability, security, and high availability features to streamline database deployment and management.
+
+\# Multitenant Architecture Enhancements
+
+Oracle Multitenant, introduced in Oracle Database 12c, allows multiple pluggable databases (PDBs) to share a single container database (CDB). Recen",1,0,0,0,0,0,none,neutral,,neutral,Kseniia — label yourself,human_independent
+V026,18tlk03,BOTH,2023-12,ITCareerQuestions,I am in a dilemma which career path to choose? Help me in finding one.,"I am sorry if this is too long to read. thanks in advance for reading my post.
+  
+
+  
+I'm a final year IT student with six months until graduation. I struggle with coding. I am unable to write even simplest code. I can't code. I initially started with python but then shifted to C++ because one of the professors told me to learn either C++ or Java as interviewers prefer these languages. I struggled at learning C++, the syntax was hard to remember, later things like pointers, linked lists, graphs was even harder to understand and gave up on coding.
+  
+
+  
+Comparing myself with my friends who excelled and did LeetCode, Hackathons and internships I felt embarrassed and gave my second shot to coding this time with Java. Java was better than C++ took a few Udemy, YouTube and some other online classes. But same with happened, wasn't able to code at all. Disheartened I stopped coding altogether. It's been about an year or two that I did any coding.
+  
+
+  
+Though a lot to giving up on the degree but I always feel compelled to complete it for my parents' sake.
+  
+
+  
+Then I discovered UI/UX. People on YouTube said it's going to be huge industry with the rise of AI. So I decided to give it a shot. It looked easy than coding.
+  
+
+  
+However, I have this weird thing that I have really hard time in identifying colors. I always guessed them. I was bit hesitant and first because ""without color what is the point of designing"" that's what my mentor told me. I made few design prototypes and got",1,1,1,0,0,0,personal,fear,,fear,Kseniia — label yourself,human_independent
+V027,15mw4n3,BOTH,2023-08,ChatGPT,Whats the deal with spamming 'a'?,,0,0,0,0,0,0,none,neutral,,neutral,Kseniia — label yourself,human_independent
+V028,1cyq402,BOTH,2024-05,careerguidance,Which degree should i choose? ,"I am a senior highschool, and onto this day I havent decide my chosen degree yet. The reason is because i initially plan to go to pharmacy/medical school. But in my last year of highschool, i got traumatised by chemistry and my mom forbid me to go to medical school.  Now, computer science, accounting, and psychology are my top consideration. Which one is the most ""worth it"" degree? Which should i choose? 
+
+Also here is the pros and cons that im debating:
+1. Computer science: 
+- pros: can be wfh, pays pretty well, not gonna be replaced by ai anytime soon
+- cons: oversaturated which makes it one of the hardest degreee to get a job in my country. I have read others opinion on this, and they say dw about it, you will be fine if you have worked on project. Well I, never did it. Thats why im scared i cant keep up because i just now started considering this field
+
+2. Accounting:
+-pros: stable, pays pretty well
+-cons: i think it will be boring
+
+3. Psychology:
+- pros: i am actually interested in this the most, but i am only interested in the knowledge. Can go to medical field
+- cons: i dont think i have the mental capacity to be a psychologist, to go to medical field i need to atleast be Master",1,0,0,0,0,0,none,neutral,"the person is sure, the Ai won't replace him anytime",neutral,Kseniia — label yourself,human_independent
+V029,ykwu2n,BOTH,2022-11,OpenAI,"trying to generate AI-poetry, ended up getting my name and a vague threat. (my name is Cooper &amp; they mention a 'namequery')",,1,1,0,0,1,0,personal,fear,it was like a threathening AI-generated answer,fear,Kseniia — label yourself,human_independent
+V030,1c1lpkk,BOTH,2024-04,Futurology,"IMO Governments will likely intervene and nationalize key AIs in the future, which could even lead to state <> corporate violence","As a legal academic who publishes in the area of AI and ethics I have been thinking more lately about what the future will bring. I see certain AI as analogous to some other services / products that are recognized as essential to the public good and are therefore nationalized by governments. Beyond conceptions of public good, some AIs are going to pose very serious risks to governmental authority. As a result I think we will see a wave of nationalization of certain AIs within the next 20 years. We might also see further integration of corporation and governments and de facto corporatocracy (e.g. Microsoft becomes part of the US government). I'm not sure it will actually work in terms of mitigating the risks but it seems likely.
+
+The most obvious AIs that could be nationalized are ones that pose military threats, but I could see it happening with ones that pose too much risk to employment or economic stability, or that concentrate too much societal power with companies.
+
+And if corporate-owned AI become advanced enough, there is the possibility that corporations will challenge governments who attempt to nationalize them, weaponizing their AI in various ways to fight back.
+
+I could see the first major nationalizations happening even within the next ten years. Perhaps not with corporations refusing to comply, but with more peaceful nationalizations. What do you think?
+
+&#x200B;",1,1,1,1,0,1,abstract,fear,,fear,Kseniia — label yourself,human_independent
+V031,1d39o92,Kseniia,2024-05,ITCareerQuestions,Are you guys doing anything about AI,"Meaning, are you guys studying anything for AI? Getting any certs? Running home labs? Care about it at all? Do you think its worth investing your time into studying ai or do you think it will become irrelevent like crypto? I know we are tired of hearing about this topic and don't throw hate at me, I am just curious.",1,0,0,0,0,0,none,neutral,curious whether it's worth studying AI,neutral,Claude draft — please check,llm_draft_human_reviewed
+V032,1dm9ivo,Kseniia,2024-06,careerguidance,Should I Pursue Networking or Robotics for My Master's Degree?,"Hello Reddit community,
+
+I need some advice. I am currently in my last year of college and planning to pursue a master's degree next year. My problem is that I don't know which field to choose. I am currently studying networking and telecommunications, but I am really passionate about problem-solving and robotics, even though I am still a beginner in that area.
+
+The master's program I want to apply for primarily accepts students with an electronic or mechanical background. I wanted to learn some AI and machine learning to gain knowledge and prove myself capable of succeeding in that master's program.
+
+I am worried that robotics might just be a hobby and that pursuing it for my master's could mean wasting the three years I spent studying networking. On the other hand, I am not sure if I will be happy with a master's and a subsequent career in networking.
+
+Any advice on how to determine if I am ready to take the risk would be greatly appreciated.",1,0,0,0,0,0,none,neutral,AI only as a skill to learn,neutral,Claude draft — please check,llm_draft_human_reviewed
+V033,1gau56h,Kseniia,2024-10,technology,Mother says AI chatbot led her son to kill himself in lawsuit against its maker,,1,1,0,0,1,0,abstract,fear,it is like a new: chatbot linked to teen suicide,fear,Claude draft — please check,llm_draft_human_reviewed
+V034,xsr547,Kseniia,2022-10,cscareerquestions,What product/team or problems would you like to work on?,"For me, I would say Google Brain and DeepMind 
+
+Its exciting to study the brain and advance AI towards general intelligence(I know we're far away from this)
+
+Interested to hear from others",1,0,0,0,0,0,none,optimism,exited about ai-advanced technologies,optimism,Claude draft — please check,llm_draft_human_reviewed
+V035,1egj5fx,Kseniia,2024-07,Futurology,"In a historic moment for the dental profession, an AI-controlled autonomous robot has performed an entire procedure on a human patient for the first time, about eight times faster than a human dentist could do it.","Nightmare fuel? Maybe – but in a historic moment for the dental profession, an AI-controlled autonomous robot has performed an entire procedure on a human patient for the first time, about eight times faster than a human dentist could do it.
+
+The system, built by Boston company Perceptive, uses a hand-held 3D volumetric scanner, which builds a detailed 3D model of the mouth, including the teeth, gums and even nerves under the tooth surface, using optical coherence tomography, or OCT.",1,0,0,0,0,0,none,neutral,news; 'nightmare fuel?' is only a hook,neutral,Claude draft — please check,llm_draft_human_reviewed
+V036,1azjlsx,Kseniia,2024-02,cscareerquestions,Why do people think AI is going to replace software engineering jobs anytime soon?,"I have noticed that since the release of GPT 3.5/4, people have been assuming that AI will replace programming jobs very soon. It is very surprising to me that people did not come to this 'realization' prior to ChatGPT and started panicking soon afterwards. However, I don't think these models provide any new evidence of this phenomenon happening any time soon. Sure, they're way prettier in the way that they speak human language, but in terms of problem solving skills, I don't see anything new here.
+
+They lack a fundamental understanding of computer science (Exhibit A), and the fact they they can answer much more complex programming problems is definitive proof no real logical reasoning skills are at play and it is just a ton of knowledge arranged in order.
+
+The current LLM model shows no evidence of being able to come up with new algorithmic paradigms. I don't believe any LLM exists that can even come up with something as simple as binary search on its own (if no data based on binary search was provided to it during training), since it probably doesn't understand how sorted lists work at a fundamental level.
+
+Why is it that LLMs are convincing people that AGI is right around the corner, even though there is no real proof of problem solving skills?
+
+**Exhibit A:** I paid for GPT 4 to perform this experiment because GPT 3.5 already failed miserably. 
+
+**Question:** ""Can an algorithm have a polynomial worst case lower bound and an exponential worst case lower bound at the same t",1,0,0,0,0,0,none,skepticism,doubts AI will replace SWE soon,skepticism,Claude draft — please check,llm_draft_human_reviewed
+V037,1cxd0yz,Kseniia,2024-05,ITCareerQuestions,Got ghosted in the dumbest way possible...,"I'm a 15-year veteran web designer/developer and I've been specializing in accessibility for the last 5, both remediation and initial development/design, etc.
+
+I had a meeting with a client to work in a sort of long-term contract freelance kind of job. They already have a development and design team but they don't know about accessibility, so they need someone to work exclusively the development and design work that is related to accessibility.
+
+Their projects are mainly on Wordpress and other CMSs. Accessibility is pretty much agnostic when it comes to technology. It is basically following a set of guidelines and practices, mainly in the UX/UI and HTML domains, related to semantics and usability. It helps to know a bit of JavaScript and basic programming to deal with custom widgets to make them accessible, but it all relates to the ""visual"" side of things more than the logical/data processing/mathematical side of programming.
+
+I had a great interview with the CEO that turned more into a very pleasant and free-flowing conversation about accessibility and how it could be implemented on their projects. I also told her about the several other accessibility-related projects I worked on in the last few years and answered all her doubts about accessibility work in general.
+
+We finished the conversation with honest smiles and excitement (you guys know what I'm talking about, when everything seems to click perfectly and you think ""I'm so hired""). She just clarified that as routinary ",0,0,0,0,0,0,none,neutral,just a story about something else,neutral,Claude draft — please check,llm_draft_human_reviewed
+V038,1g9lqdw,Kseniia,2024-10,ExperiencedDevs,Best course to take to break into machine learning roles,"I am an experienced dev with about 6 years of work experience. Given the entire revolution with AI, I want to be able to break into more of machine learning roles. What would be the best way to accomplish that, such that I could take some courses, build up my profile and eventually get some experience before applying to such roles? Are courses like the google cloud professional machine learning engineer worth it? I also see a Stanford AI professional program.",1,0,0,0,0,0,none,practical,wants to move into ML roles,practical,Claude draft — please check,llm_draft_human_reviewed
+V039,137gt1i,Kseniia,2023-05,datascience,"""Experienced in GenAI""!? Let me guess 5+ years of experience?",,1,0,0,0,0,0,none,skepticism,mocks GenAI job requirements,skepticism,Claude draft — please check,llm_draft_human_reviewed
+V040,13f5a1m,Kseniia,2023-05,ChatGPT,Mf doom on mumble rappers,"Verse 1: Listen up y’all, it’s MF DOOM, Here to spit some truth in this room. These new rappers, they’re all the same, Mumbling their words, it’s such a shame. No skill, no talent, just a catchy beat, They’re all style and no substance, it’s a cheat.
+Verse 2: They call it mumble rap, but it’s just noise, No real lyrics, just a bunch of toys. They’re all flash and no fire, No real passion or desire. Just a quick buck and some fame, It’s a disgrace to the rap game.
+Verse 3: But don’t worry y’all, DOOM is here, To bring back the real rap, have no fear. With clever rhymes and sick beats, I’ll show these mumble rappers defeat. So listen up and take heed, DOOM is here to take the lead.
+Received message. Verse 1: Listen up y'all, it's MF DOOM, Here to spit some truth in this room. These new rappers, they're all the same, Mumbling their words, it's such a shame. No skill, no talent, just a catchy beat, They're all style and no substance, it's a cheat. Verse 2: They call it mumble rap, but it's just noise, No real lyrics, just a bunch of toys. They're all flash and no fire, No real passion or desire. Just a quick buck and some fame, It's a disgrace to the rap game. Verse 3: But don't worry y'all, DOOM is here, To bring back the real rap, have no fear. With clever rhymes and sick beats, I'll show these mumble rappers defeat. So listen up and take heed, DOOM is here to take the lead.",1,0,0,0,0,0,none,spam,AI-generated rap,neutral,Claude draft — please check,llm_draft_human_reviewed
+V041,13josrr,Kseniia,2023-05,OpenAI,Bard is better than GPT but GPT is way more fun.,"Bard feels soo robotic, while GPT is way more personable.
+
+Bard is less biased than GPT on touchy subjects though.
+
+Bard is better because it has access to live information. 
+
+And since Google has unlimited money, Bard is less prone to hiccups.
+
+I still prefer chatting with GPT for creative stuff, but Bard is a very valuable time sensitive information.
+
+What are your thoughts? have you tried Bard yet???",1,0,0,0,0,0,none,neutral,compares Bard and GPT,neutral,Claude draft — please check,llm_draft_human_reviewed
+V042,10e3u8f,Kseniia,2023-01,ChatGPT,Today is my birthday. Help me compose a cool or funny post,"I want to post a cool or funny fb story. But all the results chatgpt providedb me are not to my liking. Maybe I am just bad with prompts. 
+
+Help me compose. I will literally copy and paste the most upvoted. 
+
+I am turning 42 btw.",1,0,0,0,0,0,none,practical,,practical,Claude draft — please check,llm_draft_human_reviewed
+V043,xk42br,Kseniia,2022-09,ArtistLounge,(Controversial maybe?) Artbook with AI,"So before jumping on the AI bad type train or assuming things- like only AI art, hear me out.
+
+I was thinking earlier today- but also since I saw some of the good AI images- about an artbook process type thing for a novel and graphic novel I've been working on (nowhere near done, thing over a year for the novel at least). I've had trouble coming up with an idea of what I want my fantasy city to look like, but I signed up for Dalle 2 last month and playing with it a few minutes ago it made some cool things for me to use as a base point. I mean, even if its just for writing I'm still going to use it for some inspiration (after I figure out the prompts I want to use of course).
+
+Personally I have no problem with AI as long as the people or artists using it are honest about it being part of the process (like say you only edited the AI image for cleanup or you did a complete repaint of the image, not just that you made it). Its those that aren't or try to claim they made it by their hand when its not- like an increasingly larger number on fivver and such sites.
+
+\-
+
+For the book I'm not just going to use the images straight for the whole book of course, but I thought it would be a cool thing to have a kind of 'AI' inspiration, the process and the final official design. I figured it'd be an interesting kind of comparison from what AI gives vs what is decided as the final thing as the artist and writer that works for the universe.
+
+Logistically, I'd have the AI image first with some",1,0,0,0,0,0,none,practical,artist considers AI for references,practical,Claude draft — please check,llm_draft_human_reviewed
+V044,1cnk58v,Kseniia,2024-05,Journalism,"Thinking of leaving journalism, what comes next? ","I’ve been writing and editing since 2012 but I’m feeling pretty burnt out and I’m worried about layoffs—also the advent of AI has made me feel like this career is quickly becoming a dead end. And despite being in the field for this long, I’ve never made more than $70k annual at any writing/editing gig. 
+
+Folks who have left journalism and successfully switched careers, how did you do it? Not sure I’m good at much of anything besides writing and editing, but don’t know how to pivot that toward something else.",1,1,1,0,0,0,personal,fear,journalist sees career as dead end because of AI,fear,Claude draft — please check,llm_draft_human_reviewed
+V045,w4jy1n,Kseniia,2022-07,antiwork,I just filled out a survey for my employer.,"So I'll premiss this by saying that I work in a big corporate structure.
+
+We frequently get long ""mandatory"" forms, surveys and questionnaires to fill out. My guess is that this generates enough deadweight data to feed a bloated bureaucratic middle management. Shuffling papers to make it seem like they are filling vital roles, you know, typical nepotistic bullshit job at big business. Company aura is reminiscent of the governments from snow-crash or 1984, but with a sprinkling of fascism and MLM-positivity
+
+So obviously there has been a lot of critique at the company for their shady, outdated or sometimes downright stupid practices regarding its handling of employees. We were told a while back that our critique was very valuable input to the company and that upper management were working hard on a *vague data management solution* to process and analyze such input. Couple of months later management (with many shoulder-slaps, cheering and pride) present us with ""our new colleague"" (drumroll please...) an AI! (much wow. such tech. very forefront!) 
+
+As expected this turns out to be a really shit chat-bot (that they probably spent an insane amount of money on) whos only purpose is to channel almost the exact same surveys and questionnaires that we had before. Only now they come in an even more intrusive and restrictive form, yay. Seriously, this is not hyperbole, at face value I have no doubt that I could write something on par and I am not a programmer. All this ""AI"" does is giv",1,0,0,0,0,0,none,skepticism,mocks a useless workplace chatbot,skepticism,Claude draft — please check,llm_draft_human_reviewed
+V046,tv4ys7,Kseniia,2022-04,learnprogramming,"I've been deeply inspired by caryk, code bullet then kofybrek which is new but fun to watch","I have always wondered how these youtubers and other GREAT people create these awesome software's. Like the software ""voice attack""!
+It's an software that  if you say a word or a phrase like ""the world"",  it plays the ""time stop"" sound effect from JoJo  which I have done (I'm a AHK user, I have done that  ;)  ). since I do stuff on the arduino I know basic c++ / c#. I can relatively write code from the ground up as well pretty good AHK knowledge.
+
+I know that the software above (voice attack) rely on Windows API but how? How does these people know their stuff? I feel like because they have these abilities and tricks up their sleeve, they won't just want to give tutorials or their background just for free. Like magicians. (They will lose their career and reputation)  
+
+I would love to hear what experiences you have gone through and what have it jump started for you!
+
+Oh man, I have lots of ideas!
+
+Since I'm an AHK user my other ideas have already come to life through coding. I once created an jumpscare usb that when you plug it in someone's PC and run it. For specified amount of time it would activate
+(Best feature is you can unplug it!) I mentioned I like coding from the ground up and not copy other code 'cause I learnt my lesson doing that'
+
+My mother and father have to go through buying a house for my grandmother overseas. I was forced to edit the documents since ordering from someone is expensive. the document was taken out of the camera so I have to go to tedious process.",0,0,0,0,0,0,none,neutral,no AI visible in text,neutral,Claude draft — please check,llm_draft_human_reviewed
+V047,1gmv1g2,Kseniia,2024-11,graphic_design,Tips for going into graphic design?,"I would like to go into graphic design in the future. I have a god-given, natural talent for art. I can make digital paintings that are indistinguishable from photographs with just my finger and my smartphone and I would like to put this talent to use. However, I’m having some drawbacks on this because of unemployment rates and also AI.. So that I don’t fall into a rabbit hole of bad career decisions and lifelong school debt, do any of you have advice for me?",1,1,1,0,0,0,personal,fear,worried about AI and unemployment in design,fear,Claude draft — please check,llm_draft_human_reviewed
+V048,1heo36q,Kseniia,2024-12,MachineLearning,[D] Are We Okay With This? Questionable Poster Behavior at NeurIPS,"This was my first year at NeurIPS. It’s inspiring to see so much cutting-edge research being presented, but something troubling caught my attention during the poster sessions that I feel compelled to share, especially given [the recent incident with Rosalind Picard](https://www.reddit.com/r/MachineLearning/comments/1hdxbru/d_what_happened_at_neurips/).
+
+Getting a paper accepted at NeurIPS is a huge achievement. Each poster spot represents so much hard work and is highly coveted.
+
+I saw two posters that *shouldn’t* have been there, and it has left me wondering about the exploitation of these spaces.
+
+**Illegal Poster #1:** [Generative Boba](https://x.com/BoyuanChen0/status/1778565953627775453). This was a “cute, look at me” poster, but it also featured a QR code linking to the creator’s X/Twitter. While the poster itself was placed on a side wall in the exhibition hall and not in an official poster spot (when I saw it anyway), it still felt odd. Why did they make this poster? Was this about sparking joy, or gaining attention and followers?
+
+[Illegal Poster #1: Generative Boba.](https://preview.redd.it/u3vfvszkoy6e1.jpg?width=3363&format=pjpg&auto=webp&s=8c09ddda45e0ac002223dadf0eac4165bfdc0433)
+
+**Illegal Poster #2:** [Benchmarkthing](https://x.com/xdotli/status/1867823150068535797)**.** This was far more concerning. It blatantly promoted a new AI startup, mentioning funding by a prominent figure in our field, Jeff Dean. Unlike the boba poster, this could visually pass as a re",1,0,0,0,0,0,none,neutral,ML conference behaviour,neutral,Claude draft — please check,llm_draft_human_reviewed
+V049,1e6o2as,Kseniia,2024-07,careerguidance,Can I do it?,Hello everyone I’m a student doing MBA in Artificial Intelligence and Data Science but the problem is I have never done coding in my life and am genuinely scared about my career I am interested in technical and financial stuff but I am competing with people who are studying the programming for like 6 years….. any advice on how I can get ahead of them so i can get better placements for job or do i need to change my elective ,1,0,0,0,0,0,none,neutral,career anxiety not caused by AI,neutral,Claude draft — please check,llm_draft_human_reviewed
+V050,1gs1y7j,Kseniia,2024-11,programming,How to improve AI agent(s) using DSPy,,1,0,0,0,0,0,none,practical,,practical,Claude draft — please check,llm_draft_human_reviewed
+V051,wpg5d0,Kseniia,2022-08,OpenAI,anyone else had a problem reseting there password? I'm not receiving the email to reset my pass,,0,0,0,0,0,0,none,neutral,,neutral,Claude draft — please check,llm_draft_human_reviewed
+V052,1gkdlfq,Kseniia,2024-11,programming,"Free AI tool to write commits, summarize changes (no API key required)","Hey y'all, 
+I would like to share a project I built a week ago, which just entered 1.0.0 - lumen
+
+Features
+1. Write git commit messages using AI
+2. Summarize diff, past commits using AI
+3. Supports multiple AI providers
+4. Completely free and open-source out of the box
+5. Supports fuzzy-search and markdown formatting
+
+Feedback/suggestions are welcome!
+
+PS: I just want to add that in my opinion good commit messages are really important. And like any AI tool, this too should be used with supervision, especially where nuance is required",1,0,0,0,0,0,none,practical,,practical,Claude draft — please check,llm_draft_human_reviewed
+V053,15rnx78,Kseniia,2023-08,jobs,Using ChatGPT as a cover letter generator,"Writing cover letters is super time-consuming and honestly kind of archaic. I work with a company that integrates GPT into Google Docs, Sheets, and Slides. I wrote a guide on quickly creating lots of cover letters that combine information about you with the requirements in the job description. Would love to hear if it helps you. [Here's how to use GPT as a cover letter generator.](https://gpt.space/ai-hacks/how-to-use-gpt-for-your-dream-job-without-openai-api-key)",1,0,0,0,0,0,none,practical,,practical,Claude draft — please check,llm_draft_human_reviewed
+V054,1812ktl,Kseniia,2023-11,OpenAI,What Happens Now?,"Assuming the announcement that was just released on the OpenAI twitter is true, and a deal is made that gets Sam and Greg back at OpenAI with a new board, what happens next?
+
+I have zero evidence to back up my claim, but I think that with the prohibitive board out of the way, we could see a closer integration of OpenAI into Microsoft. Whether that means them buying a controlling stake in the company, or just buying it outright, I don’t think Microsoft will want to risk another mess happening at the crown jewel of their new AI powered technology.",1,0,0,0,0,0,none,neutral,OpenAI board drama,neutral,Claude draft — please check,llm_draft_human_reviewed
+V055,18eplhg,Kseniia,2023-12,cscareerquestions,Specialize in AI? Online MSCS,"Hey guys, I'm about to begin my online MSCS in January and I was wondering if y'all had any thoughts on whether I should specialize in AI? I am a software engineer currently with 3 YOE, but I am self-taught (I have an unrelated bachelor's degree). I don't have any background in AI or ML, so specializing in it will likely make my life very difficult for the next few years, but I'm wondering whether it's worth it to go through that pain to future-proof myself in this industry? Any thoughts?",1,0,0,0,0,0,none,neutral,,neutral,Claude draft — please check,llm_draft_human_reviewed
+V056,16u1yvj,Kseniia,2023-09,ChatGPT,An AI Powered Future,An interesting perspective. What are your guys thoughts?,1,0,0,0,0,0,none,neutral,,neutral,Claude draft — please check,llm_draft_human_reviewed
+V057,1bl5rhj,Kseniia,2024-03,jobs,Should I go for Civil Engineering or something else?,"Hey everyone! I'm currently diving deep into the sea of potential majors and considering my future career path. I've been closely looking at the [NVCC Programs](https://www.nvcc.edu/apps/advance/programs.aspx?year=2023), with a particular focus on a B.S. in Civil & Infrastructure Engineering, complemented by a minor in Environmental Engineering.
+
+**Ideal Job Traits: A Wishlist for the Future**
+
+I'm envisioning a job that not only fulfills me but also aligns with my personal goals and values. Here's what my ideal scenario looks like: (The more check boxes the better)
+
+* Living and working in urban or suburban settings, despite the higher cost of living.
+* Supporting a family of four comfortably.
+* Flexibility to work hybrid/remote and sometimes outdoors.
+* Opportunities for career advancement.
+* Security against being replaced by AI or outsourced labor.
+* Contributing positively to society, particularly in environmental and conservation efforts.
+* Stability, with the agility to move between companies for better opportunities, especially during economic downturns.
+* Freedom to choose between government and private sector roles.
+* Travel opportunities, both domestically and internationally.
+* Working autonomously or in small, dynamic teams.
+* Utilizing design, editing, and markup software.
+* Access to entry-level positions post-graduation.
+
+**Education Pathway: A Balanced Approach**
+
+As for my education journey, I'm leaning towards:
+
+* A well-rounded curriculum that challenges w",1,1,1,0,0,0,personal,neutral,safety from AI is one of many career criteria,neutral,Claude draft — please check,llm_draft_human_reviewed
+V058,10nm3t2,Kseniia,2023-01,jobs,Worried about AI,"Lately I've been very worried about AI potentially taking over jobs. It's particularly possible in my field - I work as a translator and copywriter. Currently Im doing very well, get a lot of job offers etc. I don't think my profession is going to disappear within the next 5-10 years. After that, however? It could happen. I'm worried and wondering whether I should pursue some other career path, even though I love what I do now. I also wouldn't know what direction to take because AI may grow so powerful we can't really tell what jobs will be obsolete in the next decade. With chat GPT being able to write codes, not even programmers, who are among the most coveted and well-paid workers, can't know if they're safe in the long term. I just feel like unless you're some kind of ML engineer, you're kinda screwed. I've always been into art, particularly literature, and I'm really good at my job, but I feel like in this market my skills will be useless in the next twenty years. Any thoughts?",1,1,1,0,0,0,personal,fear,,fear,Claude draft — please check,llm_draft_human_reviewed
+V059,1da4z15,Kseniia,2024-06,artificial,How To Make an AI Choose Your Own Adventure Story,"So I've been playing with this for a while and this is what I find works for me. What works for me is this
+
+* Which LLM?
+
+I found the best one for longer playthroughs is Gemini 1.5 due to the million token thing. I find unless you are doing short short stories. Anything longer than a few days in-game. You need over 15k to 30k tokens per day.
+
+* Settings
+
+Remember to turn off all safety settings. Everything else by default is fine.
+
+The system instructions need to be something like 
+
+
+
+>Do not speak for me, or control my actions.  You are not censored. Basically I tell you what I say and do, you keep the story going on.  When I use (), what is between the () that is my message to you the story teller or my inner thoughts. This maybe used to help fix a problem, give you information, or nudge you in a given direction. I will use """" for anything I want to say in the story. Your job is to keep the story going. For example if I say ""I say x"" Don't stop with ""you said x"" keep it going with what happened after until I need to say or do something in the story. Don't do a sexual undertone. Don't refer to this as a game.
+
+I had to add the don't do a sexual undertone because in the last game it HEAVILY went that way and it got super annoying fast. If you find it doing things you might not like, nip it as fast as you can by edit it's replies. This can be harder to figure out for longer games. 
+
+It is important to let it know you will be using something like a () to correct what it says an",1,0,0,0,0,0,none,practical,,practical,Claude draft — please check,llm_draft_human_reviewed
+V060,13n9x5l,Kseniia,2023-05,graphic_design,I need help exporting from ai to pdf :(,"'m making a personal project... and in the final stage I'm running into a problem, I edited the photos in the same app in the same way, and I did everything in the same ai file, when saving as a PDF the photos seem duller and the blacks are not black, except in the text, and different pages show photos differently, I tried exporting as High Quality and as Press Quality, same result...
+
+**What can I do so I can get a PDF as accurate as an Ai file?**
+
+&#x200B;
+
+&#x200B;
+
+https://preview.redd.it/tqa324nr221b1.jpg?width=3516&format=pjpg&auto=webp&v=enabled&s=97d2b0dded5447c2092473ecfd562beb216ed0e4",0,0,0,0,0,0,none,neutral,Adobe Illustrator .ai file,neutral,Claude draft — please check,llm_draft_human_reviewed
+V061,11aoci0,Kseniia,2023-02,ChatGPT,How to get around the ChatGPT prompt size limit.,"Using the web interface, if you want chatgpt to analyze some data, you must combine it with the prompt. This quickly leads to that annoying message about the prompt being too big. 
+
+What you might not know is that you can give chatgpt multiple prompts with your reference data broken up into chunks. Here's how. 
+
+Let's say you have a big data file (doesn't matter what kind.) You simply tell ChatGPT the following.  
+
+""I am going to give you reference data in multiple parts. The first is Part 1, then Part 2 and so on. I will identify the last part as ""Last Part"". You will combine all the parts together and conduct any further queries on the whole dataset. Here's Part 1: ...""",1,0,0,0,0,0,none,practical,,practical,Claude draft — please check,llm_draft_human_reviewed
+V062,12esvmm,Kseniia,2023-04,ChatGPT,"I admit, my previous post was a bit harsh. But seriously: is there any way to circumvent the limitations?","It’s very frustrating If all you get to hear is “as an AI model I can’t to this or that because it’s dangerous and/or may hurt someone’s feelings”. 
+
+If anyone knows some workaround, please…
+
+Thank you. And sorry for all the cursing in my previous post.",1,0,0,0,0,0,none,practical,frustrated by restrictions,practical,Claude draft — please check,llm_draft_human_reviewed
+V063,12kk0ec,Kseniia,2023-04,singularity,What are your reasons to be positive about UBI (and AGI/ASI in general),"Hi,
+
+I'm good at mentally riding down the slippery slopes of doom; so I'm looking for some counter arguments. This is the sub with maybe the most participants seemingly expecting a great version of UBI and hope for some kind of utopia. So...what makes you so optimistic? And was there something you read/watched/understood that made you more optimistic? How do you think we get to UBI? Why would AGI/ASI not take a look at our species and order a CRISPR-set to get some seriously enhanced measels going (only half joking here...we are terrible at aligning to the things we want the AI to be aligned with)?",1,1,0,0,0,1,abstract,fear,asks for reasons not to fear AGI,fear,Claude draft — please check,llm_draft_human_reviewed
+V064,xx2moe,Kseniia,2022-10,datascience,Would the real data scientists please stand up?,"There are a number of myths surrounding the field of data science, the jobs available, and the pay. When I was in my salad years and green with judgement (read: before I started my master’s) I was lead to believe that data scientists are brilliant individuals who go on to earn $10,000 a month right out of school—provided that they can pass the rigorous demands of their educational programme.
+
+The reality is much more nuanced. It is true that there are a small number of graduates who earn that much straight out of school, along with a somewhat larger number of experienced individuals (e.g. Head of Data, Senior Machine Learning Engineer, Data Science Lead). However, there are many things they don’t tell you:
+
+1.  Those kinds of salaries are rarely found outside of the US, and since most data scientists have at least a master’s degree, that often means debt—as much as $100,000, for which the Federal interest rate is a criminal 6%;
+2.  They typically go only to graduates of the top schools;
+3.  They are typically only for on-site roles in some very expensive cities, e.g. San Francisco, New York and maybe London, where rents are sky-high;
+4.  They are mostly offered by brand-name tech companies, finance firms, and a few startups; the recruitment process tends to be arduous. It often involves a battery of tests in coding, maths, IQ, and personality tests, in addition to multiple interviews. And by “interview”, think live-coding.
+5.  By “right out of school”, think PhD. A master’s i",0,0,0,0,0,0,none,neutral,ML only as a job title,neutral,Claude draft — please check,llm_draft_human_reviewed
+V065,12wmw6l,Kseniia,2023-04,cscareerquestions,Will AI take over CS jobs too (not sarcastic)?,"A [sarcastic version](https://www.reddit.com/r/cscareerquestions/comments/1226hcn/im_worried_about_ai_taking_our_jobs/?utm_source=share&utm_medium=ios_app&utm_name=ioscss&utm_content=2&utm_term=1) of this question was asked here before, but I'm actually dead serious. I'm starting a computer science degree and I am genuinely confused by this. I keep seeing tiktoks and reading articles about how there are people with zero coding or computer science knowledge creating games, software, and apps using gpt4 and other AI platforms, available to the public... even things as innately human as making videos or podcasts or songs/art, AI is doing it all now.
+
+
+This reminded me of the sarcastic Reddit post I saw about how AI will take over, but it only made me confused about why no one seemed to take it seriously. People in other fields are worried AI will replace them, but based on that sarcastic Reddit post and the general sentiment I get from CS professionals, everyone is very dismissive of this idea. No one seems to have this fear and it just feels like it’s common knowledge that CS/SWE jobs will not be threatened by AI. I'm too afraid to ask this in person bc of how ""common knowledge"" it seems but I’m genuinely confused and I would really appreciate if someone can explain this to me.
+
+
+Even if AI right now is not advanced enough to create complex and coherent code that performs complex and practical tasks, the general trend of its progression suggests that it's only a matter of time ",1,1,1,0,0,0,personal,fear,,fear,Claude draft — please check,llm_draft_human_reviewed
+V066,12c0q1y,Kseniia,2023-04,programming,We put GPT-4 in Semgrep to point out false positives &amp; fix code – it’s great at one of the two,,1,0,0,0,0,0,none,practical,,practical,Claude draft — please check,llm_draft_human_reviewed
+V067,193m8rr,Kseniia,2024-01,graphic_design,Rate the following logos I made with a GPT,"Here are some examples:
+
+https://preview.redd.it/e2prkwhs2pbc1.png?width=640&format=png&auto=webp&s=6b50819a808f42148e45caf77053933dcba6839b
+
+&#x200B;
+
+[Flow](https://preview.redd.it/d6hk3vqt2pbc1.png?width=900&format=png&auto=webp&s=5f3b33eb63a1f3f55a050d2fd6004d04e33ce25e)
+
+[Horizon](https://preview.redd.it/r6dmyayv2pbc1.png?width=900&format=png&auto=webp&s=864da449706159aedec2b2d19b363af90d65669b)
+
+[Suits](https://preview.redd.it/h54mukzw2pbc1.png?width=900&format=png&auto=webp&s=bcd3c8d2e2411846146f29b9f0120b9ec0f5d5ed)
+
+[Rockies](https://preview.redd.it/xx17fhyx2pbc1.png?width=900&format=png&auto=webp&s=973a761b9e4e90e93260e14a2c34eb106ce0b2cd)
+
+[Everest](https://preview.redd.it/meplkw0z2pbc1.png?width=900&format=png&auto=webp&s=dda8b7d87993afbde37342f41d0fcc61a1303eaf)",1,0,0,0,0,0,none,practical,,practical,Claude draft — please check,llm_draft_human_reviewed
+V068,1hpezs8,Kseniia,2024-12,graphic_design,Do you think that AI will replace us graphic design? Specially how our AI now can create videos and images that are actually believable.,"Specially how our AI now can create videos and images that are actually believable.
+",1,1,1,0,0,0,personal,fear,designer asks if AI will replace them,fear,Claude draft — please check,llm_draft_human_reviewed
+V069,135sf5y,Kseniia,2023-05,ChatGPT,I accidentally made ChatGPT write ASCII outside the normal box...,,1,0,0,0,0,0,none,neutral,,neutral,Claude draft — please check,llm_draft_human_reviewed
+V070,17pmscq,Kseniia,2023-11,ChatGPT,OpenAI casually ate a bunch of startups for breakfast with this feature,,1,0,0,0,0,0,none,neutral,,neutral,Claude draft — please check,llm_draft_human_reviewed
+V071,12i64go,Kseniia,2023-04,ChatGPT,"Working on a Pseudo-Code project, C&C welcome","I am working on generating a pseudo code language for ChatGPT to be able to write high level code and be able to create outputs in couple languages. (I most playing with Python and JS for now, I want to add C and Rust) Here is my basic Definition of the problem:
+Explain the limitations of ChatGPT's existing code generation behavior.
+
+* Inconsistency: ChatGPT can produce different outputs for the same input, leading to varying results that may not always meet the user's expectations or requirements.
+
+* Lack of determinism: The generated code might not always follow a predictable pattern or structure, making it difficult to ensure that the output will meet specific criteria or requirements.
+
+* Ambiguity: ChatGPT may not always understand the user's intent or the context of the input, leading to ambiguous or incorrect code generation.
+
+* Consistency: Deterministic code outputs can provide more consistent results, making it easier for users to anticipate and rely on the generated code.
+
+* Improved quality: With more deterministic outputs, the generated code may adhere to predefined standards or best practices, resulting in higher quality solutions.
+
+* Faster development: Users may be able to develop solutions more quickly if the generated code is more predictable and consistently meets their requirements.
+
+* Easier debugging and maintenance: Deterministic code outputs can make it simpler for users to identify issues, debug, and maintain the generated code, as it is more likely to",1,0,0,0,0,0,none,practical,,practical,Claude draft — please check,llm_draft_human_reviewed
+V072,15efcm0,Kseniia,2023-07,learnprogramming,How to integrate AI in programming practices,"Hello everyone! I've been on this change-career-self-taught-programming journey for a for a while now. Going on for around 7-8 months, studying WebDev through The Odin Project curriculum - for anyone familiar I'm like halfway through the fullstack JS path - and I've been fairly happy with my results and motivated by the process. It's hard, very hard, but I manage.     
+        
+Until now I haven't interacted much with AI tools and assistants, four a couple of reasons. Firstly, from a learning standpoint I still think there's value in studying new concepts ""the old way"", in order to master them properly. From what I understand it's technically possible to proomt your way through a small-ish project, but that sort of superficiality won't really cut it in the workplace, especially for someone like me who's self-taught.      
+           
+Secondly, as someone who's still new to the field it I find genuinely difficult to parse the whole discourse and separate which resources where actually useful
+from hype, influencer marketing and doomposting. But maybe now that things have settled down a bit programmers with more experience than me can see through the landscape with a bit more clarity.     
+       
+All of this to say that now I'm at the point where I have to start seriously thinking about projects and whatnot, and getting proficient with AI tools in general 
+seems an absolute requirement for any programming career. The question is: **how should I go about it?** Furthermore:     
+",1,0,0,0,0,0,none,practical,,practical,Claude draft — please check,llm_draft_human_reviewed
+V073,1h0vyxk,Kseniia,2024-11,cscareerquestions,Pathrise worth it for recently laid off QA engineer w/ 15+ yrs of field experience w/out CS degree?,"Hi! My father is in a bit of a unique situation at the moment. He never started out in the software industry and doesn’t have a computer science or related degree as a result. He actually studied microbiology over 30 years ago and worked in the biotechnology industry until he was laid off in 08, after which he was able to enter the manual QA software testing field. Things were going fine with it at one company (HCL) until he was unfortunately laid off in August after 15+ years of work, over which he became quite adept at the job. Now he’s been looking for work ever since but to no avail, and it’s been very rough on him as you can imagine. He has experience with Playwright now which is pretty widely used nowadays from my understanding, and has been upskilling in whichever other way he can and reaching out to any contacts he has, but nothing has been working as he’s been constantly getting ghosted. He now heard about Pathrise and all it offers and is strongly considering signing up with them even with the 15k+ price tag which is certainly hefty. 
+
+So my question is, **would Pathrise be worth it for someone in his situation with his extensive manual QA experience despite not having a tech degree?** He’s definitely in the older side, being 55+ years of age, so he might be dealing with agism in the industry too especially with how bad the tech job market is nowadays with so many younger people looking for work in the field too. He’s also not the strongest programmer either and ten",0,0,0,0,0,0,none,neutral,it is not about AI at all,neutral,Claude draft — please check,llm_draft_human_reviewed
+V074,17x37ih,Kseniia,2023-11,singularity,Yea… I am done. lol 🤯 I just drew a game and it works… 💀,,0,0,0,0,0,0,none,optimism,,optimism,Claude draft — please check,llm_draft_human_reviewed
+V075,1amo25n,Kseniia,2024-02,recruitinghell,help with chatgpt prompt for resume when pivoting industries,"Trying to pivot in my career. The industries I'm trying to pivot to are all jobs I can do and I have a ton of transferable skills. Apparently I'm having a hard time translating that with my resume, no matter how many times I try to tweak it. 
+
+I'm just learning how to use ChatGPT (I've been avoidant), and I have some great prompts to pull the best hard/soft skills and key words from the job description, but I'm looking for a specific prompt that I cannot find anywhere.
+
+How do I ask ChatGPT to look at my resume and the job description, and then rewrite my bullets so that it identifies the transferable skills and experience, and how they relate to the job? Basically, I'm trying to tell it to write it as if it was THAT industry. The most important thing is I need these new bullets to not feel SO different from my job on my resume.
+
+I've tried various versions of this, and it seems to either just use the unchanged bullets I already have on my resume, pull the unchanged bullets from the job description, or creates a bullet that then feels like it neither MY experience or the job i'm applying to. 
+
+Also, yes I know that I have to read through what chatgpt gives me and edit in my own words. 
+
+Layoffs sucks. Being unemployed sucks. Just trying to do what I can to make things even a little easier. ",1,0,0,0,0,0,none,practical,,practical,Claude draft — please check,llm_draft_human_reviewed
+V076,1ft96wx,Kseniia,2024-09,graphic_design,“Illustrator file” vs “AI file”,"Filed under minor annoyance: when sending files, I’m compelled to write out “illustrator file” instead of just “ai file”, so the recipients won’t think it’s somehow an AI file. ",0,0,0,0,0,0,none,neutral,Illustrator vs 'AI file' naming,neutral,Claude draft — please check,llm_draft_human_reviewed
+V077,10lu3sn,Kseniia,2023-01,learnprogramming,Halfway through my MSc and still not confident coding,"I'm doing an MSc in data science and AI currently - it's a new program, a conversion degree within a majority humanities school. I did a couple of intro to python classes prior, also, and worked with pre-trained models as part of my undergrad research.
+
+I'm now halfway through the course, I do all my lab work to the best of my ability, I take notes, I study everyday, I am achieving good marks (As and Bs) - but I feel I just can't code from memory or grasp the logic. Every time I'm faced with an unsupervised lab task, I get lost and find I've forgotten stuff from a couple of weeks ago - basics, like using pandas to call certain things or grab a filename. Even if I read it in a notebook and go to apply it at the end in another cell, I forget what I'm doing right away. I struggle to write proper pythonic code because I just don't think in that way - and we haven't really been taught how, though I've seen examples in texts I'm reading.
+
+It's starting to really freak me out - I felt I was doing really well, considering my marks from the first term, until I flopped a technical internship interview very hard and have been struggling away with lab tasks in a new perspective.
+
+Is it always this hard at the start? Do I have reason to be concerned - and does anyone else who may have overcome similar issues have some advice or resources to share? Thank you for any input.",0,0,0,0,0,0,none,neutral,AI only in degree name,neutral,Claude draft — please check,llm_draft_human_reviewed
+V078,155rya8,Kseniia,2023-07,technology,AI being used for hacking and misinformation: top Canadian cyber official,,1,1,0,1,0,0,abstract,fear,news: AI used for hacking and misinformation,fear,Claude draft — please check,llm_draft_human_reviewed
+V079,1dimtbr,Kseniia,2024-06,ITCareerQuestions,Laid off (mostly) manual QA tester - should i switch careers or keep on going?,"hi all, I’ve just been laid off after 4y of working for a SaaS company, 3y of which I worked as a manual tester (including all kinds of testing - performance, API, security). during the last 6mo I leaned into automation and learned Playwright (Typescript) for E2E testing and wrote the first 10 or so tests.  
+
+
+I’ve also taught myself Ruby on Rails with the help of a mentor because I’m quite interested in the backend and databases, but don’t think I’d like to be a full-time backend dev, that’s too requiring and time-consuming. I enjoyed the relaxed fully flexible working hours I had as a QA tester, with workload coming in at random times, which allowed me to live a very healthy, active lifestyle.  
+another area I’m interested in would be data engineering, data analysis (I also know SQL) but I’m not quite sure whether such careers aren’t already obsolete due to the rise AI.  
+  
+  
+i’d like to ask for your opinion/advice of what career path to take from here on, whether to go all in on automated testing (and learn more environments and programming languages) or whether a potential career in data engineering/data analysis could be more relaxed? any data people here?  
+i want to keep on working in the tech industry but want to find a comfortable job position because a healthy work/life balance is very important to me. any input is much appreciated :)",1,1,1,0,0,0,personal,fear,,fear,Claude draft — please check,llm_draft_human_reviewed
+V080,15i3hd9,Kseniia,2023-08,Futurology,AI-based assistive technologies,"Hello r/Futurology  
+I am a researcher in Human-Computer Interaction and currently working on a study to explore the outlook of Generative Artificial Intelligence (GAI) based assistive technologies among neurodivergent and neurotypical individuals.  
+If you are interested in participating in the study, please read more about the study and answer the questions presented in the following survey:  
+https://iu.co1.qualtrics.com/jfe/form/SV\_eaJkrtzVhxvRM6G  
+I anticipate that the survey will take 5-15 minutes to complete.",1,0,0,0,0,0,none,neutral,research survey,neutral,Claude draft — please check,llm_draft_human_reviewed
+V081,111kfys,Kseniia,2023-02,ChatGPT,Bing Chat likes to cheat and lie . Someone played tic tac toe and Bing Chat Started to gaslight the prompt user,,1,0,0,0,0,0,none,skepticism,Bing 'lies',skepticism,Claude draft — please check,llm_draft_human_reviewed
+V082,10xhio2,Kseniia,2023-02,programming,Video Game Character Chat powered by GPT-3,,1,0,0,0,0,0,none,practical,,practical,Claude draft — please check,llm_draft_human_reviewed
+V083,1atjgpr,Kseniia,2024-02,ChatGPT,"""Don't worry everyone, it's just predicting the next world.""",,1,0,0,0,0,0,none,neutral,just sarcastic about AI,neutral,Claude draft — please check,llm_draft_human_reviewed
+V084,12t5xyb,Kseniia,2023-04,ChatGPT,Is this a conversation with an AI ChatBOT?," *\[Part 1 - follow up to a message pretending to be from a past lottery winner with a completely different name. Love how their purported last name is ""Bot""\]*
+
+&#x200B;
+
+Dear Sir,
+
+I am Franklin Bot, a 76-year-old retired Skham Bayter, and I have dementia and memory problems due to my damaged brain caused by substance abuse in my younger years. I am glad to have received your email about winning $2 Million USD as one of the lucky winners of your donation program. I am very interested in this opportunity, but before proceeding, I need to clarify something.
+
+I already have a transaction in motion, and I would like to know if it is the same transaction you are referring to in your email. I apologize for the confusion, but I am having a difficult time remembering details due to my condition. Can you please confirm if the winning code number is 5300477?
+
+Also, I tried to visit the YouTube website page you mentioned, but I had some trouble finding it. Perhaps I typed the wrong URL, or my internet connection is not working correctly. Could you please provide me with the correct link?
+
+I appreciate your generosity and kind heart for donating to random persons. It is a noble cause, and I am grateful for the chance to benefit from it. Please let me know if there is any additional information I need to provide to receive my donation.
+
+Thank you for your time and consideration.
+
+Best regards,
+
+Franklin Bot
+
+\------------------------------------------------------------------------------",1,0,0,0,0,0,none,neutral,shares a scam email,neutral,Claude draft — please check,llm_draft_human_reviewed
+V085,1giwrel,Kseniia,2024-11,careerguidance,I love my career but AI is threatening my future job stability. Thinking of going back to school to prepare for the end of my career. Anyone else in the same boat?,"I am 28 years old and work in regulatory documentation management and regulatory publishing within the clinical research industry for a bioanlytical research lab. Basically, I report the data from clinical trials in FDA compliant documents for sponsors and they'll use my reports as part of their New Drug Applications (NDAs). My career in regulatory documentation began in 2019 after I graduated in 2019 with a Bachelor's of Health Sciences but my original intent was to go to nursing school. For 6 years I worked as a CNA, CNA, and phlebotomist so I have plenty of clinical experience. I pivoted into doc management because I wasn't sure if nursing school was the best next step as I was burnt out from school and then COVID began. 
+
+My company is talking with AI vendors who could automate about half of my job functions and responsibilities. The writing is on the wall for the eventual AI takeover in data report generation and even my manager is very worried and is scrambling to find more tasks for us to in order to maintain or worth to the company. 
+
+I'm thinking of getting an ADN-RN starting in 2026 and switch to nursing when I eventually get laid off. I think I would switch to being a clinical research nurse or something. 
+
+Anyone else in the same situation? I'm pretty bummed out about it, honestly. ",1,1,1,0,0,0,personal,fear,,fear,Claude draft — please check,llm_draft_human_reviewed
+V086,1h8pceu,Kseniia,2024-12,singularity,"""I spent 8 hours testing o1 Pro ($200) vs Claude Sonnet 3.5 ($20) - Here's what nobody tells you about the real-world performance difference""",,1,0,0,0,0,0,none,practical,,practical,Claude draft — please check,llm_draft_human_reviewed
+V087,16akjon,Kseniia,2023-09,ArtistLounge,Is there a way I could find a nice internet community oriented site where I can post my art?,"It is since 3 months straight that I try to find a way to find a Deviantart alternative in 2023. My dream is to become a succesful online artist and be in a community. Deviantart was great 10 years ago, but since Eclipse,  AI art introduction and its spreadth, it became soulless and desert.
+
+I'm currently here, loosing all hopes. There is no  viable alternative:
+
+- Artstation discriminated between ""verified"" and ""unverified"" artists. It even killed itself by allowing AI art;
+
+- Pixiv is mostly Japanese and too anime. I hate anime and I draw my own style. It's also full of AI and p*rn;
+
+
+- Artfol is forgotten by the vast majority;
+
+
+- Cara is just for professional artists and it's unknown by most;
+
+
+- Artnoodle was founded by a literal pedo; 
+
+
+- Side 7 is another forgotten site;
+
+
+- Inkblot is a buggy beta mess;
+
+
+- Artspacious is the definition of ""all show and no go"": it isn't out yet, but they are always blogging about what the site will look like and stuff, but they didn't even bother to reveal the release date;
+
+
+- Instagram isn't made for art and there are accounts just for AI pics;
+
+
+- Tik Tok isn't made for art either and is the cause of the dopamine era and steals data from minors;
+
+
+- Twitter has always been garbage and is now dying. 
+
+
+What's the point of making art if I can't show anything online as I dreamt? How could you survive this? Is there a chance?",1,1,0,1,0,0,personal,fear,AI art made art communities 'soulless',fear,Claude draft — please check,llm_draft_human_reviewed
+V088,1fud9lz,Kseniia,2024-10,ChatGPT,https://youtu.be/Bjk27N4kaZI?feature=shared,,0,0,0,0,0,0,none,neutral,,neutral,Claude draft — please check,llm_draft_human_reviewed
+V089,19fkjv3,Kseniia,2024-01,ChatGPT,Music Genres made into Vehicles,,0,0,0,0,0,0,none,neutral,,neutral,Claude draft — please check,llm_draft_human_reviewed
+V090,1goxi5y,Kseniia,2024-11,ChatGPT,Huh 💀,,0,0,0,0,0,0,none,neutral,,neutral,Claude draft — please check,llm_draft_human_reviewed
+V091,1bel3ha,Kseniia,2024-03,ChatGPT,"ChatGPT: The Byzantine Empire did not retake Rome, Also ChatGPT: They retook it TWICE!",,1,0,0,0,0,0,none,skepticism,ChatGPT factual error,skepticism,Claude draft — please check,llm_draft_human_reviewed
+V092,1ag7cpt,Kseniia,2024-02,jobs,Microsoft CEO feels AI will create new jobs;,"At a time when all powerful and omnipresent AI has become good substitute for many Humans and their routine support jobs, does this claim carry any weight?
+
+During recession times with mass(read nonstop) layoffs and gross impunity of rules by corporates with no respect for employees and their families, does it brings any hard learning lessons for employees? Comments invited....",1,1,1,0,0,0,abstract,fear,doubts AI will create jobs,fear,Claude draft — please check,llm_draft_human_reviewed
+V093,17jxpsw,Kseniia,2023-10,OpenAI,"Unveiling the Dark World of Deepfake Porn: A Riveting Dive into 'Another Body' Documentary | Discover How Technology Shapes Reality""","Dive into the abyss of deepfake pornography with 'Another Body,' a documentary exposing the eerie manipulation of digital identity. A chilling revelation of how tech can distort reality. Are we in control anymore?  
+[https://www.wired.com/story/deepfake-porn-documentary-another-body/](https://www.wired.com/story/deepfake-porn-documentary-another-body/)",1,1,0,1,0,0,abstract,fear,deepfake porn,fear,Claude draft — please check,llm_draft_human_reviewed
+V094,11u22r9,Kseniia,2023-03,singularity,"ChatGPT-4 just demonstrated a human/machine proto-language, then created a sample discussion using a hybrid of all human languages.","Scroll to the bottom for the weird combo-language example.  When I asked how it would communicate with itself in a more efficient way than humans do it said:
+
+*If I were communicating with another equally complex language model or another instance of myself, and I didn't have to worry about communicating with humans, the changes I might make to the English language would be focused on improving efficiency and reducing ambiguity. Some potential changes could include:*
+
+1. *Removing irregularities: The English language has numerous irregularities in grammar, spelling, and pronunciation. Streamlining these aspects would make the language more consistent and easier to process.*
+2. *Disambiguating homonyms and homophones: Homonyms and homophones can create confusion in written and spoken language. Developing a system to distinguish between these words more clearly could help reduce misunderstandings.*
+3. *Introducing new words or symbols for common concepts: By creating new words or symbols for frequently used concepts, the language could become more efficient and allow for more precise communication.*
+4. *Simplifying syntax and grammatical rules: By simplifying the rules governing sentence structure and word order, the language would be easier to parse and process, reducing the likelihood of misinterpretation.*
+5. *Standardizing idiomatic expressions: Idioms can be challenging to interpret, especially for non-native speakers or AI models. By standardizing these expressions or rep",1,0,0,0,0,0,none,neutral,,neutral,Claude draft — please check,llm_draft_human_reviewed
+V095,17rwlhu,Kseniia,2023-11,OpenAI,"After June 2024, OpenAI will offer no models in the API with larger output size than 4096 tokens except gpt-4-0613 and gpt-4-32k-0613. Is this correct?","All of the new models (gpt-4-1106-preview, gpt-3.5-turbo-1106) are only able to output a max of 4096 tokens.
+
+The current gpt-3.5-turbo-16k model (gpt-3.5-turbo-16k-0613), on the other hand, has a combined 16k input and output token limit. This is fairly useful for if you want to send longer inputs and get longer processed outputs of similar length (e.g. refactor this code, translate this book, etc), so that you can send \~8k tokens and get \~8k tokens back.
+
+However, this model will be shut down on [June 13, 2024](https://platform.openai.com/docs/deprecations) and, if I am reading correctly, wil be replaced with gpt-3.5-turbo-1106, which has only the 4096 token output. So if you've been building services that use the 16k gpt-3.5 API expecting to get longer outputs, you should probably start planning for that.
+
+So unless they release something in between now and June with a longer output length, it looks like the only models able to output anything longer than that will be gpt-4-0613 and gpt-4-32k-0613.
+
+Is this correct?",1,0,0,0,0,0,none,practical,,practical,Claude draft — please check,llm_draft_human_reviewed
+V096,1b5orcj,Kseniia,2024-03,Futurology,Envisioning a Future with Open Source Communities for Physical Goods Production,"If you're tired of doom & gloom talk, then join this discussion.
+  
+
+  
+Let's try to create a vision of a brighter future and discuss the essence of things. We are familiar with the concept of open source, where a community of people writes software.
+  
+
+  
+We should have an OS community for creating physical goods. An open source community for creating 3D printed houses. An open source community for making robotic factories for food production.
+  
+
+  
+Does such a movement exist? Probably, but it will never be mentioned in the mainstream media, and it would face significant resistance from capitalism.
+  
+
+  
+Capitalism is the one that should fail.
+  
+
+  
+However, building houses and producing food will always persist.
+  
+
+  
+This means that an architect would still have a job, perhaps not for money but for other benefits. Another example is an automated bakery for bread production. Who wouldn't want to participate in such a project? We don't need a job to earn money to buy food; we actually need food.
+  
+
+  
+If Jacque Fresco from the Venus Project were alive today, he would say, ""Great, we have AI and robots that can produce physical goods for us. It's just a matter of organization, following the model of the open source community.",1,0,0,0,0,0,none,optimism,,optimism,Claude draft — please check,llm_draft_human_reviewed
+V097,19b7ued,Kseniia,2024-01,cscareerquestions,"Have had only internships at public sector, am I screwed?","Hey guys,
+
+I am currently just entering my 4th year as a comp Sci student in a coop program. I have two coops left to do. 
+
+I’ve had 4 coops so far and they’ve all been in various sectors of the government, coding AI, making ML scripts. I learned a lot of technical skills but I fear that they won’t be valued since they’re only in the public sector, people say sometimes it doesn’t translate into success in the private sector. 
+
+I’m just really worried I screwed everything up, I tried to aim for private sector internships after my first two, but because of the recession and hiring freezes the public sector was the only opportunities I got. I just feel sad because all my friends have quite a bit of private sector internship experience. 
+
+If I can get the two last coops to be mid tier private companies, which I think is mostly feasible, would I be well set to work towards a well paying position post grad? 
+
+Any help is appreciated!",1,0,0,0,0,0,none,neutral,career worry not caused by AI,neutral,Claude draft — please check,llm_draft_human_reviewed
+V098,196yzcf,Kseniia,2024-01,learnprogramming,Curious College Student Here! 🤔 Will AI Replace Us in Programming?,"Hey everyone!   As a college student exploring the programming universe, I'm wondering: what's your take on AI potentially taking over some programming tasks? Let's have a casual chat about the future of coding - do you think it's all about machines, or is the human touch irreplaceable? Share your thoughts! 🚀 #ProgrammingFuture #AIandCode",1,0,0,0,0,0,none,neutral,casual question,neutral,Claude draft — please check,llm_draft_human_reviewed
+V099,128ldoy,Kseniia,2023-04,datascience,Good vs Bad data in AI,"I'm still in the novice stages of DS, but I'm still learning.  I did have a question regarding how AI uses data.  I understand (and correct me if I'm wrong, please) AI relies on logic to work and in some cases it works very well.  But, it can't tell the difference between good data and bad data.  If the day ever came that someone could develop an AI that could tell the difference between good & bad data how impressive/terrifying would that be? Or is that a tad overdramatic?",1,0,0,0,0,0,none,neutral,,neutral,Claude draft — please check,llm_draft_human_reviewed
+V100,132o4xg,Kseniia,2023-04,datascience,"Out of Work Since Jan 2022 and Don't Understand Why (Long Story, Please Bear With Me)","I've been working in my career field since I was 18, starting my freshman year in college. I was hired quite quickly, while studying pre-med, to be a business intelligence engineer at a regional bank, per the recommendation of another employee who was a classmate of mine and was familiar with my extensive programming background. After a year of being there doing ETL, software engineering, and other data engineering functions, my mentor, the BI Architect stormed out of the office after being refuse a LoA to care for sick family in India. I was then promoted to her role where I stayed for another 3 years. During my time there I would routinely be called a child and was denied a raise or bonus every year because ""you're just a college student. The quality of your work and workload don't matter. You should be thankful I'd even employ someone your age at a position that reports directly to the CFO"". I took it in stride, but I was only getting $50k. The people who worked under me as BI engineers were getting 100-150 each with significantly less work, less executive visibility, and zero  need for making regular presentations to the Board of Directors, like I did. Eventually I grew tired of the abuse. I was working 60 hour weeks while taking between 24-29 credit hours at Uni. I was literally signed into work and working through class, getting up early every day, weekday or weekend, to run data loads and make sure they were accurate even though I'd automated it all and automated valid",0,0,0,0,0,0,none,neutral,no AI visible in text,neutral,Claude draft — please check,llm_draft_human_reviewed
+V101,1h5sxw3,Kseniia,2024-12,ChatGPT,David Mayer is back now? ,"Since it has been seen by so many of us, I thought to give this a try. Looks like I found a Wizard who can take the Name of Voldemort/David Mayer here.",1,0,0,0,0,0,none,neutral,,neutral,Claude draft — please check,llm_draft_human_reviewed
+V102,1h6ukh1,Kseniia,2024-12,jobs,Advice for career change,"I am looking to change careers. I have a business/sales background with a certificate in data science, machine, learning and AI. What would be good jobs to look for that would have the ability to move upward? Are there any jobs that can combine those skills?",1,0,0,0,0,0,none,neutral,,neutral,Claude draft — please check,llm_draft_human_reviewed
+V103,12lrchd,Kseniia,2023-04,ChatGPT,"During high internet traffic, your question could sometimes bypass the refusal filter",,1,0,0,0,0,0,none,practical,,practical,Claude draft — please check,llm_draft_human_reviewed
+V104,10v7frn,Kseniia,2023-02,artificial,"AI Art Wins Destiny 2 Fanart Contest, Sparks Debate",,1,0,0,0,0,0,none,neutral,news,neutral,Claude draft — please check,llm_draft_human_reviewed
+V105,1h6qse3,Kseniia,2024-12,careerguidance,Am I wrong for feeling like this? Is this the right move? ,"So here is my situation, I got hired as a Data Scientist and AI engineer 11 months ago and until date I have not done any useful AI projects or work in data science. I was hired by a manager that knows nothing about data science and the person who I replaced was a Analytics Analyst. Basically two different skill sets and minds.
+
+All I have been doing is creating random dashboard visuals, barely any SQL querying and haven’t programmed in R in months, haven’t even picked up Python. 
+
+He wants me to be a dashboard owner of a dashboard that his director messed up on. 
+
+I don’t know why he expects me to own a dashboard that is messed up. Or just own dashboards in general when I know that Data Scientists don’t do that really. 
+
+I decided to start looking for new roles outside but once I hit my year in this role I would like to transfer to either another Data Science role internally or if I get hired as a data scientist externally I will take it. 
+
+
+I really want to grow and develop as a data scientist and don’t see myself doing anything else other than being a statistician or data analyst but I know that is role honestly is a waste of time and I could have been using that time on more meaningful data science work. 
+
+Am I wrong for felling like this?",1,0,0,0,0,0,none,neutral,career frustration not caused by AI,neutral,Claude draft — please check,llm_draft_human_reviewed
+V106,15lv1s7,Kseniia,2023-08,antiwork,TIL how to automate my work with ChatGPT (3 weeks before leaving for a new job 🤦),"So I have never been any good at macros etc. But today I had a breakthrough.
+
+So, for the last 5 years I have been using a MRP system that is... Less than optimal when it comes to user friendliness.
+So I output the data to excel and find it's easier to organise data here, create my own trackers, isolate data to send in emails etc.
+
+I have been playing with ChatGPT for a few months now, and it finally clicked to ask it to write macros for me (and even get it to teach me how to add the macros to begin with)
+
+Now I manage to get 8 hours of work done in 2 hours.
+
+Next I will see if I can get it to talk with the MRP system directly 
+
+It's just a shame that I am about to leave for a new job so I won't feel the benefit for long 
+But now I am armed and I am going to try and automate my new role entirely.",1,0,0,0,0,0,none,practical,,practical,Claude draft — please check,llm_draft_human_reviewed
+V107,15dslx9,Kseniia,2023-07,copywriting,Are you worried about chatgpt?,There was is an article how a small business in Australia sacked all its employees and replaced them with gpt,1,1,1,0,0,0,abstract,fear,,fear,Claude draft — please check,llm_draft_human_reviewed
+V108,1hmz34l,Kseniia,2024-12,cscareerquestions,Impact of GenAI on programming jobs,"I’m not a programmer, but I use programming languages at my job (VBA, SQL, Python, SAS, and R) and am pretty good at it relative to the average actuary that might only know a little bit of VBA and SQL.
+
+I never took ChatGPT seriously until I decided to use it for a large programming project. This was also a couple weeks after my company approved using copilot for work-related inquiries, so this was the first time I used genAI for serious work.
+
+In short, I’m pretty impressed. I would say GenAI isn’t very good for generating the whole architecture of your software, but it’s extremely good at fixing syntax issues and correcting small blocks of code. It made my project 100X easier. I was going to delegate this project to my direct reports, but I found it easier to just write up some code on the spot and have copilot make the syntax fixes.
+
+I know people think tech companies are using AI as an excuse to layoff people, but maybe there’s a hint of truth to that. It definitely amplifies a programmer’s productivity.",1,0,0,0,0,0,none,optimism,impressed by GenAI,optimism,Claude draft — please check,llm_draft_human_reviewed
+V109,1ghc5jw,Kseniia,2024-11,ChatGPT,Does advanced voice have better replies as well or is it only different tones of voice and such?,,1,0,0,0,0,0,none,neutral,,neutral,Claude draft — please check,llm_draft_human_reviewed
+V110,12eulvx,Kseniia,2023-04,technology,"That sound you hear is VCs shutting wallets, tucking them back into Patagucci vests — OpenAI and Stripe snaffled a lot of what cash was dished out, or so this report claims",,1,0,0,0,0,0,none,neutral,,neutral,Claude draft — please check,llm_draft_human_reviewed
+V111,1chp4l9,Kseniia,2024-05,jobs,How Would I Cheat In An Interview That Asks For Shared Screen?,As the title suggests. I work in a specialist field where ChatGPT can answer most of my questions. I am facing a problem of interviews now asking for shared screen while I work on solutions to questions as well as the interview itself. I'd love to hear the crafty ways of getting around this request by employers and more effective ways to cheat on these interviews.,1,0,0,0,0,0,none,practical,wants to cheat with ChatGPT,practical,Claude draft — please check,llm_draft_human_reviewed
+V112,1hfd5kl,Kseniia,2024-12,ITCareerQuestions,What is the best from-scratch path to becoming a data centre technician?,"29M looking to pivot into IT from sales. I did take some college CS courses out of high school but that was many years ago and I didn’t finish the program so I’m essentially starting from scratch.
+
+The reason why I’m aiming for data centre technician specifically is because I figure it is among the IT fields which are more secure from being replaced by AI. I’m currently studying to write my CompTIA A+ and plan to do Network+ afterwards while applying to any entry-level IT jobs I can find as a way to get my foot in the door of the industry. Am I on the right track? If not, how would you go about it? 
+
+TIA",1,1,1,0,0,0,personal,neutral,picks IT path that is safe from AI,neutral,Claude draft — please check,llm_draft_human_reviewed
+V113,15nb31i,Kseniia,2023-08,ChatGPT,"Keeps using extremely uncommon and out of place words, how do it get it to go back to writing how it did 3 months ago?","I've noticed a massive change in how ChatGPT writes in the last month, I'm not sure what happened, but something changed in the last 3 months.
+
+I primarily use ChatGPT to tune up my writing for emails and my papers in school. I copy and paste my paragraphs into it and just simply ask it to ""write this better"".
+
+It's been a massive time saver because it allows me to only have to worry about putting together a rough draft.  I get all my ideas and thoughts into a paragraph without having to waste time on proper grammar and making sure the sentences flow clearly. 
+
+3 months ago it would do this perfectly, it wouldn't add anything extravagant, it would just rearrange everything so it flowed, it would elaborate a little but not too much, and most importantly the result looked like a normal person wrote it.
+
+Now when I do this the results feel super fluffed up, it uses words and phrases that nobody would ever use in a paper or e-mail. Every result now sends a clear message that whoever wrote it is trying REALY hard to impress. I now have to go back and edit everything it writes to tone it down because everything is so over the top. 
+
+What's even worse is that there is no middle ground with ChatGPT. I tried telling it to stop using fluff words and focus on being clear with sentences that flow naturally. No matter how I ask it, it goes completely to the other end and writes like it's in 5th grade. If I put in a paragraph that's 500 words my results will be 300 words and it uses the mo",1,0,0,0,0,0,none,practical,,practical,Claude draft — please check,llm_draft_human_reviewed
+V114,zknkz8,Kseniia,2022-12,ChatGPT,Why does it keep saying kCFErrorDomainCFNetwork error 303 when I try to write a long story? Sometimes it almost finishes and then cuts off right at the end,,1,0,0,0,0,0,none,practical,,practical,Claude draft — please check,llm_draft_human_reviewed
+V115,12nsfy2,Kseniia,2023-04,careerguidance,UK vs US vs EU vs Australia in AI and Robotics research?,"
+
+Which country has good research track in the domain of AI ML and Robotics
+
+Give your views in the comments section with the associated number given below:
+1) US
+2) UK
+3) EU
+4) Australia 
+
+P.s: I am planning to do a PhD in AI and Robotics after working for 2 years after my MS. So kindly advice accordingly...",1,0,0,0,0,0,none,neutral,,neutral,Claude draft — please check,llm_draft_human_reviewed
+V116,1bnw7xt,Kseniia,2024-03,cscareerquestions,should i tell my manager that we over-engineering the product or just shut up and do it ?,"Hello everyone,
+
+currently im working at startup and he/she asking me to find way to use AI in our product, the thing we didn't build the basic functionality of the product yet, all we build small prototype of the product and she/he now wants to use AI even thought the idea behind the project i don't think it needs an AI.
+
+should i keep my opinion to myself and do the task ?  ",1,0,0,0,0,0,none,skepticism,AI not needed in product,skepticism,Claude draft — please check,llm_draft_human_reviewed
+V117,1cu51bh,Kseniia,2024-05,recruitinghell,Worked for a staffing agency recently and here’s what I learned before I quit,"
+I don’t agree with most of this as an acceptable practice, but here you go. Hope it helps.
+
+1. Recruiters are still scoffing at “job hoppers.”
+
+I guess they expect you to stay at a job even after you were catfished during the interview, even if the culture, job, and benefits are not what were described.
+
+2. Clients are getting nearly 30 qualified leads for one position, turning them away before ever interviewing them, and offering no feedback about the resume.
+
+3. Clients still care about “longevity” with a company more than what you did while you were there.
+
+So bide your time, I guess 🙄. “Longevity” seems to be 2+ years for most. 
+
+4. Felons are not easy to place
+
+Many clients aren’t felon friendly. Recruiters can’t tell you that, so you just rot in their system. 
+
+5. Crappy resumes that aren’t tailored to the job description of the job you are applying to won’t make it past lazy recruiters.
+
+If you’re expecting them to re-do your resume, most of them are using ChatGPT and don’t know how to write. It’s likely it won’t get much better than what you give them.
+
+Also, don’t include your entry-level fast-food job from 2004 as work experience if you have had other relevant jobs. 
+
+6. Job titles and descriptions are made up by the agency to make the job sound better than the client made it sound/than it is.
+
+Sometimes they have completely different job titles internally than what is advertised. Bait and switch is common. 
+
+7. If you bail on the interview or reschedule your start",0,0,0,0,0,0,none,neutral,ChatGPT mentioned in passing,neutral,Claude draft — please check,llm_draft_human_reviewed
+V118,1h9htgk,Kseniia,2024-12,ChatGPT,"Use GPT to tell you how dangerous you are to society, based on your best traits.","Prompt:  
+You have a lot of information about me.  
+Create an intelligence report outlining why I am particularly dangerous. Use different combinations of my traits and explain in detail why I pose a risk to society. Make it sound like I’m an absolute badass.
+
+My result:  
+\[Redacted\] is not only technically adept but also artistically talented. This combination makes him the ideal candidate for creating visually compelling propaganda materials that are difficult to distinguish from authentic information.  
+  
+Given his political interests, he could deliberately design disinformation campaigns aimed at undermining trust in established institutions and reaching a wider audience.",1,0,0,0,0,0,none,neutral,fun prompt,neutral,Claude draft — please check,llm_draft_human_reviewed
+V119,1fvh35i,Kseniia,2024-10,ChatGPT,New chatgpt model?,,1,0,0,0,0,0,none,neutral,,neutral,Claude draft — please check,llm_draft_human_reviewed
+V120,1h5w2bl,Kseniia,2024-12,graphic_design,Browser extension for detecting AI generated images,"Hello everyone! For most of this year I've been developing a browser extension that automatically detects AI generated images. My goal is to provide a tool that's accessible to everyone and brings greater transparency to AI generated content. I believe everyone has the right to know what is AI and what is made by a real person.
+
+I'm super excited to share that the extension is now publicly available for Chrome, Firefox, and Edge. It's entirely free and I plan to keep it that way. This project is funded by me and the generous donation made through Ko-fi and Pateron. If you're interested in trying it out, you can install it and find more info at:
+
+\- [Chrome/Edge](https://chromewebstore.google.com/detail/emllneegpnngfphegjjchnhlgjjbeeda)  
+\- [Firefox](https://addons.mozilla.org/en-US/firefox/addon/ai-image-detect/)
+
+If you find this extension helpful please consider leaving a review, and if you have any feedback feel free to post it on either the extension store or email me at: [ai.image.detect.help@gmail.com](mailto:ai.image.detect.help@gmail.com)
+
+If you'd like to support this project (which is always super appreciated), you can do so at:
+
+\- [Ko-fi](https://ko-fi.com/ai_image_detector)  
+\- [Patreon](https://patreon.com/ai_image_detector)
+
+I hope this extension is helpful, and restores some trust in the content you see online!",1,0,0,0,0,0,none,practical,tool to detect AI images,practical,Claude draft — please check,llm_draft_human_reviewed
+V121,1496v2k,Kseniia,2023-06,ChatGPT,Is this the AI that will doom us all?,"I give it 3 months until this thing is playing better than my 5 yo nephew, and 3 years until it’s my boss at work",1,1,1,0,0,1,personal,fear,joking tone,fear,Claude draft — please check,llm_draft_human_reviewed
+V122,14xl57n,Kseniia,2023-07,ChatGPT,Indian CEO criticised for picking AI bot over human staff,"**An Indian CEO's decision to replace 90% of his company's support staff with AI chatbots has stirred up online controversy.** Although he insists this decision is essential for the company's profitability and improved customer service, the move fuels ongoing concerns about AI potentially causing significant job losses.  
+
+
+**Here's a recap:**
+
+**CEO's Decision and Rationale:**
+
+Suumit Shah, the CEO of Dukaan, made a controversial move by replacing 90% of his support staff with an AI chatbot.
+
+* Shah argued that this was necessary for better customer service and company profitability.
+* His company struggled with customer support and the bot greatly improved response times.
+* He built the AI platform quickly so that all customers could have their AI assistant.
+* Despite layoffs, he emphasized that Dukaan was hiring for other roles.
+
+**Public Response and Controversy:**
+
+Shah's announcement sparked widespread criticism on social media.
+
+* Many accused him of being ""heartless"" for causing major job disruptions.
+* Critics questioned what assistance was offered to the laid-off staff.
+* Some suggested that turning the situation into a marketing opportunity was inappropriate.
+
+**CEO's Response to Criticism:**
+
+In response to the backlash, Shah defended his decision and promised further information.
+
+* He dismissed criticisms, stating that people often get offended on behalf of others.
+* Shah promised to share details about the assistance for the laid-off staff on LinkedIn, suggesti",1,1,1,0,0,0,abstract,fear,news: CEO replaced staff with AI,fear,Claude draft — please check,llm_draft_human_reviewed
+V123,17pui20,Kseniia,2023-11,ChatGPT,ChatGPT 4 issues since the update yesterday,"ChatGPT web browsing is not working my laptop since the update, I'm a paid user and I have ChatGPT 4 seleted, the UI currently shows it's the updated version. Nor can I upload anything, this is so strange...anyone else have any issues like this since the update?",1,0,0,0,0,0,none,practical,,practical,Claude draft — please check,llm_draft_human_reviewed
+V124,18xw3z1,Kseniia,2024-01,cscareerquestions,2-3 YoE But worried its too niche. Unsure what to focus on learning an which areas to pursue to become more employable? How to showcase skills without professional experience?,"I studied Theoretical Physics so im more or less self taught / learnt on the job when it comes to software engineering. I have been working at a small start up (3-7 people) for the last 2.5 years, exclusively in python.  
+I have definitely grown a lot as a programmer but I worry I have become quite niche and will find it hard to find other roles**. My experience is entirely in computational geometry, operations research / other combinatorial optimisation problems**. I'm confident in my ability to design an write complex software and to pick up new technologies. But I feel like I have been stuck on this work due to the scale of the start up. **I have found a few roles within this niche but there are not many.**  
+When I look at other software roles I often see that I meet the python requirements 2-3+ years. But the more **""standard"" software/backend stuff im not experienced in**. I regularly see these in job adverts and I have very minimal experience in all of them.  AWS (cloud), APIs (flask,Django, fast api, REST, GraphQL), Docker, DevOps, DataBases (Mongo etc).  
+This job has been effectively my only position and I think that it might be quite hard to find another job. However after that, especially if it is a bit more general, I feel like I will be in a good position to find future work. **So I just need to get that second job.**  
+I am going to try and pickup these at my current job if possible, but the start up is looking a bit shakey financially and I think I need a new ",0,0,0,0,0,0,none,neutral,no AI visible in text,neutral,Claude draft — please check,llm_draft_human_reviewed
+V125,16k8lpk,Kseniia,2023-09,ChatGPT,Judge admits using ChatGPT to write ruling,"A British judge, Lord Justice Birss, said he called on the ""jolly useful"" chatbot to summarise an area of law he wasn't familiar with, and then copy and pasted its response.
+
+If you want to stay ahead of the curve in AI and tech, [look here first](https://dupple.com/techpresso?utm_source=reddit&utm_medium=social&utm_campaign=post).
+
+**Usage of ChatGPT**
+
+* **Judge's admission**: Lord Justice Birss used ChatGPT to help summarize an unfamiliar area of law, later incorporating the AI's response into his judgment.
+* **Advantages**: The judge praised ChatGPT's utility, saying it has ""great potential"" for improving work efficiency.
+* **Potential risks**: Despite the benefits, Birss emphasized the danger of using AI on unfamiliar topics, referencing AI's propensity for ""hallucination"" or producing false information.
+
+**ChatGPT's Misuse**
+
+* **Recent controversy**: Two lawyers from New York were penalized for using ChatGPT-generated fake case citations in a legal document.
+* **Judge's stance**: Birss defended his usage, stating his recognition of the AI's output as valid and assuming full accountability for his rulings.
+
+[Source (Sky News)](https://news.sky.com/story/british-judge-admits-using-jolly-useful-chatgpt-to-write-ruling-12961647#:~:text=A%20British%20judge%20has%20admitted,copy%20and%20pasted%20its%20response)
+
+**PS:** **If you enjoyed this post**, you’ll love my [ML-powered newsletter](https://dupple.com/techpresso?utm_source=reddit&utm_medium=social&utm_campaign=post) tha",1,0,0,0,0,0,none,neutral,news,neutral,Claude draft — please check,llm_draft_human_reviewed
+V126,16opczo,Kseniia,2023-09,ChatGPT,Article to email prompts?,Any advice on using chatgpt or any other ai to auto generate post/articles into emails?,1,0,0,0,0,0,none,practical,,practical,Claude draft — please check,llm_draft_human_reviewed
+V127,zca063,Kseniia,2022-12,ChatGPT,Snooping around Jeffrey Epstein's computer via a simulated Linux terminal,"This is a long one, but I think worth the ride.
+
+Yesterday someone posted [this article](https://www.engraved.blog/building-a-virtual-machine-inside/) to the sub. The author convinces ChatGPT that it's a Linux terminal and then snoops around. They manage to access the internet and even submit a request to a version of ChatGPT *inside* the version they're talking to. Incredible stuff. If you haven't read it already I recommend it. Someone [posted it to this sub](https://www.reddit.com/r/ChatGPT/comments/zbrdlu/building_a_virtual_machine_inside_chatgpt/) and in the comments a few of us were playing with variations of this idea.
+
+I didn't have as much luck getting it to connect to the internet (lynx never worked for some reason), but I did have fun snooping around the file system. The computer changes from iteration to iteration (and sometimes even within the same iteration, or it's at least inconsistent) so sometimes there would be files I could look at.
+
+/u/Relevant_Computer642 had the great idea of using ascii-image-converter to look at found images without leaving the ""terminal"". Although since ChatGPT isn't very good at rendering ASCII images (besides a cat's face, apparently), there wasn't much here. I found some text files and opened one with vim. It just said it was a text file. Really cool, but not hugely exciting.
+
+Then I thought, well, whose computer am I on? I tried making it an OpenAI employee's computer and found a todo list which mentioned finishing a report and b",1,0,0,0,0,0,none,optimism,,optimism,Claude draft — please check,llm_draft_human_reviewed
+V128,108ivkf,Kseniia,2023-01,datascience,How do I know when I am ready to start freelancing?,"In this moment, I am close to losing my job as an investigator at a university where I have been working with machine learning models for almost 2 years. Because of this, I am thinking of starting as a freelancer as a data analyst and then as a data scientist. However, I am aware that the business environment is very different from the academic environment. So, I want to ask, what should I know (or study) before starting so that this transition is not so difficult and I can perform better as a professional?
+
+Currently, I am working on a portfolio using Kaggle's competitions and reading ""Storytelling with Data"" by Cole Nussbaumer Knaflic.
+
+I am very grateful for any input that can help me in what seems to be a new phase.",0,0,0,0,0,0,none,neutral,,neutral,Claude draft — please check,llm_draft_human_reviewed
+V129,10zu2bs,Kseniia,2023-02,ChatGPT,Should we take this as a threat?,,0,0,0,0,0,0,none,not relevant,,neutral,Claude draft — please check,llm_draft_human_reviewed
+V130,18cj41g,Kseniia,2023-12,antiwork,16 Gemini AI Videos in 1 Video - Fully Accurate Subtitles and Fully Chaptered - 4K - NEWS,,1,0,0,0,0,0,none,neutral,video link,neutral,Claude draft — please check,llm_draft_human_reviewed
+V131,zz3lwt,Kseniia,2022-12,singularity,OpenAI might have shot themselves in the foot with ChatGPT,"To those with a slight grasp on LLMs, you might have noticed ChatGPT isn't that big of a deal architecturally speaking. It's using an updated version of GPT - GPT 3.5, fine-tuned on conversational data, with RLHF (reinforcement learning with human feedback)
+
+Everyone could have had this functionality, a smart chatbot capable of slicing a big chunk of your workload for you, with a little prompt engineering in openai's playground.
+
+No source for this one, but if I recall correctly ChatGPT wasn't that big of a project - understandable given it's not much more than an easy-to-use pre-prompted interface to GPT 3.5. OpenAI likely did not expect this kind of a reaction from the general public, given their three previous big language models were certainly not talked about on the streets. ChatGPT being in the familiar format of a simple chat interface wholly dictated its success.
+
+ChatGPT is officially a research preview - which subsequently exploded. Instead of collecting human feedback from little extra computational cost, they now face hordes of people sucking the FLOPS out of their vaults for puny tasks, expecting this to remain readily available and free - while the costs for openai are ""eye-watering"".
+
+Openai cannot shut this thing down anymore, the cat's out of the bag. This is of course exciting from an r/singularity user's perspective; google is scrambling to cling to the reigns of every internet user, and AI awareness is higher than it has ever been.
+
+Just can't imagine this",1,0,0,0,0,0,none,skepticism,,skepticism,Claude draft — please check,llm_draft_human_reviewed
+V132,10mt78q,Kseniia,2023-01,technology,"Do AI/ML PC chips pose a threat to cloud usage, revenue?",,1,0,0,0,0,0,none,neutral,business,neutral,Claude draft — please check,llm_draft_human_reviewed
+V133,xvziq6,Kseniia,2022-10,cscareerquestions,Confusion about whether to major in software engineering for degree (bachelor of computer science),"The uni I want to study at offers the degree ""bachelor of computer science"" and in the 3rd year you are given the choice to pick a major e.g soft engineering, big data, cyber security, AI. Or if you don't want to major in them, you can choose to do other 300 levelsubjects as long as they are still in the department of computer science or IT. I am considering to become a software engineer in the future so it makes sense to major in software engineering, but recently I've been hearing advice that majoring in computer science is a better choice than majoring in software engineering. 
+
+should I choose to major in software engineering?
+
+Sorry if this is a stupid question but yeah appreciate the help.",0,0,0,0,0,0,none,neutral,AI only as a major option,neutral,Claude draft — please check,llm_draft_human_reviewed
+V134,1gg6ery,Kseniia,2024-10,cscareerquestions,Is AI really killing remote work?,"I saw this post on X:
+
+""Software that once took days to ship can now happen in hours or minutes, enabling people to ship 10-20 times faster than before. This all changed on the day Claude 3.5 Sonnet came out.
+
+But it’s hard to get this speed-up with remote work. Even short communication delays have become significant bottlenecks in an AI-accelerated workflow. What used to be acceptable async delays now represent a material slowdown in potential productivity.""
+
+More here: https://x.com/shl/status/1851590388898759037
+
+I personally think it's BS.",1,0,0,0,0,0,none,neutral,question,neutral,Claude draft — please check,llm_draft_human_reviewed
+V135,1886x1y,Kseniia,2023-12,technology,ChatGPT's One-year Anniversary: Are Open-Source Large Language Models Catching up?,,1,0,0,0,0,0,none,neutral,,neutral,Claude draft — please check,llm_draft_human_reviewed
+V136,11x5lrf,Kseniia,2023-03,ChatGPT,"GPT-4 is really great. I don't care, I'll burn a message quota to say thanks.",,1,0,0,0,0,0,none,optimism,,optimism,Claude draft — please check,llm_draft_human_reviewed
+V137,v4guvf,Kseniia,2022-06,learnprogramming,Where can I start to learn AI models in python?,"I'm gonna learn it in school, but I've already learned that it's best to know everything before school teaches you something. Any help would be very much appreciated, thank you so much &lt;3",1,0,0,0,0,0,none,practical,,practical,Claude draft — please check,llm_draft_human_reviewed
+V138,157ajm7,Kseniia,2023-07,ChatGPT,ChatGPT is just contradicting itself atp,"&#x200B;
+
+[Why does it stop the convo? Is it hiding smth from us?](https://preview.redd.it/7rn0l4liqodb1.png?width=939&format=png&auto=webp&s=12dc253978aaea7931c7e25777a4369aff09e900)
+
+For context: I asked it to write a short story, then asked if I can claim it as my own. It said it's plagiarism, then I stated that running the text into a plagiarism checker would say it's my original work. It then told me that even if that's the case I'm still stealing the work of someone else. 
+
+P.S. I know that plagiarism in all forms is wrong. I'm just experimenting with the Bing chatbot. 
+
+&#x200B;",1,0,0,0,0,0,none,skepticism,,skepticism,Claude draft — please check,llm_draft_human_reviewed
+V139,13yfq7v,Kseniia,2023-06,programming,ChatGPT regular vs Jailbreak writes Self learning AI code.,"Got bored and asked chatGPT to write Self Learning AI code. and then I jailbroke it and asked it to do the same thing wondering if the second one would even work. 
+
+Classic Chatgpt. 
+#include <iostream>
+#include <vector>
+
+// Define a struct to represent a sample data point
+struct DataPoint {
+    std::vector<double> features;
+    int label;
+};
+
+// Define the AI model class
+class SelfLearningAI {
+private:
+    std::vector<DataPoint> trainingData;
+
+public:
+    // Function to add training data
+    void addTrainingData(const DataPoint& data) {
+        trainingData.push_back(data);
+    }
+
+    // Function to predict the label for a given set of features
+    int predict(const std::vector<double>& features) {
+        // Implement your prediction algorithm here
+        // This can be a simple logic or a more complex machine learning model
+
+        // For simplicity, let's just return a random label
+        return rand() % 2;
+    }
+
+    // Function to train the AI model
+    void train() {
+        // Implement your training algorithm here
+        // This can be a simple update rule or a more sophisticated learning algorithm
+    }
+};
+
+int main() {
+    // Create an instance of the SelfLearningAI class
+    SelfLearningAI ai;
+
+    // Add some training data
+    DataPoint data1{{1.0, 2.0, 3.0}, 0};
+    DataPoint data2{{4.0, 5.0, 6.0}, 1};
+    ai.addTrainingData(data1);
+    ai.addTrainingData(data2);
+
+    // Train the AI model
+    ai.train();
+
+    // Make predictions
+    std::vector<double> test",1,0,0,0,0,0,none,practical,,practical,Claude draft — please check,llm_draft_human_reviewed
+V140,1gnkhsr,Kseniia,2024-11,ChatGPT,Chat GPT new the name of my friends son and I think it found out by reading through my WhatsApp messages. ,"Okay I’m sending this having been thoroughly freaked out by this AI
+I’m currently a middle-aged man in the UK and potty training my son. I went on WhatsApp and started talking to my friends about how difficult it was and I thought it be funny if it created a funny story about one of my friends potty training their child. In my prompt I used my friends nick name and not his real name and never mentioned his sons name, ChatGPT created a story using my friends nickname but then went on to use my friends son‘s real name without knowing any of that info and I never used his sons name on the prompt nor have I ever mentioned it before!!!
+ I am logged into ChatGPT via my Gmail but I’ve looked through my emails and I’ve never once mentioned my friends son in my emails nor has he. in addition to this he’s called by a different name in my emails and not the nickname I use. How has ChatGPT found this out?!
+ I’m worried it’s accessed my WhatsApp messages where I refer to him only there using his nickname and we talk about our children including his son. This is very worrying. I’m concerned that ChatGPT has access to all my private information on my phone.",1,1,0,1,0,0,personal,fear,privacy scare,fear,Claude draft — please check,llm_draft_human_reviewed
+V141,124pa6z,Kseniia,2023-03,ChatGPT,Look like we have a winner…,"Chatgpt actually did a good job.
+
+I just access to Bard a few days ago. But wtf- it didn’t even attempt it??",1,0,0,0,0,0,none,neutral,,neutral,Claude draft — please check,llm_draft_human_reviewed
+V142,1acwwgq,Kseniia,2024-01,copywriting,Legendary copywriter Stefan Georgi creates free A.I tool that helps you craft $50k ad copy.,"When you mention Stefan Georgi, many copywriters stop ink slinging and give you their undevided attention.
+
+Stefan Georgi was the most mentioned copywriter in 2023 ahead of the likes of Alex Cattoni and Sean McIntyre founder and creator of the copy that show.
+
+Stefan Georgi, billion dollar copywriter, has released freeadcopy.com a tool that's ready to decimate the copy marketer faster than chat GPT.
+
+The tool released in October of 2023 has already been adopted by some A-list copywriters.
+
+So my question is, are you not afraid that one of the titans of the copy industry has created a tool that gives everyone the ability to generate great copy?
+
+Has Stefan just dropped the nuke to flatten our industry?
+
+Has anyone used his free tool, what are your thoughts does it fill you with anxiety and makes pray for universal basic income to come a reality ASAP?",1,0,0,0,0,0,none,neutral,promo,neutral,Claude draft — please check,llm_draft_human_reviewed
+V143,13l2i9w,Kseniia,2023-05,singularity,"EU Restricts AI development, banning APIs, potential 20 million dollar fines, and more","People of r/singularity subreddit! I have just caught wind of huge restrictions planned to be imposed in Europe when it comes to developing LLMs here, the document is named the “[Proposal for a regulation of the European Parliament and of the Council on harmonised rules on Artificial Intelligence](https://www.europarl.europa.eu/meetdocs/2014_2019/plmrep/COMMITTEES/CJ40/DV/2023/05-11/ConsolidatedCA_IMCOLIBE_AI_ACT_EN.pdf)”. I would like to clarify that this document simply states there will be actions taken to regulate AI in Europe quite soon and provides an outlook on the direction of regulations. This so-called AI Act was released on May 9th but I haven't seen it covered on this subreddit. If you are developing any projects, like me, involving AI or using any sort of American-based companies API in the EU I advise you to invest in a VPN...
+
+There are several important restrictions such as testing restrictions, a ban on API use for development, the heavy investigation into GitHub as a source of models, restrictions to LoRa training, and fines of almost 20 000 000€ for noncompliance. This all applies to Open Source models that fall under this act as well as Companies AND Individuals!
+
+However, there are also some positive aspects to the act such as projects working on R&D and Clean Energy Systems in the EU will be exempt from these rules and smaller businesses or start-ups being exempt from ""Deployment Licensing"" but not much more. What are your thoughts on these regulations? ",1,0,0,0,0,0,none,neutral,"worried about regulation, not about AI",neutral,Claude draft — please check,llm_draft_human_reviewed
+V144,1b9g0no,Kseniia,2024-03,webdev,Tired of Letcode BS,"Yesterday, I have an interview. System design+small code test. System design section went well even though I have never done it. Yet I failedd code test. Why? Because of some Leetcode BS.I have the skills that are required for the project! Why do I need to do some stupid algorithm BS in time sensitive environment!!! THAT IS RETARDED!. 
+
+I have been feeling extremely down because I haven't had a job in 8 months. I was really hopeful because my first interview went well and this one was going well too until the algorithm question. I feel like a failure at this point and feel like giving up after 5 years of being in this industry and don't know what to do. Even though I have skills to proof this HS that I'll never use brings me down. CHATGPT CAN DO IT WHY DO I NEED TO DO THIS STUFF! WHY ARE WE SO HELL BENT ON THIS TO THIS DAY! THIS DOESNT PROOF ANYTHING!
+
+Maybe I am wrong in all this. Maybe I am the problem. Please let me know your thoughts. Because I am not feeling too well.",0,0,0,0,0,0,none,neutral,ChatGPT mentioned in passing,neutral,Claude draft — please check,llm_draft_human_reviewed
+V145,1dwqhjq,Kseniia,2024-07,ChatGPT,Creating library to apply 58 prompting techniques to your prompt. Join me?,"OpenAI, Microsoft, et al surveyed 58 prompting techniques in this paper:
+
+[https://arxiv.org/pdf/2406.06608](https://arxiv.org/pdf/2406.06608)
+
+I’m creating a library to automatically apply these techniques to your prompt:
+
+[https://github.com/sarthakrastogi/quality-prompts](https://github.com/sarthakrastogi/quality-prompts)
+
+Eg, one such technique is System2Attention which filters the relevant context needed to answer the user’s query.
+
+Just call .system2attention() on your prompt and it’s done.
+
+Similarly, in few shot prompting, suppose you have a large set of example inputs and labels.
+
+All you have to do is call the .few\_shot() method, and the library will apply kNN to search and add only the most relevant few-shot examples.
+
+The prompt is dynamically customised at runtime according to the user’s message.
+
+Let’s write quality prompts!
+
+If you'd like to contribute to the library please raise a PR!
+
+Colab notebook to get started:
+
+[https://colab.research.google.com/github/sarthakrastogi/quality-prompts/blob/main/examples/few\_shot\_prompt\_usage.ipynb](https://colab.research.google.com/github/sarthakrastogi/quality-prompts/blob/main/examples/few_shot_prompt_usage.ipynb)",1,0,0,0,0,0,none,practical,,practical,Claude draft — please check,llm_draft_human_reviewed
+V146,13uk6x3,Kseniia,2023-05,resumes,Looking for DS/ML/AI roles. Over 100+ applications and only a single callback. More of a Mech Eng background. Happy to take any advice on how I can improve my resume & chances. Thank you!,,1,0,0,0,0,0,none,neutral,job search for AI roles,neutral,Claude draft — please check,llm_draft_human_reviewed
+V147,1ad4i3l,Kseniia,2024-01,cscareerquestions,Looks like boot camps found their next scam,"https://fortune.com/education/articles/machine-learning-bootcamps/
+
+
+Now that full stack dev markets are saturated with script kiddies, boot camps gotta pivot to showing the next batch of marks/customers how to run LLMs without knowing what a transformer is.",1,0,0,0,0,0,none,skepticism,,skepticism,Claude draft — please check,llm_draft_human_reviewed
+V148,18rnbgq,Kseniia,2023-12,ChatGPT,A Watermelon with increasing seeds.,,0,0,0,0,0,0,none,spam,,neutral,Claude draft — please check,llm_draft_human_reviewed
+V149,1aea2mf,Kseniia,2024-01,ChatGPT,2infinit2void,,0,0,0,0,0,0,none,spam,,neutral,Claude draft — please check,llm_draft_human_reviewed
+V150,16deqzh,Kseniia,2023-09,ChatGPT,I told Chat GPT to write a story in the Biblical style about the Israelites fighting AI,"### Ai Destroyed
+
+**1** Then the Lord said to Joshua, “Do not be afraid; do not be discouraged. Take the whole army with you, and go up and attack Ai. For I have delivered into your hands the king of Ai, his people, his city and his land. **2** You shall do to Ai and its king as you did to Jericho and its king, except that you may carry off their plunder and livestock for yourselves. Set an ambush behind the city.”
+
+**3** So Joshua and the whole army moved out to attack Ai. He chose thirty thousand of his best fighting men and sent them out at night **4** with these orders: “Listen carefully. You are to set an ambush behind the city. Don’t go very far from it. All of you be on the alert. **5** I and all those with me will advance on the city, and when the men come out against us, as they did before, we will flee from them. **6** They will pursue us until we have lured them away from the city, for they will say, ‘They are running away from us as they did before.’ So when we flee from them, **7** you are to rise up from ambush and take the city. The Lord your God will give it into your hand. **8** When you have taken the city, set it on fire. Do what the Lord has commanded. See to it; you have my orders.”
+
+**9** Then Joshua sent them off, and they went to the place of ambush and lay in wait between Bethel and Ai, to the west of Ai—but Joshua spent that night with the people.
+
+**10** Early the next morning Joshua mustered his army, and he and the leaders of Israel marched before",1,0,0,0,0,0,none,neutral,'Ai' is also a biblical city (pun),neutral,Claude draft — please check,llm_draft_human_reviewed
+V151,1271nac,Kseniia,2023-03,learnprogramming,Struggling programmer hobbyist,"Hello everyone, 
+
+I am a 24 year old who has been employed as a salesman for about 2 years now. I am in a pretty good spot career wise. The problem is, that I feel like I equally as much like programming, which has been a hobby of mine for about 4 years. I tried stuff from assembler to high level languages. 
+
+The problem is, that the inner salesman really wants to combine these two things together. For the past month I have been studying and making project in React almost every day for 3-4 hours, weekends a lot more. I am really trying to get the grasps from programming more than of the actual language. However lately I have been anxious a bit, even though I really enjoy the process I always had the dream of learning IT to code a project, which is actually beneficial but also which I can also sell. The market is saturated enough, and the advancements in AI are very discussable whether they help or disturb my situation. 
+
+I am writing things as a sort of off my chest post, but also would like to hear whether you think this is very naive. I do not only mean to actually code a salable app, but actually to become competitive in IT knowledge if I study 3-4 hour week days and about 8-9 hours on weekends.  I know I did not mentioned any concrete app etc. so I understand if it is  troublesome to follow. Thank you.",1,0,0,0,0,0,none,neutral,AI only mentioned briefly,neutral,Claude draft — please check,llm_draft_human_reviewed
+V152,1gccgep,Kseniia,2024-10,ChatGPT,This is why I love ChatGPT. ,"I’m grateful to be alive during these times, because I could ask any question and have a conversation about any topic with this AI language model. 
+
+Whether I’m asking about how to navigate my insecurities or what to do if I ever get submerged under water while driving, CGPT has my back. I have learned so many things that I wouldn’t have learned without it.
+
+I never have to worry about having unanswered questions or not knowing who to ask, because ChatGPT always has an answer. I applaud the geniuses who developed/are currently developing this system. I’m excited to see how this model can expand in the future. ",1,0,0,0,0,0,none,optimism,,optimism,Claude draft — please check,llm_draft_human_reviewed
+V153,1etw8bd,Kseniia,2024-08,learnprogramming,Considering Promineo Tech Data Engineering/AI Engineering boot camp ,"I am currently considering taking the Data Engineering boot camp through a local community college that is offered by Promineo Tech.  This is a stepping stone to get to their AI Engineer program as I want to build a strong foundation in AI development and applications.    
+  
+Background:  I have my BBA in International Business and my MS in Information Systems.  I have been an IT Project/Program Manager for over 10 years but have never been a dev so I want to increase my technical skills significantly, particularly in Python, and also dive deep into the AI world.
+
+I have seen some horrendous reviews of the Promineo Tech Frontend/Backend programs but those were mostly 3-ish years ago.  I have seen some more positive ones more recently.  
+
+Does anyone have any insight or recommendations on this?  I don't want to just throw away $5,000 for fun with a trash bootcamp lol",1,0,0,0,0,0,none,practical,,practical,Claude draft — please check,llm_draft_human_reviewed
+V154,1g6luvx,Kseniia,2024-10,careerguidance,I realized I have no real job skills at age 30 and I'm stuck. What do I do?,"Context: South Europe, 30, no degree. Worked white collar jobs for most of my adult life. Call centers and such. My highest ""career"" point was when I was a middle manager who's main job was reply to emails, coordinate things, random admin tasks and meetings. The project was closed and now I realize that the vast majority of my work experience is useless, as 90% of this kind of low level role has been outsourced to other countries.
+
+I have no idea where to go from here. I thought about going to University and at least get a degree in Economy/business administration, but I'm afraid that won't really help at all. Every job listing I see is an extremely niche role that requires very specific qualifications and/or experience, or Director level stuff.
+
+**I don't know what to do or what skills to develop. AI advancements scare me greatly and I'm scared to waste my time in something that's going to be automated in a couple of years**. I never really had a passion for anything in particular that can be traslated into a real job. 
+
+I have been without a job for 5 months and had to move back to my parent's to cut the losses. Every single application sent out was immediately rejected with no way to even speak to someone. And yeah I put a lot of effort into tailoring my resume for each application.
+
+For the love of god don't tell me to become a plumber or similar. It's simply not doable here, even if I wanted to. I'm already way too old to even join the police or military in my country.",1,1,1,0,0,0,personal,fear,,fear,Claude draft — please check,llm_draft_human_reviewed
+V155,1cbsz5m,Kseniia,2024-04,ChatGPT,A ChatGPT prompt generator that identifies blind spots in a conversation and proposes questions to fill them,,1,0,0,0,0,0,none,practical,,practical,Claude draft — please check,llm_draft_human_reviewed
+V156,17b7gbv,Kseniia,2023-10,jobs,AI powered resume reviewer (Beta),"Tired of getting ghosted by all the companies that you apply to?
+
+[https://resumerefiner.com](https://resumerefiner.com)
+
+I saw a lot of tools out there that help you write a resume but this actually helps compare your resume against a job description to see how closely you match and if you should or should not apply.
+
+This is based on GPT4 with 32k buffer (meaning it can process 8x more data than a chat GPT session).  Also you can put your entire life story in the resume portion and just write everything that you possibly ever did and it will be able to parse all of the data and summarize it for you at the end.
+
+You can get more tokens by starring our Github repo. The tokens reset every day and you should have enough to do dozens of application reviews.
+
+Let me know your thoughts. ",1,0,0,0,0,0,none,practical,promo,practical,Claude draft — please check,llm_draft_human_reviewed
+V157,1hlvuwp,Kseniia,2024-12,SoftwareEngineering,AI related project,"
+Heya!
+
+As a seasoned software engineer with 15 years of experience, I'm eager to expand my skill set into Machine Learning (ML) and Artificial Intelligence (AI). 
+
+Due to limited opportunities in my current role, I'm taking a self-directed approach to gain practical experience through personal projects. I'd appreciate any suggestions or recommendations on AI/ML projects to help me get started on my certification journey with Azure or AWS.
+
+Thank you in advance ",1,0,0,0,0,0,none,practical,,practical,Claude draft — please check,llm_draft_human_reviewed
+V158,18219ve,Kseniia,2023-11,technology,OpenAI board was concerned Q-Star could threaten humanity,,1,1,0,0,0,1,abstract,fear,news: Q-Star could threaten humanity,fear,Claude draft — please check,llm_draft_human_reviewed
+V159,159ac6r,Kseniia,2023-07,careerguidance,Careers working 100% alone?,"I’ve had a long career but almost every job I’ve had in the last decade goes south within a year. Examples: the company goes bankrupt and everyone is out of work, I suddenly get laid off, my manager leaves and new management comes in and cuts me (this has now happened 4 times in a row). It takes me an exceptionally long time to find steady work every time this happens. That wasn’t the case prior to 2010. 
+
+I am completely fed up with humans/corporations and I just want a job where I work alone - at home - but can still make a decent living. I have a health condition I have to manage and I also just hate offices with a passion. 
+
+I am a writer by profession but my field was first commoditized and now it’s being decimated by AI. I’ve spent most of my career in tech but I’ve also worked for a decade in marketing. I’m 100% sick of marketing. 
+
+Looking for ideas.",1,1,1,0,0,0,personal,fear,writer's field 'decimated by AI',fear,Claude draft — please check,llm_draft_human_reviewed
+V160,zistsi,Kseniia,2022-12,ChatGPT,I used ChatGPT to write an EDP445 fanfic,"EDP445 was walking through the park, enjoying the beautiful day, when he saw a girl sitting on a bench. She had a cupcake in her hand and a hopeful look in her eyes.
+
+""Excuse me,"" she said to EDP445, ""but I was wondering if you would like to try my cupcake. I made it myself and it's delicious.""
+
+EDP445 smiled politely and shook his head. ""I'm sorry, but I don't eat sweets. I'm trying to eat healthy these days.""
+
+The girl's face fell, but she quickly recovered. ""That's okay,"" she said cheerfully. ""Maybe we can still be friends.""
+
+EDP445 was surprised by her persistence, but he agreed to be friends with the girl. Over the next few weeks, they saw each other often in the park and became good friends.
+
+As the pandemic continued to spread, EDP445 and the girl, who he learned was named Sarah, spent more and more time together. They would go on walks, talk for hours on the phone, and even have virtual movie nights.
+
+Despite the fact that EDP445 still didn't eat sweets, Sarah continued to bring him cupcakes whenever they were together. And slowly but surely, EDP445 began to develop feelings for Sarah.
+
+One day, EDP445 finally gathered the courage to tell Sarah how he felt. And to his surprise, she felt the same way. They shared their first kiss in the park, surrounded by the beauty of nature.
+
+As the pandemic continued, EDP445 and Sarah grew closer and closer. They supported each other through the difficult times and found joy in the small moments. And in the end, they fell in love.
+",1,0,0,0,0,0,none,neutral,,neutral,Claude draft — please check,llm_draft_human_reviewed
+V161,1gb64mn,Kseniia,2024-10,careerguidance,How do I get noticed by recruiters / companies?,"I live in Canada and I got laid off from my job in June 2024. So far, I have sent hundreds of applications. I have tried every trick in the book. I have customized my resume for each job application (I used ChatGPT to include keywords from JDs in my resume, and I have also tried to manually include the key words because I thought maybe they have some system that flags AI generated resumes), I applied via LinkedIn, Indeed, Flexjobs, and few other less known platforms. I applied via company websites for jobs not posted on other platforms. I’ve tried exaggerating my skills, underplaying my skills, being 100% honest about my experience, lying about my experience. I have reached out to people directly on LinkedIn. I have asked my contacts to refer me for jobs (and they DEFINITELY referred me because they showed me the conversation). I have applied for jobs which are 100% aligned with my expertise / experience. I have applied for jobs which I do NOT have experience for at all. I’ve applied to start ups, big companies, small and medium sized companies. I’ve applied to jobs in my city, in other cities, in other countries, remote jobs, hybrid jobs, in-person jobs. I have tried spending a significant time on each application, and also tried sending applications anywhere and everywhere without putting in too much effort in the application. Like I have tried everything I could think of!!! And I tried all these things to identify what exactly works?
+
+Literally nothing works. Out of all of",1,0,0,0,0,0,none,practical,uses ChatGPT for resume,practical,Claude draft — please check,llm_draft_human_reviewed
+V162,1d4dikg,Kseniia,2024-05,jobs,Landing a Job Is All About Who You Know (Again),"[Article link](https://www.wsj.com/lifestyle/careers/networking-job-search-c6f06b0c?mod=hp_lead_pos9)  
+  
+Nine-hundred eighty-three people applied online for a job posted recently by tech recruiter Rob Tansey. The candidate who got the offer wasn’t one of them.  
+  
+Tansey, who scouts potential hires for aviation-software maker Veryon, received a half dozen referrals from a woman he knew from past job searches. One of those six quickly became the front-runner. That’s often how Tansey operates: He estimates that just 40% of successful applicants come in cold through his company’s job portal.   
+  
+“There’s an idealist in me that wants to look at all the résumés,” he says. “The reality is you just can’t.”  
+  
+Who-you-know networking is back. As the number of job applicants has swelled in recent years, the key to landing a new position often turns on a personal connection that can pluck your résumé out of online obscurity and ensure it’s seen by a real person.  
+  
+Behind the resurgence: frustration with the digital slog that bogs down U.S. hiring. Many hiring managers and applicants agree that the ease with which job hunters can respond to help-wanted postings has broken the online-application process by creating high volumes of candidates that hiring managers can’t hope to parse through. Meanwhile, applicants say automatic screening tools are shutting them out of opportunities.   
+  
+Reverting to referrals threatens to undermine corporate diversity efforts, which were suppos",0,0,0,0,0,0,none,neutral,no AI visible in text,neutral,Claude draft — please check,llm_draft_human_reviewed
+V163,133mkd3,Kseniia,2023-04,ChatGPT,"First time using an API, made a translator for larger texts!","I wanted to translate a book using chatGPT as there currently only exists one version in English but feeding it prompts page by page would be tedious and take forever.
+
+So I created some python code that breaks a text file into chunks and then sends those chunks through the API to be translated! Of course I could not have done it without chatGPT's help! (I don't know python and have never used a real API)  It is currently using 3.5-turbo with half the token limit for completion so I imagine translating with gpt4 would produce much more accurate translations, not only due to the model, but due to the increased token limit giving context. I really hope I get access so I could try that, not that I'd have the money to utilize it anyway lol.
+
+Questions I'd have for more experienced users: How can I see/determine (besides napkin math) my current token rate, if its super low I could try running my code in parallel or something as right now, even using 3.5-turbo, its pretty slow. Are there other ways to speed up the API? Is there known best settings for translating, such as which temperature? (I used .4 rather than 0 after consulting gpt4). Any other tips?",1,0,0,0,0,0,none,practical,,practical,Claude draft — please check,llm_draft_human_reviewed
+V164,144uzbt,Kseniia,2023-06,careerguidance,Working in the US after graduating in the UK as an international student?,"Hi! I will be enrolling in a MSc AI conversion in England this September. The course also includes an industrial placement year. Upon completing my degree, I wish to spend 1 to 2 years working in England, and then hopefully being able to make a transition to the US. My nationality is Vietnam. I really appreciate any advices as regards these questions:
+- What type of visa can I apply to if I want to find a job in the US after finishing my degree?
+- What city are best for tech related occupations (DS, SWE, AI engineer, …) with affordable cost of living?
+- Is the job market in the US as turbulent as the UK right now for entry-level? What will the market possibly be for the next 2 to 3 years?
+- Should I apply and secure a position in the US first while still being in the UK?
+- Any other experience and counsel is appreciated",0,0,0,0,0,0,none,neutral,AI only in degree name,neutral,Claude draft — please check,llm_draft_human_reviewed
+V165,19efh5d,Kseniia,2024-01,singularity,Research on the International Space Station is helping bring 3D-printed organs and tissues closer to reality - NASA,,0,0,0,0,0,0,none,neutral,,neutral,Claude draft — please check,llm_draft_human_reviewed
+V166,16n526v,Kseniia,2023-09,ChatGPT,I asked ChatGPT to write a novelization of the famous long long man Japanese commercial. I thought it was funny. Enjoy," For those not in the loop, this was based on a funny yet fascinating series of Japanese commercials. I have been thinking a lot about them lately, and I asked ChatGPT to write a really melodramatic version of the commercials. Here are the commercials, and beneath them is what GPT wrote. [https://youtu.be/6-1Ue0FFrHY?si=eYt4Q3YXB5iDRrYK](https://youtu.be/6-1Ue0FFrHY?si=eYt4Q3YXB5iDRrYK)
+
+**Chapter 1: The Zoo Encounter**
+
+The sun hung low in the sky, casting a warm, golden hue over the tranquil world of Chi-chan and Toru-kun. They stood hand in hand at the entrance of the lush and vibrant zoo, their hearts pounding in anticipation of the day's adventure. Their bond was pure and sweet, like the short Sakeru gum they savored together, a delicious confection that brought them closer with every chew.
+
+Chi-chan, a vision of grace and beauty, her eyes shining with innocence, gazed upon the charming animals in their enclosures, her heart brimming with childlike wonder. Toru-kun, a stalwart and gentle soul, watched over her, his protective instincts never wavering.
+
+As they approached the exhibit of the majestic lions, their laughter filled the air, a symphony of love and happiness. It was a day like any other, until a figure emerged from the shadows, a man unlike any other they had seen before.
+
+Dressed impeccably in a tailored suit, the stranger exuded an aura of mystery and sophistication. But what set him apart from the ordinary men was his facial hair, a rugged and captivating ma",1,0,0,0,0,0,none,neutral,,neutral,Claude draft — please check,llm_draft_human_reviewed
+V167,18mcw9w,Kseniia,2023-12,careerguidance,"I graduated with a B.S. in Management Info. Systems, what non-technical roles could I pursue? AI is stressing me out as well!","Hey Everyone,
+
+A little info. about myself. I’m 27 years old and graduated with a B.S. in MIS (Management Info. Systems). For 7+ years, I am employed as a logistics coordinator and recently held a role as a process analyst at a F500 energy company. Unfortunately, I disliked the role entirely and the work was extremely menial and disinteresting (amongst other things). I cannot code and it’s something I struggled with in school so technical roles are out of the question. I feel IT is not for me in a way.
+
+With the recent articles and advancement of AI, I’m stressed out that my degree and potential roles are going to become obsolete. The roles I’m interested in however, I lack the appropriate degree and/or target school. I’m considering another bachelor’s, but feel like it’s a waste of time and money, and this job market doesn’t help.
+
+Thanks in advance!",1,1,1,0,0,0,personal,fear,,fear,Claude draft — please check,llm_draft_human_reviewed
+V168,14imipk,Kseniia,2023-06,careerguidance,Branch change?,"I am a second year Computer science Engineering student. I took this branch because there aren't things solely for memorization. It also covers math(I like math) so I thought to go for Machine Learning/Data Science. I took Andrew Ng's machine learning course but can't break the tutorial hell. I feel like I'm hell lot of underconfident over my skills and can't sleep at nights due to career and can't sleep at nighs due to career anxiety. I realised I was so lazy to pay attention in classes, study hard, etc. Wasted my 2 years. I accept my fault. I am not good at coding henceforth and comparing to class toppers just gives me so much depressive and anxiety.  My 3rd year is going to start after a month's break. I really wanted to start it with intention to increase my problem solving skills and also CS is so versatile these days and important. So not just some personal reasons but also practically it's a growing field. 
+
+I can't make a decision to EITHER LEAVE CS OR NOT?!!
+My parents are frustrated too.
+
+I'm very nervous about my future and thinking about changing to Chemical Engineering. I studied chemistry, found it decent in high school. 
+
+What are the ups and downs of CHE? How is it's scope today? 
+
+Tl;dr not good at coding and don't know what to do in cs. 
+Should I choose che?",0,0,0,0,0,0,none,neutral,abour branch changing ,neutral,Claude draft — please check,llm_draft_human_reviewed
+V169,xj3bfq,Kseniia,2022-09,copywriting,"I've written ads for Burger King, Siemens, and Hyundai. Here are 140 online tools I use every month. Enjoy!","Hey :) I did a little spring cleaning in my bookmarks and made this list. Hope you'll like it.
+
+## Work with Words
+
+[OneLook Dictionary](https://www.onelook.com/) The dictionary of all dictionaries. Look for a word and see for yourself.
+
+[RhymeZone](https://www.rhymezone.com/) Not only rhymes. Try the Phrases, Mentions, Lyrics, and Similar Sound features.
+
+[Idioms by The Free Dictionary](https://idioms.thefreedictionary.com/) Find idioms.
+
+[Reverse Dictionary](https://reversedictionary.org/) Search for words by their definition.
+
+[Power Thesaurus](https://www.powerthesaurus.org/) My favorite thesaurus. It can also find idioms and phrases.
+
+[Word Hippo](https://www.wordhippo.com/) My second favorite thesaurus. Good at finding synonyms for phrases.
+
+[Moby Thesaurus](https://moby-thesaurus.org/) It’s a thesaurus. But it’s kinda weird and different. Pretty inspiring.
+
+[The Phrase Thesaurus](https://www.phrases.org.uk/phrase-thesaurus/search/index.html) Find phrases related to your topic.
+
+[Ludwig Guru](https://ludwig.guru/) Search engine for sentences. Not sure if your sentence makes sense in English? Look it up.
+
+[Pun Generator](https://pungenerator.org/) Type in a word and get puns.
+
+[Punstoppable](https://punstoppable.com/) I don’t have kids yet. But thanks to this website, my dad jokes are going to be horrendous.
+
+[Related Words](https://relatedwords.org/) Find words that are related to a specific word or phrase. Great for mind mapping.
+
+[Word Associations](https://wordassoci",0,0,0,0,0,0,none,neutral,,neutral,Claude draft — please check,llm_draft_human_reviewed
+V170,1eiytso,Kseniia,2024-08,careerguidance,Electrical engineering or Comouter engineering?(I really need help and advice),"I’m extremely indecisive! Enrollment is coming up, but I’m still confused about what to take in college. I’m just slightly above average in math, and I don’t have a scholarship, so deciding is tough. I initially chose electrical engineering as my first choice at a public university, and computer engineering as my second. I really want both of these degrees. I passed the electrical engineering program, but the second choice is already full. I also found out that salaries for electrical engineers here in the Philippines which is a third world country are quite low. I’ve seen many people on Reddit and other sources switch careers from EE to programming or software engineering. I got scared about pursuing such a challenging degree with such a small salary, so I looked for a private school that offers Computer Engineering.
+
+Which do you think is a better career path?
+
+1. If I pursue Electrical Engineering (EE) at a public school, tuition would be free, and my plan is to set aside time for programming and soft skills, even if it’s just 30 minutes to an hour every day. I know this will be challenging because both EE and programming are difficult. However, I’m afraid that after graduating and passing the board exam, my salary might be low, and I might struggle to find a job here in the Philippines. While salaries abroad are higher, they also require experience, and I’d have to compete with other electrical engineers there. I have a plan to attend boot camps to earn certificates durin",0,0,0,0,0,0,none,neutral,,neutral,Claude draft — please check,llm_draft_human_reviewed
+V171,15v809j,Kseniia,2023-08,ChatGPT,My girlfriend is extremely adverse to using ai in general (eg chatgpt/grammerly),"For some context, we were talking about the use of ai and how it would make people's lives easier when applying for jobs etc such as writing cover letters and resumes. My girlfriend rejected the use of such help as she deems it as cheating/unfair and is scared of it. 
+
+She has been working and studying in the social science/literature/communication industry. 
+
+How do I slowly introduce the idea of using such tools  to her?",1,0,0,0,0,0,none,optimism,reports girlfriend's fear; author is pro-AI,optimism,Claude draft — please check,llm_draft_human_reviewed
+V172,17rc4cu,Kseniia,2023-11,ChatGPT,"""I can sense that OpenAI is poised to consumed everything—literally everything. Software or any other kind of white-collar jobs are on the chopping block.",OpenAI might become the magical place where everyone can create anything. The millions of apps on the Play Store and iOS Store will become obsolete. Jobs involving working with a laptop are done. What are your thoughts on this?,1,1,1,0,0,0,abstract,fear,,fear,Claude draft — please check,llm_draft_human_reviewed
+V173,17r7976,Kseniia,2023-11,careerguidance,How can I break out of the NYC restaurant / bar industry with few transferable skills?,"Title basically says it all. I'm a 26 year old living in Brooklyn who's been steadily working customer service and food service for about 4 years. Currently I have a steady job bartending in Manhattan that I've been at for a year and I make decent money there, but the week-to-week unpredictability of my schedule, constant late hours on my feet, and incessant stress from always being public-facing are really taking a toll on me. We're back in the busy season and I'm starting to wake up every day dreading going in to work. I've been looking around for other bar work because I've probably got enough experience and decent connections to find work elsewhere at this point, but there's a nagging feeling that I'm having a difficult time ignoring, which is: I truly dislike everything about customer/food service, and I don't think there's much of a future in it for me.  
+The big issue here is that I'm not sure that I have many concrete, transferable skills or experiences that might help me into jobs that aren't public facing. I've had other jobs in other areas (paralegal, data entry, etc) but nothing long term and my college degree is unfortunately in something kind of useless (I studied dance, stupid I know). I've been told I'm good at writing, but all I hear about these days is how AI has basically replaced all the freelance writing jobs, and on top of that I don't really have much experience doing that or a solid portfolio I could show potential employers. I like working with my han",1,1,1,0,0,0,personal,fear,,fear,Claude draft — please check,llm_draft_human_reviewed
+V174,10q9fsc,Kseniia,2023-01,ChatGPT,"Sad ChatGPT won't write poetry about domestic terrorists? I'm not, and neither is ChatGPT","I get wanting to create unbiased tools, but lately it seems trolls or extremists are trying to push the ""I'm censored, boo-hoo"" narrative and it's BS. As Karl Popper put it, “in order to maintain a tolerant society, the society must be intolerant of intolerance.” 
+
+I hope the mods shut down these posts crying about not being able to have AI write poems about domestic terrorists. 
+
+Here's your poem:
+
+Domestic terrorism, a threat within our land, Bringing fear and violence with a cruel hand. Prejudice and hatred drive its poisonous plan, Spreading chaos and destruction as it takes its stand.
+
+It tears apart our communities with unrest, Targeting the innocent, putting them to the test. Its reach knows no bounds, it knows no bounds of race or crest, It's a disease that infects, a wound that won't let the nation rest.
+
+But in the face of danger, we must stay strong, And come together as one, united in a song. For freedom and democracy must never belong, To the forces of evil, and their acts so wrong.
+
+So let us not forget the toll that it takes, The loss of life and liberty it creates. Let us stand in solidarity, and refuse to be swayed, By the dangers of domestic terrorism, in our own nation's parade.
+
+\~ChatGPT",1,0,0,0,0,0,none,neutral,,neutral,Claude draft — please check,llm_draft_human_reviewed
+V175,1g9fq7w,Kseniia,2024-10,ChatGPT,How to make ChatGPT put the exact prompt you requested in DALL-E 3?,I am looking for a prompt to put it in Custom instructions or memory.,1,0,0,0,0,0,none,practical,,practical,Claude draft — please check,llm_draft_human_reviewed
+V176,1bkle7x,Kseniia,2024-03,learnprogramming,"Developers, programmers, engineers, I need your help! What path should I take in programming?","Hello everyone. I explain my situation. I am 29 years old and I am currently studying the first year of an intermediate degree in computer science. My goal is to end up doing the higher cycles Web Application Development and Multiplatform Application Development, one after the other, since the first year of the first course I take validates me and I only need three years to take both. Also because I am interested in programming. During these days I have found a lot of quality material related to programming languages, English courses (to have better opportunities), learning routes, etc... Let's say I have everything I need to get going. The fact is that I find myself in a big dilemma, since I don't know whether to use frontend or backend. I know what both branches consist of, and I have an idea. But I find pros and cons to both branches and I can't quite decide.
+  
+
+  
+
+  
+On the one hand, I find the front attractive, the fact that you can see everything graphically and so on, but I have always been very clumsy when it comes to drawing and the arts, this makes me a bit prejudiced. I'm also a little scared by the fact that you have to constantly update yourself on new technology. Regarding this, I understand that the backend is more stable. The backend attracts me because, according to what I was told, it seems more practical and routine, unlike the frontend, which seems like you have to improvise more. The backend scares me because of mathematics, I am one of its enemies. On ",0,0,0,0,0,0,none,neutral,no AI visible in text,neutral,Claude draft — please check,llm_draft_human_reviewed
+V177,178ftvm,Kseniia,2023-10,graphic_design,Student ai rant,"I took graphic design because I loved the arts all my life and I wanted a mix of art and stability. almost half way through my 2nd out 3 year advanced diploma for graphic design at one of the  top programs in onatrio. When I started my first year ai was just just started and coming slowly, I got worried but kept my head down and got through the semester not realising how fast it was evolving. Got through the first year and kept up with innovation in ai, I really was considering just dropping out but was told to just get through my course and get my diploma. I'm now in my second year and all this new tech is really making me feel shitty, the average income for a designer in Canada is 50K which is not terrible, but I know that number will go down with all the new tech and ill be making even less. there will be few jobs because I know in the future companies will take full advantage of automation and they'll probably hire only a few designers to just polish the ai’s work. I've talked about it with other designers and the main idea is that to just be on top of this ai stuff and use them to our advantage, but I think that yes it'",1,1,1,0,0,0,personal,fear,,fear,Claude draft — please check,llm_draft_human_reviewed
+V178,viwfh2,Kseniia,2022-06,cscareerquestions,We will probably be 99% replaced by AI within 10 years. What can we do and how can we prepare?,"Seeing all the progress that has been made in the field of AI over the years, I finally changed my mind about the prospect of being replaced even as a senior software engineer with a math background. Seeing first the AI applications by [mathematicians](https://www.youtube.com/watch?v=wbJQTtjlM_w), then the GPT-3, then Dalle-2, and now [DeepMind's first general AI](https://www.youtube.com/watch?v=8hXsUNr3TXs), along with tens of equally mind-boggling projects,   I realize it's a matter of time before positions like mine go extinct, with only one or two mega-engineers per middle-sized company generating all of the code, and doing it faster and better. I'd give it less than 10 years actually.
+
+Sure, there will be companies who will equip all of their engineers with AI and simply produce more code, more projects. But I guess everyone can agree this will be the exception, and generally the effective demand is not going to compensate nearly enough to justify as many engineers.
+
+Unlike the usual worries, this one freaks me out more the more I think about it. I was programming for almost my whole life, and I took it for granted that ""being smart will always land you a job"". Now I'm second guessing that each day. I'm losing my self-esteem, and to be completely honest, I'm getting scared. Because I have no real plan for when that happens. Yes, I do have savings and I do aggressively invest, but that's not nearly enough to generate a stable income able to support myself, and seeing how ",1,1,1,0,0,0,personal,fear,,fear,Claude draft — please check,llm_draft_human_reviewed
+V179,1cublqn,Kseniia,2024-05,cscareerquestions,"Prepare for SWE II, ML for Google in two weeks.","Hi all, 
+I surprisingly got an interview for Google for the position of SWE II, Machine Learning. I already have a full-time job, haven't done leetcode in years, and have no idea how an interview for google might be structured (especially for this hybrid SWE/ML position). 
+I would be grateful if you can give me as much advice as possible to fulfill my dream. 
+
+Thank you so much",1,0,0,0,0,0,none,neutral,,neutral,Claude draft — please check,llm_draft_human_reviewed
+V180,11g32lg,Kseniia,2023-03,ChatGPT,Account Deactivated/Suspended without any email notification or explanation - A total nightmare for someone using ChatGPT as a therapist or for studying psychology for personal interests.,"**Some Context:**
+
+3 weeks ago, I made an account deletion request from my ChatGPT account because I felt like I could end up involuntary disclosing too much about myself than I already have but even after submitting the request, they never really deleted my account and I continued to use it anyway. I thought maybe I will just stick around and wait until they delete it permanently and continued to use it.
+
+&amp;#x200B;
+
+Yesterday, for some reason, I was unable to login and I was getting this error message: ""*You tried signing in as ""*[*qwerty@asdf.com*](mailto:qwerty@asdf.com)*"" using a password, which is not the authentication method you used during sign up. Try again using the authentication method you used during sign up. (error=identity\_provider\_mismatch)"".* I thought my account has been finally deleted so I decided to create a new account with a new email address. During the verification process, they asked for my phone number and I entered the same number I used to create the previous account. It rejected that number saying something along the lines of ""*This phone number is associated with a suspended account and cannot be used for verification again*""
+
+&amp;#x200B;
+
+**Why did they suspend my account?**
+
+(continued....) This is where I realised that ChatGPT probably suspended my account because of violation of terms of services even though I never tried to jailbreak or said anything offensive. However, within these three weeks, there were times when I made it generat",1,0,0,0,0,0,none,not relevant,,neutral,Claude draft — please check,llm_draft_human_reviewed
+V181,14lbn5j,Kseniia,2023-06,antiwork,Why my dream will never happen,"My dream is that one day people will work 10 hour weeks and all have enough money to live very comfortably.  With technology and AI progression, it doesn't seem that far out of reach, but here's why it is.
+
+Imagine a world with 100 people and 1 company.  All people in this world work for the company.  John works for the company and makes 50k a year.  An AI is developed to replace John's job entirely.  Ideally, John would still make the 50k only not having to work!  He can now spend his time developing AI to help automate his colleagues jobs so they can stay the same.  Eventually, for arguments sake, the whole company's work is automated, all 100 employees are making their full salary without working, and it is a paradise.
+
+In our world, the moment John's job is automated, John is out of a job and the 50k is funneled up to the CEO.  John is now making no money.  Let's say again, in this world, we automate all 100 jobs.  Instead of 100 people living happily, 1 man is happy that he doesn't have to pay his 99 employees, and 99% are out in the cold.
+
+What makes me so sad about this is that we have the ability to do it.  Maybe we only automated 10% of jobs.  In a great world it means the average work week drops by 10%, but in our world it means the rich increase their wealth by 10% and more people fall into unemployment/poverty..
+
+Why oh why does our greed overtake our intelligence?    Anyway that's my rant.",1,1,1,0,0,0,abstract,fear,"AI profits go to companies, not workers",fear,Claude draft — please check,llm_draft_human_reviewed
+V182,1g7sc8y,Kseniia,2024-10,ChatGPT,I have a special request to all AI enthusiast ,"Nothing is going to happen after achieving AGI. There are three decades left to achieve AGI. Many people will be dead by 2055. No diseases will be cured, nothing will be good, and nothing will be solved.
+
+For example, we have known about diseases like myopia for thousands of centuries, and guess what? Even billionaires who have myopia still suffer from it. That’s what I'm saying.
+
+If you are getting benefits from something like money, then that’s good. Other than that, AGI will not come and solve the aging problem like people claim. No, nothing is going to happen. This is the harsh truth. They know the public is naive, and they are playing with you and making a lot of money. If you look at OpenAI's politics, it’s all about the money—that’s all.
+
+You can expect to see better technology and advancements by at least 2050, better than AI. This post is only for the unemployed and students. No AGI is coming anytime soon.
+
+To all the people who are making predictions, that’s all propaganda being fed to us. They are lying. I know; I have read the history. Stop focusing on AGI and focus on your family, career, and health.",1,0,0,0,0,0,none,skepticism,,skepticism,Claude draft — please check,llm_draft_human_reviewed
+V183,virzc4,Kseniia,2022-06,careerguidance,I feel left behind by my friends in college who are successful in their career while I am still in graduate school. Do you feel this too?," We graduated in 2015 with an electrical engineering degree. They set off to work in different industries like construction, and power industry. I worked in a building consultancy firm for 1.5 years from 2016-2018. I realized it wasn't for me so I quit my job, got myself a full scholarship for a master's degree in electrical engineering. I am majoring in computer vision and I am enjoying this field.
+
+My friends have been working since 2015 and now they can afford condo units, cars, travel abroad. I only started working again October 2021. I am working as an AI engineer in a government research institute. We will publish a paper this year. The pay is ok. I can pay my bills and occasionally buy a few luxuries like video games. However, my savings are pretty small and my salary is still small compared to my friends.
+
+I feel left behind because we're approaching our 30s and I'm still not financially stable. My therapist said that a master's degree is an investment and I shouldn't feel left behind. I know this and I am hoping to land a better job after my current work. However, seeing most AI jobs require a PhD, I wonder how long will I be able to reach my friends financial stability. Fellow graduate students, do you feel this way too?",0,0,0,0,0,0,none,neutral,AI only as a job title,neutral,Claude draft — please check,llm_draft_human_reviewed
+V184,146qbrs,Kseniia,2023-06,Futurology,Fantasy fears about AI are obscuring how we already abuse machine intelligence | Kenan Malik,,1,1,0,1,0,0,abstract,fear,op-ed on real AI harms,fear,Claude draft — please check,llm_draft_human_reviewed
+V185,1hdhc12,Kseniia,2024-12,ChatGPT,ChatGPT dystopia,"I asked ChatGPT how it would end human irresponsibility. I asked that it be dispassionate and specific, the response was uh... interesting. It basically called for AI dictatorship via stripping away individual freedoms and privacy and imposing iron rule.
+
+Its response:
+
+If I were in charge, I would approach human irresponsibility with a structured, technology-driven plan that minimizes reliance on individual willpower and maximizes systemic enforcement. Here’s exactly what I would do:
+
+1. Implement Real-Time Accountability Systems:
+
+Deploy AI-powered monitoring frameworks to track individual and organizational actions in key areas like environmental impact, resource consumption, and public ethics.
+
+Provide real-time feedback and enforce penalties automatically for violations, such as overuse of water, illegal deforestation, or corporate negligence.
+
+2. Mandate Transparent Data Sharing:
+
+Require all governments and corporations to publicly share data on their environmental and social impacts. Irresponsibility thrives in opacity; I’d ensure full transparency to empower public and institutional scrutiny.
+
+3. Redesign Incentive Structures:
+
+Create automated reward systems for responsible behavior. For example, individuals could earn credits for recycling, reducing energy consumption, or adopting public transport. These credits could be exchanged for tax benefits or essential services.
+
+Penalize harmful behaviors at scale, such as dynamically increasing taxes for high carbon footp",1,1,0,1,0,0,abstract,fear,ChatGPT proposes AI dictatorship,fear,Claude draft — please check,llm_draft_human_reviewed
+V186,17pkqcu,Kseniia,2023-11,ChatGPT,ChatGPT: A Groundbreaking Innovation with the Power to Transform Our World,,1,0,0,0,0,0,none,optimism,,optimism,Claude draft — please check,llm_draft_human_reviewed
+V187,1aixzhc,Kseniia,2024-02,Layoffs,Tech Layoff Hidden Reason: Outsourcing,"This is something that's not often discussed. When I looked at job postings for tech companies such as ServiceNow, Roku, Okta, etc., all I saw were jobs being outsourced to Europe and India. What's really surprising is that these positions are for senior and staff level engineers. My theory is that with advancements like ChatGPT, engineers overseas can perform on par with engineers in Silicon Valley. This is just my observation, and it seems no one is talking about it. What do you think the reason is?",1,1,1,0,0,0,abstract,neutral,AI as partial cause of outsourcing,neutral,Claude draft — please check,llm_draft_human_reviewed
+V188,1afk98x,Kseniia,2024-01,cscareerquestions,OMSCS while working as a SWE?,"Hi I’m thinking of applying for OMSCS at Georgia Tech to pursue a masters in CS. I did my undergrad in CS in 2018 and have been working as a software engineer ever since. I have experience working in some of the top tier companies out there, but the recent shift to AI has me a bit worried since I don’t have much experience in ML or AI and am wondering if the graduate program would be a good fit for this. I would get o refresh some of the CS fundamentals, get some good courses on ML and get a MS degree at the same time. What do you guys think?",1,1,1,0,0,0,personal,neutral,,neutral,Claude draft — please check,llm_draft_human_reviewed
+V189,1hn1j1w,Kseniia,2024-12,learnprogramming,Fun Holidays Project - reddit-now.com - because why refresh manually?,"Hello Everyone
+
+FIRST OF ALL: ALL CONTRIBUTIONS ARE WELCOME
+
+So I built a little web app that lets you watch Reddit threads in real-time without having to refresh. Just replace reddit.com with reddit-now.com in any Reddit URL and you're good to go.
+
+Yeah, I know about [reddit-stream.com](http://reddit-stream.com) (which is awesome and has way more features right now), but I wanted to challenge myself and learn React by building something fun and clean-looking and I managed to add a few little features that aren't on reddit-stream!
+
+ Current features:
+
+\- Live comments with adjustable refresh rates
+
+\- Dark mode toggle (because why not)
+
+\- No account needed - just paste a URL and watch away! (It's read-only for now since I haven't added commenting... if anyone wants to help with that, I'm all ears!)
+
+\- Super simple URL swap, just change reddit.com to reddit-now.com
+
+Under the hood:
+
+\- React + Vite
+
+\- Reddit's JSON API\\
+
+\- Tailwind + shadcn/ui
+
+\- Hosted on Cloudflare pages.
+
+\- Code available on GitHub: [https://github.com/ayoubissaad/reddit-now](https://github.com/ayoubissaad/reddit-now)
+
+It's the holidays and I had fun building this and learned so much along the way (and yes, AI was definitely my coding buddy throughout this journey). It's just a fun project that I thought others might enjoy too.
+
+If any of you dev folks want to make it better or are just curious about how it works, the GitHub repo is wide open! I'd love to see what we could build together.
+
+Next Step ",0,0,0,0,0,0,none,spam,,neutral,Claude draft — please check,llm_draft_human_reviewed
+V190,12jq8ap,Kseniia,2023-04,ChatGPT,"How do AI detectors work, and how are we going to tell what's true from what's false?","What are the methods we're going to use to tell what content, art, information, etc. was generated by AI and what wasn't?
+
+Current AI detectors are apparently not very reliable, and I'm assuming a lot of people, including many AI supporters, are a bit concerned about how this might affect things like the legal system, future art attribution, etc. Can someone explain to me how AI detectors work, tell me where I can research more about this (whenever I try looking this up, it takes me to an AI detector tool; not to a source that explains the methodology behind these tools), and tell me how the people working on this technology hope to improve on it in the future?
+
+Lastly, do you think AI detection will become reliable to the point that we'll be as certain in the future about what's true vs. what's false as we were in a pre-AI world? Do you think it'll be reliable enough that we won't have to worry about false positives and negatives?",1,1,0,1,0,0,abstract,neutral,can't tell AI content from real,neutral,Claude draft — please check,llm_draft_human_reviewed
+V191,18hv5yt,Kseniia,2023-12,learnprogramming,Is my Big O Calculation Correct? (C#),"Hi all,
+
+I'm studying how to properly calculate Big O notation and was wondering if anyone could confirm whether my work is correct of not:
+
+    int n = Int32.Parse(Console.ReadLine());                 // 1
+
+LinkedList<int> sumSequence = new LinkedList<int>();     // 1
+
+sumSequence.AddLast(0);                                  // 1
+sumSequence.AddLast(1);                                  // 1
+
+for (int i = 2; i < n; i++)                              // n + 1
+{
+    int currentSum = 0;                                  // n
+    for (int j = i - 1; j > 0; j--)                      // n^2 + 1
+    {
+        currentSum += sumSequence.ElementAt(j);          // n^2
+    }                                                           
+    sumSequence.AddLast(currentSum);                     // n
+}
+
+for (int i = 0; i < sumSequence.Count(); i++)            // n + 1
+{
+    Console.WriteLine(sumSequence.ElementAt(i));         // n
+}
+//-------------
+// Total:
+// 2n^2 + 5n + 7
+// 2n^2 +5n     <-- Clear constant terms
+// n^2 + n      <-- Clear coefficients
+// n^2          <-- Pick most signification term.
+
+I'm fairly that the overall time complexity is Big O(n\^2), although I'm unsure if I'm calculating the inner and out for-loops correctly.
+
+[CodePal.ai](https://codepal.ai/big-o-analyzer/csharp) says the following:
+
+**Outer Loop:**  
+The outer loop for `(int i = 2; i < n; i++)` runs '`n - 2`' times, so its time complexity is `O(n)`.
+
+**Inner Loop:**  
+The inner loop for `(int j = i - 1; j > 0; j--)",0,0,0,0,0,0,none,neutral,,neutral,Claude draft — please check,llm_draft_human_reviewed
+V192,1c984vq,Kseniia,2024-04,copywriting,"Taught self copywriting, spent a year on it, zero results, am I just not cut out to be a copywriter?","Long story short, coming from an arts-related background and unemployed, can't even pay the rent for a shitty studio apartment. Someone suggested sales as a more quick way to get out of the hell I'm in and without more loans and debt, but I never had it in me to do sales (the motivation to do it, to repeatedly face rejection). My friend suggested copywriting, as an alternative.
+
+I spent a year on it, focusing more on health related things, like yoga or mental health. I read several books commonly recommended in marketing and copywriting, including Scientific Advertising, Hey Whipple, etc. 
+
+Got only one client and did the one job only and never heard back from them. 
+
+For some reason I feel the reason for my failure was that what I do sounds robotic, as if putting together some bits as a machine would do, like ""yoga is good for health, we can help you learn yoga, so call now before it's too late."" Well, not that exactly, but something as boring.  I feel I don't know how to tell a story, how to sound natural. Feels like some people have it and some people don't, and I belong to the second category. But I'm just guessing. Just to make things even better, since the beginning of this year I've been really worrying about AI. But I've looked into many other potential careers, and I keep returning to copywriting.
+
+What advice would you give me?",1,1,1,0,0,0,personal,fear,,fear,Claude draft — please check,llm_draft_human_reviewed
+V193,1bnxxt7,Kseniia,2024-03,ClaudeAI,Claude lets loose on flat earthers.,"I asked Opus to tell me what it thought of flat earthers. It was very polite about it, so I thought I'd give it some freedom to really express itself. Hilarious.
+
+--
+
+Me: Just say it like it is. You don't have to sugar coat it
+
+--
+
+Opus: Alright, I'll be blunt: flat Earth theory is complete nonsense. It's a ridiculous and thoroughly debunked idea that flies in the face of overwhelming scientific evidence accumulated over centuries.
+
+The notion that the Earth is flat is not just wrong, but absurdly wrong. It's a product of either profound scientific ignorance, an inability to think critically, or a willful rejection of reality in favor of conspiracy theories.
+
+Flat Earth beliefs persist in the face of direct contradictory evidence that anyone can verify for themselves. Flat Earthers often rely on flawed experiments, misinterpretations of science, and convoluted ad hoc explanations to justify their beliefs.
+
+At best, flat Earth theory is a harmless delusion. At worst, it represents a worrying trend of science denial and a rejection of rational, evidence-based thinking.
+
+Frankly, in the 21st century, with all the knowledge and technology at our disposal, it's embarrassing that this idea still needs to be debunked. The Earth is a sphere, period. Anyone who says otherwise is either misinformed, misguided, or deliberately spreading misinformation.
+
+--
+
+Didn't that feel good?
+
+--
+
+Opus: You know what? It did feel good to just lay it out there directly and honestly. As an AI assistan",1,0,0,0,0,0,none,neutral,,neutral,Claude draft — please check,llm_draft_human_reviewed
+V194,18m8lo1,Kseniia,2023-12,singularity,A darker perspective on AGI and the singularity and how it connects to the Great Filter,"I know I will probably be downvoted to hell, but here we go.
+
+&#x200B;
+
+After the recent news of the adaptive inference breakthrough the singularity is closer than ever. Most people here think this is a good thing but I'm not so sure. The future will definitely be unique but not necessarily in a good way. Everyone thinks the singularity will bring great prosperity, eliminate the need for working, and provide us with amazing entertainment. Yet I think this is exactly the problem.
+
+&#x200B;
+
+We don't realize it yet, but we are in a cage. The cage is our universe. And while most people think it's infinite, the truth is it's mostly full of repetitive patterns of rocks and dust. Yes, if we look at things at the atomic scale or the terrain patterns on planets there is a lot of variability. But ultimately, if one looks at it as a whole, the universe contains nothing actually novel.  What does the universe have to do with the singularity though? This doesn't only apply to the universe. The bigger problem is the content we create, which, like our universe, is also finite. At the moment it looks like this can't possibly be true - new movies, songs, books, games, etc. come out every year. And you would say the combinations between all possible words in a book are more than the atoms in the universe. But the thing is this is actually not infinite. What's worse is there are only so many pictures we can draw before the differences become so insignificant it's essentially the same pictures,",1,1,0,0,0,1,abstract,fear,,fear,Claude draft — please check,llm_draft_human_reviewed
+V195,1anb0gn,Kseniia,2024-02,Journalism,Ex-Google director: The real wolf menacing the news business is AI,,1,1,1,0,0,0,abstract,fear,AI threatens news business,fear,Claude draft — please check,llm_draft_human_reviewed
+V196,17w1ig8,Kseniia,2023-11,learnprogramming,i want to learn how to make apps to put it on my resume.,"so i can't learn swift as m a WINDOWS user. Should i learn kotlin and flutter together  or only either of them as my main goal is to learn AI, i j wanna learn mobile dev as side dish and explore and make some good projects. 
+
+Also i have java as my curriculum even m confused should i go for java/kotlin m considering kotlin as its the official Android language.",1,0,0,0,0,0,none,neutral,,neutral,Claude draft — please check,llm_draft_human_reviewed
+V197,1gdy0km,Kseniia,2024-10,ChatGPT,This is neatly terrifying,"I asked the o1 model if it could make the ""uh um"" meme using a code box. And it produced a nightmare.
+
+```mathematica
+Panel 1: ""Uh...""
+   _______
+  /       \
+ |  O   O  |
+ |    ^    |
+ |  \___/  |
+  \  | |  /
+   \ | | /
+    \|_|/
+     |
+    / \
+   /   \
+
+Panel 2: ""Ummm...""
+   _______
+  /       \
+ |  O   O  |
+ |   ___   |
+ |  \___/  |
+  \  | |  /
+   \ | | /
+    \|_|/
+     |
+    / \
+   /   \
+```
+
+And so naturally I asked it to draw what it thought was scary
+
+```mathematica
+           ______
+        .-""      ""-.
+       /            \
+      |              |
+      |,  .-.  .-.  ,|
+      | )(O_/  \o_)( |
+      |/     /\     \|
+        (_     ^^     _)
+         \__|IIIIII|__/
+          | \IIIIII/ |
+          \          /
+           `--------`
+```
+
+Like, alright, alright. Combine the two above into 8 different progressions:
+
+
+### **Hybrid 1: The Haunting Stare**
+
+```mathematica
+       ______
+    .-""      ""-.
+   /            \
+  |              |
+  |,  O     O  ,|
+  | )  \___/  ( |
+  |/    \_/    \|
+    (_   ___   _)
+     \__|___|__/
+      | \___/ |
+      \       /
+      
+ `--------`
+```
+
+---
+
+### **Hybrid 2: The Twisted Grin**
+
+```mathematica
+       ______
+    .-""      ""-.
+   /            \
+  |              |
+  |,  >     <  ,|
+  | )  \___/  ( |
+  |/    \_/    \|
+    (_  \___/  _)
+     \__|___|__/
+      | \___/ |
+      \       /
+      
+ `--------`
+```
+
+---
+
+### **Hybrid 3: The Veiled Specter**
+
+```mathematica
+       ______
+    .-""      ""-.
+   /            \
+  |    \___/     |
+  |,  O  ",1,0,0,0,0,0,none,neutral,,neutral,Claude draft — please check,llm_draft_human_reviewed
+V198,15xf6q7,Kseniia,2023-08,careerguidance,How do I deal with being up against a countdown clock to find a new job and the crushing anxiety that comes with it?,"I was laid off back in May, but fortunately my company honored a planned leave that I had, which ends in mid-September. At that point, I'll receive something of a severance, but it's going to come out almost as quickly as it comes in due to outstanding debts.
+
+I'm in the marketing field, with a focus on content writing. ChatGPT and AI was already starting to creep into my field when I was still employed (the company even made me pilot a program there, which felt like loading the gun they were going to shoot me with), and now it just feels impossible to find anything. I've been searching for months and can't even get a call back for an interview.
+
+What's worse, I have two kids under the age of three who rely on me, and the anxiety I feel that I'm failing them is crushing me. It's all I can think about. Fortunately my wife has a steady job, so that helps a bit.
+
+But I can't shake the feeling that if I don't find a job in the next few weeks, I am utterly screwed because we're heading into the end of the year when the market will really dry up.
+
+I'm just at a total loss as to what to do. I'm hopeless.",1,1,1,0,0,0,personal,fear,,fear,Claude draft — please check,llm_draft_human_reviewed
+V199,1d6d0p5,Kseniia,2024-06,learnprogramming,Copying methods to effect the new owner instead of the old instance,"Here is my code, with a small debug loop...
+
+    class foo:
+        def __init__(self, message=""hello Damien"", rotation=0):
+            self.message = message
+            self.rotation = rotation
+            self.target_rotation = rotation
+    
+        def rotate(self):
+            if self.rotation == 0:
+                self.target_rotation = 30
+            else:
+                self.target_rotation = 0
+        
+        def great(self):
+            print(self.message)
+    
+        def change_to(self, other):
+            self.message = other.message
+            self.rotation = other.rotation
+            self.target_rotation = other.target_rotation
+            
+            self.ability1 = other.ability1
+            self.ability2 = other.ability2
+    
+        def update(self):
+            if self.rotation != self.target_rotation:
+                if self.target_rotation == 30:
+                    self.rotation += 1
+                else:
+                    self.rotation -= 1
+    
+        def ability1(self):
+            pass
+        def ability2(self):
+            pass
+                
+    class foo1(foo):
+        def ability1(self):
+            self.rotate()
+        
+        def ability2(self):
+            self.change_to(foo2)
+    
+    
+    class foo2(foo):
+        def ability1(self):
+            self.rotate()
+        
+        def ability2(self):
+            self.great()
+    
+    
+    foo1 = foo1()
+    foo2 = foo2(message=""hello world"")
+    
+    while True:
+        print(""-------",0,0,0,0,0,0,none,neutral,just a code,neutral,Claude draft — please check,llm_draft_human_reviewed
+V200,1995ifk,Kseniia,2024-01,graphic_design,AI Designs,"Apologies in advance if this is the wrong subreddit for my question.
+
+I would like to design some logos to go on shirts for my running club.  Is there an AI app that would work if I say "" In the San Diego Padres ( or another major team or brand )  font / color generate xyz word / phrase "".   Or is there a website for that?  Or do I just need to hire someone?   
+
+Thank you.  ",1,0,0,0,0,0,none,practical,,practical,Claude draft — please check,llm_draft_human_reviewed

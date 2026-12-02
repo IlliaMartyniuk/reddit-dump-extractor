@@ -27,7 +27,10 @@ def process_file_python(
         log,
         file_reader: FileReader
 ) -> Tuple[str, int, int, int]:
-    """Process file using Python's zstandard library"""
+    """Process file using Python's zstandard library, optimized with byte-level pre-filtering."""
+    import zstandard
+    import orjson
+
     matched_records = []
     lines_processed = 0
     error_lines = 0
@@ -37,44 +40,92 @@ def process_file_python(
         value = min(values)
 
     process = psutil.Process()
+    file_size = os.path.getsize(file_path)
+    
+    # Pre-compute byte needles for fast reject
+    needles = []
+    if not regex:
+        needles = [v.encode('utf-8') for v in values]
 
     try:
-        for line in file_reader.yield_lines(file_path):
-            try:
-                if not regex and not any(sub in line.lower() for sub in values):
-                    lines_processed += 1
-                    if lines_processed % config.get('processing', 'progress_log_interval') == 0:
-                        log.info(f"{os.path.basename(file_path)}: {lines_processed:,} lines scanned...")
-                    continue
+        with open(file_path, "rb") as fh:
+            dctx = zstandard.ZstdDecompressor(max_window_size=2147483648)
+            reader = dctx.stream_reader(fh)
+            
+            chunk_size = 16 * 1024 * 1024
+            tail = b""
+            last_reported_pct = -1
+
+            while True:
+                raw = reader.read(chunk_size)
+                if not raw:
+                    break
                 
-                obj = json_loads(line)
-                matched = False
-                observed = obj[field].lower()
+                data = tail + raw
+                last_nl = data.rfind(b"\n")
+                if last_nl == -1:
+                    tail = data
+                    continue
+                    
+                payload = data[: last_nl + 1]
+                tail = data[last_nl + 1 :]
+                
+                for raw_line in payload.split(b"\n"):
+                    if not raw_line:
+                        continue
+                    lines_processed += 1
+                    
+                    if needles and not regex:
+                        raw_lower = raw_line.lower()
+                        if not any(needle in raw_lower for needle in needles):
+                            continue
+                    
+                    try:
+                        obj = orjson.loads(raw_line)
+                        observed = obj.get(field, "")
+                        if not isinstance(observed, str):
+                            observed = str(observed)
+                        observed = observed.lower()
 
-                if regex:
-                    for reg in values:
-                        if reg.search(observed):
-                            matched = True
-                            break
-                else:
-                    if value is not None:
-                        matched = (observed == value)
-                    else:
-                        matched = (observed in values)
+                        matched = False
+                        if regex:
+                            for reg in values:
+                                if reg.search(observed):
+                                    matched = True
+                                    break
+                        else:
+                            if value is not None:
+                                matched = (observed == value)
+                            else:
+                                matched = (observed in values)
 
-                if matched:
-                    matched_records.append(obj)
-            except (KeyError, json.JSONDecodeError, AttributeError):
-                error_lines += 1
+                        if matched:
+                            matched_records.append(obj)
+                    except Exception:
+                        error_lines += 1
 
-            lines_processed += 1
+                # Log progress based on compressed bytes read every 2%
+                current_pos = fh.tell()
+                pct = int((current_pos / file_size) * 100) if file_size else 0
+                if pct > last_reported_pct and pct % 2 == 0:
+                    last_reported_pct = pct
+                    cpu = process.cpu_percent()
+                    mem = process.memory_info().rss / (1024 ** 3)
+                    log.info(
+                        f"{os.path.basename(file_path)}: {pct}% | {lines_processed:,} lines, "
+                        f"{len(matched_records):,} matched, CPU: {cpu}%, RAM: {mem:.2f} GB"
+                    )
 
-            if lines_processed % config.get('processing', 'progress_log_interval') == 0:
-                cpu = process.cpu_percent()
-                mem = process.memory_info().rss / (1024 ** 3)
-                log.info(
-                    f"{os.path.basename(file_path)}: {lines_processed:,} lines, "
-                    f"{len(matched_records):,} matched, CPU: {cpu}%, RAM: {mem:.2f} GB")
+            if tail:
+                # process the last remaining line
+                lines_processed += 1
+                try:
+                    obj = orjson.loads(tail)
+                    observed = str(obj.get(field, "")).lower()
+                    if not regex and observed in values:
+                        matched_records.append(obj)
+                except Exception:
+                    pass
 
     except Exception as err:
         log.error(f"Error processing {file_path}: {err}")
