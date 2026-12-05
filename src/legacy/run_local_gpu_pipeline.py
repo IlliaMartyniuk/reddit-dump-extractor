@@ -25,6 +25,7 @@ import json
 import os
 import re
 import time
+import sys
 from pathlib import Path
 from typing import Any
 
@@ -42,9 +43,10 @@ from sklearn.metrics import cohen_kappa_score, f1_score, precision_score, recall
 from tqdm import tqdm
 from transformers import AutoModel, AutoModelForSequenceClassification, AutoTokenizer
 
-ROOT_DIR = Path(__file__).resolve().parent.parent
+ROOT_DIR = Path(__file__).resolve().parent.parent.parent
 CACHE_V2_DIR = ROOT_DIR / "cache" / "v2"
 
+sys.path.insert(0, str(ROOT_DIR / "src" / "labelling"))
 from corpus_processor import (
     ECON_T1_RE, ECON_T2_RE,
     SOCIAL_T1_RE, SOCIAL_T2_RE,

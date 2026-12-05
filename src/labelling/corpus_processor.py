@@ -27,7 +27,7 @@ import pandas as pd
 # ---------------------------------------------------------------------------
 # Paths
 # ---------------------------------------------------------------------------
-ROOT_DIR = Path(__file__).resolve().parent.parent
+ROOT_DIR = Path(__file__).resolve().parent.parent.parent
 OUTPUT_DIR = ROOT_DIR / "output"
 CACHE_V2_DIR = ROOT_DIR / "cache" / "v2"
 ENRICHED_DIR = ROOT_DIR / "data" / "enriched"

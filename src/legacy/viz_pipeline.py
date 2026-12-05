@@ -60,8 +60,8 @@ from scipy.stats import gaussian_kde
 # Paths & Design Tokens
 # ---------------------------------------------------------------------------
 
-PROJECT_ROOT = Path(__file__).resolve().parent.parent
-FIGURES_DIR = PROJECT_ROOT / "figures"
+PROJECT_ROOT = Path(__file__).resolve().parent.parent.parent
+FIGURES_DIR = PROJECT_ROOT / "figures" / "hw3"
 
 PALETTE: dict[str, str] = {
     "economic": "#E11D48",     # crimson rose

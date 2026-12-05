@@ -20,7 +20,7 @@ from pathlib import Path
 import pandas as pd
 
 
-ROOT_DIR = Path(__file__).resolve().parent.parent
+ROOT_DIR = Path(__file__).resolve().parent.parent.parent
 EXT_DIR = ROOT_DIR / "data" / "external"
 RAW_DIR = EXT_DIR / "raw"
 

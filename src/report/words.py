@@ -1,4 +1,13 @@
-import pandas as pd, numpy as np, re, collections
+"""Typical words of fearful posts: AI communities vs all other communities.
+
+Method: weighted log-odds with an informative Dirichlet prior (Monroe et al., 2008,
+"Fightin' Words"), computed on all fearful posts (fear = 1).
+Input : data/final/reddit_ai_fear_final_657213.parquet
+Output: outputs/report/fightin_words.csv (one row per word/bigram with its z-score), used by src/report/fig8.py
+Run from the repository root:  python src/report/words.py
+"""
+import os, pandas as pd, numpy as np, re, collections
+os.makedirs('outputs/report', exist_ok=True)
 from sklearn.feature_extraction.text import ENGLISH_STOP_WORDS as SW
 c=pd.read_parquet('data/final/reddit_ai_fear_final_657213.parquet',columns=['id','community','title','selftext'])
 L=pd.read_parquet('data/final/reddit_ai_fear_final_657213.parquet',columns=['id','fear'])
@@ -26,4 +35,4 @@ var=1/(y_i+alpha)+1/(y_j+alpha); z=d/np.sqrt(var)
 r=pd.DataFrame({'w':vocab,'z':z,'ai':y_i,'non':y_j}).sort_values('z')
 r['ai_pct']=r.ai/ndoc['ai']*100; r['non_pct']=r.non/ndoc['non']*100
 print(r.head(25).to_string()); print(r.tail(25).to_string())
-r.to_csv('fightin_words.csv',index=False)
+r.to_csv('outputs/report/fightin_words.csv',index=False)

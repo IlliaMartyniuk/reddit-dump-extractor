@@ -2,7 +2,7 @@
 
 Generates a publication-grade computational social science report with:
 - 8 analytical sections + Methodological Limitations & Threats to Validity (Section 8)
-- 24 figures rendered via `scripts.viz_pipeline` into `figures/fig_01..fig_24.png`
+- 24 figures rendered via `src/legacy/viz_pipeline.py` into `figures/hw3/fig_01..fig_24.png`
 - Zero raw LaTeX ($...$) in Markdown/outputs (clean Unicode & HTML typography for PDF export)
 - Compact, wrap-safe DataFrames across all 18 sub-claims (6 Supported, 4 Partially Supported, 8 Not Supported)
 """
@@ -13,8 +13,8 @@ from pathlib import Path
 import nbformat as nbf
 
 
-REPO_ROOT = Path(__file__).resolve().parent.parent
-NOTEBOOK_PATH = REPO_ROOT / "eda.ipynb"
+REPO_ROOT = Path(__file__).resolve().parent.parent.parent
+NOTEBOOK_PATH = REPO_ROOT / "notebooks" / "eda_hw3.ipynb"
 
 
 def build_notebook() -> nbf.NotebookNode:
@@ -78,19 +78,19 @@ from matplotlib.gridspec import GridSpec
 from scipy import stats
 
 ROOT = Path.cwd()
-if not (ROOT / "scripts" / "viz_pipeline.py").exists():
+if not (ROOT / "src" / "legacy" / "viz_pipeline.py").exists():
     ROOT = ROOT.parent
-if str(ROOT) not in sys.path:
-    sys.path.insert(0, str(ROOT))
+if str(ROOT / "src" / "legacy") not in sys.path:
+    sys.path.insert(0, str(ROOT / "src" / "legacy"))
 
-from scripts import viz_pipeline as vp
+import viz_pipeline as vp
 
 vp.set_editorial_style()
 
 CACHE_DIR = ROOT / "cache" / "v2"
 EXT_DIR = ROOT / "data" / "external"
 VAL_DIR = ROOT / "data" / "validation"
-FIG_DIR = ROOT / "figures"
+FIG_DIR = ROOT / "figures" / "hw3"
 FIG_DIR.mkdir(parents=True, exist_ok=True)
 
 def fmt_p(p: float) -> str:
@@ -1890,7 +1890,7 @@ csv_head = pd.read_csv(csv_path, nrows=5)
 fig_files = sorted(FIG_DIR.glob("fig_*.png"))
 assert len(fig_files) == 24, f"Expected 24 figures, found {len(fig_files)}: {[f.name for f in fig_files]}"
 print(f"Verified 3_14.csv: {csv_path.stat().st_size / (1024**2):.2f} MB, {len(csv_head.columns)} columns.")
-print(f"Verified generated figures in figures/: {len(fig_files)} PNG files (fig_01..fig_24).")
+print(f"Verified generated figures in figures/hw3/: {len(fig_files)} PNG files (fig_01..fig_24).")
 """
     )
 

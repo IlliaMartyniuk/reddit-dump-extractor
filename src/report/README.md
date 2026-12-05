@@ -1,4 +1,4 @@
-# Figures and numbers for the HW4 report (4_14.pdf)
+# Scripts behind the report (4_14.pdf)
 
 These scripts reproduce every number and figure in the final report.
 
@@ -19,10 +19,12 @@ All files except the final table are included in this repository. Download the f
 
 ```
 pip install pandas numpy scipy statsmodels scikit-learn matplotlib pyarrow
-python report/analysis.py   # all statistics -> stats.json + intermediate tables
-python report/words.py      # typical words -> fightin_words.csv
-python report/figs.py       # figures f01-f11 (svg), except f08
-python report/fig8.py       # figure f08 (typical words)
+python src/report/analysis.py   # all statistics -> outputs/report/stats.json + intermediate tables
+python src/report/words.py      # typical words -> outputs/report/fightin_words.csv
+python src/report/figs.py       # figures -> figures/report/f01-f11.svg, except f08
+python src/report/fig8.py       # figure -> figures/report/f08.svg
 ```
+
+Or run everything at once with `notebooks/final_analysis.ipynb`.
 
 Figures use the Inter font if it is installed; otherwise matplotlib uses its default font.

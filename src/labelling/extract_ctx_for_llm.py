@@ -1,6 +1,6 @@
 """
 Extract all 657,244 ctx (AI-related) submissions from output/*/RS_*.csv using
-the exact compute_ai_disambiguation() logic from scripts/corpus_processor.py.
+the exact compute_ai_disambiguation() logic from src/labelling/corpus_processor.py.
 
 Outputs:
   data/llm/llm_full_input_ctx.parquet
@@ -21,8 +21,8 @@ from pathlib import Path
 
 import pandas as pd
 
-ROOT_DIR = Path(__file__).resolve().parent.parent
-sys.path.insert(0, str(ROOT_DIR / "scripts"))
+ROOT_DIR = Path(__file__).resolve().parent.parent.parent
+sys.path.insert(0, str(ROOT_DIR / "src" / "labelling"))
 
 from corpus_processor import (  # noqa: E402
     SUB_LOWER_TO_CANONICAL,

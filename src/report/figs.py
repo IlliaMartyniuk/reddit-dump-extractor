@@ -1,5 +1,11 @@
-"""Figures for the HW4 report. One style module: Inter, muted palette, red = work/careers, navy = AI communities."""
-import json, glob, numpy as np, pandas as pd, matplotlib
+"""All report figures except Figure 8 (that one is src/report/fig8.py).
+
+Style: Inter font, muted palette, red = work/careers, navy = AI communities.
+Input : outputs/report/stats.json and *.pkl / placebo.npy (made by src/report/analysis.py)
+Output: figures/report/f01.svg ... f11.svg (without f08)
+Run from the repository root:  python src/report/figs.py
+"""
+import os, json, glob, numpy as np, pandas as pd, matplotlib
 matplotlib.use('svg')
 import matplotlib.pyplot as plt, matplotlib.dates as mdates
 from matplotlib import font_manager as fm
@@ -12,8 +18,8 @@ plt.rcParams.update({'font.family': 'Inter', 'font.size': 8, 'svg.fonttype': 'pa
                      'axes.titlesize': 8.5, 'axes.titlecolor': TXT, 'axes.titleweight': 'semibold', 'axes.titlelocation': 'left'})
 COL = {'Work & labor': RED, 'General tech & society': '#7F9472', 'Creative & language': '#A07F9B', 'Tech careers': '#C9A35B', 'AI core': NAVY}
 NAME = {'AI core': 'AI communities'}
-R = json.load(open('stats.json'))
-m = pd.read_pickle('m.pkl')
+R = json.load(open('outputs/report/stats.json'))
+m = pd.read_pickle('outputs/report/m.pkl')
 MONTHS = pd.period_range('2022-01', '2024-12', freq='M').astype(str)
 X = pd.PeriodIndex(MONTHS, freq='M').to_timestamp() + pd.Timedelta(days=14)
 CHATGPT = pd.Timestamp('2022-11-30'); GPT4 = pd.Timestamp('2023-03-14')
@@ -38,7 +44,8 @@ def smooth(s):
     return s.reindex(MONTHS).rolling(3, center=True, min_periods=2).mean()
 
 def save(fig, name):
-    fig.savefig(name + '.svg')
+    os.makedirs('figures/report', exist_ok=True)
+    fig.savefig('figures/report/' + name + '.svg')
     plt.close(fig)
 
 # F1 volume, two panels
@@ -96,7 +103,7 @@ xyears(ax); events(ax, 34.5, gpt4_y=3.2); gap(ax, 0, 1)
 fig.subplots_adjust(left=.06, right=.76, top=.97, bottom=.09); save(fig, 'f03')
 
 # F4 dumbbell per subreddit
-sb = pd.read_pickle('subs.pkl'); sb = sb[sb.p_test.notna()].sort_values('diff')
+sb = pd.read_pickle('outputs/report/subs.pkl'); sb = sb[sb.p_test.notna()].sort_values('diff')
 fig, ax = plt.subplots(figsize=(6.0, 4.6))
 ax.xaxis.grid(True, color=GRID, lw=.7); ax.set_axisbelow(True)
 for i, r in enumerate(sb.itertuples()):
@@ -174,7 +181,7 @@ ax.set_ylim(0, 95); ax.set_yticks([0, 20, 40, 60, 80]); ax.set_yticklabels(['0',
 fig.subplots_adjust(left=.06, right=.66, top=.97, bottom=.09); save(fig, 'f07')
 
 # F9 events vs placebo
-er = pd.read_pickle('events.pkl'); er = er[er.delta.notna()].sort_values('date', ascending=False).reset_index(drop=True); pl = np.load('placebo.npy')
+er = pd.read_pickle('outputs/report/events.pkl'); er = er[er.delta.notna()].sort_values('date', ascending=False).reset_index(drop=True); pl = np.load('outputs/report/placebo.npy')
 lo, hi = np.percentile(pl, [2.5, 97.5])
 fig, ax = plt.subplots(figsize=(6.0, 3.3))
 ax.axvspan(lo, hi, color='#ECE7DE', lw=0); ax.axvline(0, color='#B9B2A6', lw=.7)
@@ -190,7 +197,7 @@ ax.text(hi - .1, len(er) - .3, '95% of 1,000\nrandom dates', fontsize=6.8, color
 fig.subplots_adjust(left=.28, right=.98, top=.99, bottom=.08); save(fig, 'f09')
 
 # F10 jobs: two panels sharing x
-j = pd.read_pickle('jobs.pkl').reindex(MONTHS)
+j = pd.read_pickle('outputs/report/jobs.pkl').reindex(MONTHS)
 fig, (a1, a2) = plt.subplots(2, 1, figsize=(6.0, 3.6), sharex=True)
 for ax in (a1, a2): ygrid(ax); xyears(ax, '2024-12-31'); gap(ax, 0, 1)
 a1.plot(X, j.ind, color=TXT, lw=1.8); a1.set_title('Indeed job postings for software developers (Feb 2020 = 100)')

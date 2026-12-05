@@ -14,17 +14,19 @@ from pathlib import Path
 
 # ================== CONFIG ==================
 
-# Everything is anchored to the folder this script lives in, so it works the same
-# way regardless of where you launch it from -- and works out of the box on a fork.
+# Code and config are anchored to the folder this script lives in (src/extraction/);
+# data it produces goes to the repository root, so it works the same way regardless
+# of where you launch it from.
 BASE_DIR = Path(__file__).resolve().parent
+ROOT_DIR = BASE_DIR.parent.parent
 
 EXTRACTOR_SCRIPT = BASE_DIR / "reddit_zst_filter_zstandard.py"
 
-OUTPUT_DIR = BASE_DIR / "output"                # extractor writes one CSV per input file here
-FINAL_OUTPUT = BASE_DIR / "final_dataset.csv"   # merged dataset
+OUTPUT_DIR = ROOT_DIR / "output"                # extractor writes one CSV per input file here
+FINAL_OUTPUT = ROOT_DIR / "final_dataset.csv"   # merged dataset
 
-STATE_FILE = BASE_DIR / "pipeline_state.json"
-LOG_FILE = BASE_DIR / "pipeline.log"
+STATE_FILE = ROOT_DIR / "pipeline_state.json"
+LOG_FILE = ROOT_DIR / "pipeline.log"
 
 SUBREDDITS = (
     "chatgpt,openai,claudeai,anthropic,artificial,singularity,machinelearning,"
@@ -120,7 +122,7 @@ def is_fully_downloaded(path: Path):
     size2 = path.stat().st_size
     return size1 == size2 and size1 > 0
 
-def free_space_gb(path: Path = BASE_DIR):
+def free_space_gb(path: Path = ROOT_DIR):
     return shutil.disk_usage(path).free / (1024 ** 3)
 
 def output_csv_path(filename):

@@ -1,4 +1,10 @@
-"""All numbers used in the HW4 report. Writes stats.json and intermediate tables."""
+"""All numbers used in the report (4_14.pdf).
+
+Input : data/final/reddit_ai_fear_final_657213.parquet, data/external/, data/validation/
+Output: outputs/report/stats.json (every number in the report) and intermediate tables (*.pkl, placebo.npy)
+Run from the repository root:  python src/report/analysis.py
+"""
+import os; os.makedirs('outputs/report', exist_ok=True)
 import json, numpy as np, pandas as pd, statsmodels.formula.api as smf
 from statsmodels.stats.proportion import proportion_confint
 from statsmodels.stats.multitest import multipletests
@@ -12,7 +18,7 @@ for k in ['economic', 'social', 'everyday', 'existential']: m[k] = m[k].astype(i
 m['date'] = pd.to_datetime(m.ts, unit='s')
 m['t'] = (m.date - pd.Timestamp('2022-01-01')).dt.days / 365.25
 m['grp'] = np.where(m.core, 'AI', 'nonAI')
-m.drop(columns=['title', 'selftext']).to_pickle('m.pkl')
+m.drop(columns=['title', 'selftext']).to_pickle('outputs/report/m.pkl')
 
 R['n_posts'] = len(m); R['n_subs'] = m.subreddit.nunique()
 R['n_core'] = int(m.core.sum()); R['n_noncore'] = int((~m.core).sum())
@@ -73,7 +79,7 @@ for sub, d in m.groupby('subreddit'):
 sb = pd.DataFrame(rows); ok = sb.p_test.notna()
 sb.loc[ok, 'p_holm'] = multipletests(sb.loc[ok, 'p_test'], method='holm')[1]
 sb['diff'] = sb.p2024 - sb.p2022
-sb.to_pickle('subs.pkl')
+sb.to_pickle('outputs/report/subs.pkl')
 R['subs_tested'] = int(ok.sum()); R['subs_sig_up'] = int(((sb.p_holm < .05) & (sb['diff'] > 0)).sum()); R['subs_sig_down'] = int(((sb.p_holm < .05) & (sb['diff'] < 0)).sum())
 R['subs_table'] = sb[['sub', 'community', 'n2022', 'n2024', 'p2022', 'p2024', 'diff', 'p_holm']].round(3).to_dict('records')
 
@@ -117,7 +123,7 @@ for _, e in ev.iterrows():
     dlt = delta(e.date); p = (np.sum(np.abs(pl) >= abs(dlt)) + 1) / (len(pl) + 1) if not np.isnan(dlt) else np.nan
     er.append({'id': e.event_id, 'label': e.short_label, 'date': str(e.date.date()), 'delta': dlt, 'p': p})
 er = pd.DataFrame(er); ok_ = er.p.notna(); er.loc[ok_, 'p_holm'] = multipletests(er.loc[ok_, 'p'], method='holm')[1]
-er.to_pickle('events.pkl'); np.save('placebo.npy', pl)
+er.to_pickle('outputs/report/events.pkl'); np.save('outputs/report/placebo.npy', pl)
 R['events'] = er.round(4).to_dict('records'); R['placebo_n'] = len(pl); R['placebo_q'] = [round(float(np.percentile(pl, 2.5)), 2), round(float(np.percentile(pl, 97.5)), 2)]
 R['events_raw_sig'] = int((er.p < .05).sum()); R['events_holm_sig'] = int((er.p_holm < .05).sum())
 
@@ -126,7 +132,7 @@ ind = pd.read_csv('data/external/raw/IHLIDXUSTPSOFTDEVE.csv', parse_dates=['obse
 ind['month'] = ind.observation_date.dt.to_period('M').astype(str); ind = ind.groupby('month').IHLIDXUSTPSOFTDEVE.mean()
 car = m[m.community.isin(['Work & labor', 'Tech careers'])].groupby('month').fear.mean() * 100
 j = pd.concat([car.rename('fear'), ind.rename('ind')], axis=1).loc['2022-01':'2024-12'].dropna()
-j.to_pickle('jobs.pkl')
+j.to_pickle('outputs/report/jobs.pkl')
 rho = stats.spearmanr(j.fear, j.ind); rd = stats.spearmanr(j.fear.diff().dropna(), j.ind.diff().dropna())
 R['jobs'] = {'rho_level': round(rho.statistic, 2), 'p_level': float(rho.pvalue), 'rho_diff': round(rd.statistic, 2), 'p_diff': float(rd.pvalue), 'n': len(j),
              'ind_start': round(float(ind['2022-01']), 1), 'ind_end': round(float(ind['2024-12']), 1), 'ind_peak': round(float(ind.loc['2022-01':'2022-12'].max()), 1),
@@ -139,7 +145,7 @@ bb, se = f.params['fear'], f.bse['fear']
 R['eng'] = {'n': len(e), 'n_fear': int(e.fear.sum()), 'pct': round((np.exp(bb) - 1) * 100, 1), 'lo': round((np.exp(bb - 1.96 * se) - 1) * 100, 1), 'hi': round((np.exp(bb + 1.96 * se) - 1) * 100, 1), 'p': float(f.pvalues['fear']),
             'median_fear': float(e[e.fear == 1].num_comments.median()), 'median_nofear': float(e[e.fear == 0].num_comments.median()),
             'by_core': {str(k): {'fear': float(d[d.fear == 1].num_comments.median()), 'nofear': float(d[d.fear == 0].num_comments.median())} for k, d in e.groupby('core')}}
-e.drop(columns=['title', 'selftext']).to_pickle('eng.pkl')
+e.drop(columns=['title', 'selftext']).to_pickle('outputs/report/eng.pkl')
 
 # validation
 v = pd.read_csv('data/validation/production_llm_vs_human_independent100.csv'); R['val'] = v.to_dict('records')
@@ -159,7 +165,7 @@ tpk = int(((y == 1) & (K == 1)).sum()); fpk = int(((y == 0) & (K == 1)).sum()); 
 R['kw'] = {'n': len(y), 'f1': round(f1(y, K), 3), 'ci': [round(np.percentile(bs[:, 1], 2.5), 2), round(np.percentile(bs[:, 1], 97.5), 2)],
            'prec': round(tpk / (tpk + fpk), 2), 'rec': round(tpk / (tpk + fnk), 2), 'tp': tpk, 'fp': fpk, 'fn': fnk,
            'diff': round(float(f1(y, L) - f1(y, K)), 3), 'diff_ci': [round(np.percentile(dlt, 2.5), 2), round(np.percentile(dlt, 97.5), 2)]}
-json.dump(R, open('stats.json', 'w'), indent=1, default=lambda o: o.item() if hasattr(o, 'item') else str(o))
+json.dump(R, open('outputs/report/stats.json', 'w'), indent=1, default=lambda o: o.item() if hasattr(o, 'item') else str(o))
 print(json.dumps({k: R[k] for k in R if k not in ('subs_table', 'events', 'val')}, indent=1, default=str))
 
 # authors: newcomers vs pre-ChatGPT authors, author-weighted share, top posters, same authors (non-AI communities)
@@ -181,5 +187,5 @@ R['authors'] = A
 dm = m[~m.core].copy(); dm['mo'] = dm.month.str[5:]
 t = dm.groupby(['mo', 'year']).fear.mean().unstack() * 100
 R['same_month'] = {f'{a}_{b}': {'up': int((t[b] > t[a]).sum()), 'n': int(t[[a, b]].dropna().shape[0]), 'mean_diff': round(float((t[b] - t[a]).mean()), 1)} for a, b in [('2022', '2024'), ('2023', '2024')]}
-json.dump(R, open('stats.json', 'w'), indent=1, default=lambda o: o.item() if hasattr(o, 'item') else str(o))
+json.dump(R, open('outputs/report/stats.json', 'w'), indent=1, default=lambda o: o.item() if hasattr(o, 'item') else str(o))
 print(R['authors'], R['same_month'])
